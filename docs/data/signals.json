@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-11-28T22:35:08+00:00",
+ "generated_at": "2026-11-29T03:14:10+00:00",
  "signals": [
+  {
+   "ts": "2026-11-29T03:14:10+00:00",
+   "title": "Tachilek catches 22 Thai nationals for online scams, gambling operations",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEF3aHpjN2F3UlRUdDg3WHVHVkw2LVVHTVA3Vm1fZFZNT3dEc3FPaFpzc3V5Vnc5VWFEaEVwMzFWOXdaOWVvNXRTRk53alNkNGtvVjVYakJwNHd0dGhockVwZTU0Ynhvbmc4MkVsWTNFRkJjcGpRdXZ0Y3ExU2tZVEdqWFpTVmtOZ2RfMUF5ZkZyS09pVkh6bWN3Zm8?oc=5"
+  },
+  {
+   "ts": "2026-11-29T03:14:10+00:00",
+   "title": "Myawady Casino Raid Nets Hundreds of Thai, Myanmar Nationals",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2NJMklyRkIwaWVra196QzBUbFQ5RlEzc2otTm1BZ0drV3dSM01jOE8tQkZwVmFfM1ZhaGdiUVZRaUhrUG1Fd2c1Q3JFdUNmckh5ZndhR0N4d01CeTBGRjRib0RVUnhVSHpyaXVJeTg1dnd3QWNsbDdnSnRQYnlLWVFkcGtmdzVaWXNUcA?oc=5"
+  },
+  {
+   "ts": "2026-11-29T03:14:10+00:00",
+   "title": "14 scam hubs demolished in Shwe Kokko Phase II crackdown",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFFSbWFrdGVpX3RjUlVuMVoxd0dWQjh5MFBhUEhXUmtDclI3eVM1ZDZBRDlkM0d0bUZMYkt2RmhSaHdUb2pDNjZQYkcxcWZYT0NURmFkY2t6R2EyVTJfaTFNNXhfajBNTGpmdEM4YW4yMHp5dkJ0OTlyMXZJS0YtQ2NMalExa2J5?oc=5"
+  },
+  {
+   "ts": "2026-11-29T03:14:09+00:00",
+   "title": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzhRUDNsazRTUHg0elFWc2U1YWV5a0lXeUdyazFvS0NwQUdaRmtGd09qRWg1MzJvdVdndXBacUJGbm1UbEhWNjFLQUN5Umh3cFI5WFlTcUVlMUJKMVFRWmkyM3B5RDk0UEtVSHdfb2ZoQ3FRQklibU5zQ04wemxicEFGUGQtR2c2b054TGpSU05xbXc4RUFBNExxRTdQR2VDQThmTVVKRHljQ3k3SWc?oc=5"
+  },
   {
    "ts": "2026-11-28T22:35:07+00:00",
    "title": "12th CLMV Summit Adopts Joint Statement, Endorses Smart Dry Port Corridor and Heritage Journey Initiatives",
@@ -2190,34 +2218,6 @@
     }
    ],
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85SVVlcG9OWHlnaDU5U3ZaVXpVZV9hUUVXY3BZUGQ4VE5fZ0VZN0RyR1pObHVQOHFlZ1p0X2pHWmJZLWx0MVdnd0JZRXM4UkxNZEYyb0g0UFhXeGI2V0xZUUtONWxDUF9vckpScXpDNGRrRE9DQ1E?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:45+00:00",
-   "title": "People’s Military Service Training 24 opens at commands across regions/states",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2lLanhJajhrVmJYMm1TUXR0N1QwcDNGMi1NcXNLcVVvcUlKdGg3UklqaDlFRWxTYllIN0lnbG5jb0ZPemJ5UkNQSmJ3bUxfLXdUZEdoZ0VwV1lQcEl6VFVUREd6VE4xWjN0UjRzempzamVyOVRKMEtrUWwxMzd5SlRTd2ktNnlvUC1OUTdwdU1RTFJDNGx6SnZiYVB3VUo5Ym9F?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:45+00:00",
-   "title": "Open tenders called for procurement of school uniform for primary students",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVuSVVqUmVoLWJPTkwwSkxsWTNWbVBiRnBOdTcxSUNvOHMwX0J5NUUzT0x4dkJNYnUzWHNBdEJZbDBfQXA2di1qaFNDQ3lrcHpkejV5aTR3MzlWbU1UQV9YM0hoOG50ejlzU2JNSGVtQjNDdHplZ1MtRzVCQnRJRzJrQWF4SkU5ZmJzeFd0aGlXWmlrb2QxSWhvaEpidTQ0?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:45+00:00",
-   "title": "Cargo insurance awareness training to be launched",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84TWJwbVZkZXh1U2NfMGZZS2sxaW1ha2pFeS1qRWRvZkZOSjlWeC1oZm0zOGVzRG96YmFCU3BjbEZ5X2h6WWEzNkNIYUczcC1FUklxcWVoVk1hM2RLall6bmtEMXBJSU9SbjlnNDJsWFE2Qlp5ZVhybnhhMFBad1E?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:45+00:00",
-   "title": "Quadruplet Mother Receives Welfare Aid",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44eHBHeVpvZ3R5QlVwMVQ5NGkxUWRxT29jNlhFOWlSRVB2RXo4MThwY1BpSEJaSWQ3MDBvRGVVOENEdFRySWY0T1ZvcmZQQ2J4ZTdhTFJTUlVzVVNFTmUtUV9VVzc5bC1hRjNuUXl3V0s?oc=5"
   }
  ]
 }
