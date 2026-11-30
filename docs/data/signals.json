@@ -1,6 +1,202 @@
 {
- "generated_at": "2026-11-29T20:50:45+00:00",
+ "generated_at": "2026-11-30T02:38:18+00:00",
  "signals": [
+  {
+   "ts": "2026-11-30T02:38:18+00:00",
+   "title": "Ayeyawady-Chao Phraya-Mekong Economic Cooperation Strategy (ACMECS) Summit",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkd0WXY0c3I0QmFzdlRJZ2xuX05NeUd2OGtPXzdiaFBKQXItMmttaGt6cVdwUGpXbzhtdWJaZ2U0WWVDel9NWWJFaVFKd182Y0ZwSFg0aUlFRlV2NHd0aG9IWEZkX01RdHc4TWozLWljYklMcWZIVXhHUFBsMkVGTk0waE9fNE5rMG5sc2E0SDB3aDJMNU9ibmZWUUE1UklTS3Fzbll6LUJsR1dqVWN0RFNlcGg2QQ?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:18+00:00",
+   "title": "12th Cambodia-Lao PDR-Myanmar-Vietnam Cooperation (CLMV) Summit held, attended by President of the Republic of the Union of Myanmar U Min Aung Hlaing",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVRoZzJsTXFqWkFNajNhMWtCYXpOQjJ4U0tnck5qY2Mzb1BsQlpTNVZHRVVqa2lpSVl6NEN5N1Y1d3hzSHZJSVhhNDJiLVMyRUtmNXh6eUNEQ2ViQllQZDh4c2xIU3U3dE5Wd3poYnM1ZWRXVVZhWnZfbTgwYVl3eWpmTzVucEJJSUl1dHlrRUdidWJwNWR4Y3AyUGxqS0h5X1RFTTFyTXhZVlIwSlNBTk8yYjFaaEhI?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:17+00:00",
+   "title": "Patient Safety Vital to Expanding Primary Healthcare Services",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWt3X1VoSVVvSW9uNUdoNE9mdkVkeXJJRnJVVHJKT0pMNDJlTGFBcjRIc3NOTmM0a3diUHZaeHpETzFpQ1dNaGcyQUNiX1Z1VXFMbmRucHNwQWRfeGgwVkJMSHVjWUZvM3A2a01CUXYzMHo5SU1WOElWUG5wLUpJbDhvSTgwbVpxSkMzVWJqOA?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:17+00:00",
+   "title": "A Candle in the Wind, an Eternal Light against the Darkness",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNzN2ZllQRUhfdkZxblhpMUVFTndpbXNRdWprV1poWnNtM1dqX2loZldKbnpPSUdiY1gxSzhGWWpaSVpmaTlJMW1nZ3pZX3E5dlAyRk9VUm9zYllGUUQwWkFSZGdRbTR5Wmt2S3NGM2Y4eE9BSjBQYU41TGdsUHBvZXpPNzlIakttcDNz?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:17+00:00",
+   "title": "A Robe Before Dawn: Myanmar’s Night of Weaving and Offering",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd1RvNjRwRWF6c0l6M2ViTHU2ZFhnUnk0QkF2cHdFbUo2b0pnc194d0daaHBIRmtybm1vWDNDZlNRVTN3RjVCRmZzUFJVU3BQRXVHWUFnU3pSVnZHRVBOWjVBNVZHdGpUeDdFRDJIelNSTkVlQjdBdkxDdTNRVldTNEctSHViSFFrSHc?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:17+00:00",
+   "title": "Mont Sein Paung – A Traditional Myanmar Steamed Delicacy",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlRHbm9MWm5yWUNJZE0xOVRxTVFsUVFSVE5IWGN0NldGUkw4UzI2R3NmaW4tSHFLcnY2ZmljbVRDbm1fSVJDSWd0TkpsT2E5LWxwZFJZUVdlWEVreTBqUUViRkNXdks5Qkt2TUJaSHhrUV96TXlmYlhTZ0IxZ0IydWl5YnBZQQ?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Press Release Regarding Airstrike on Graduation Ceremony of PDF Terrorists near Inyon Village, Sinbaungwe Township, Magway Region",
+   "source": "GNLM",
+   "markets": [
+    {
+     "market": "pulses",
+     "direction": "bullish",
+     "confidence": 0.55,
+     "rationale": "Conflict in bean/sesame heartland threatens supply"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORjJEQkNxSm9WcVh5V0pfb1dEcEdOWmRnRVRzeHZHbmFCaTRqb0dEYzZ2R2k5Smh4Yi13YUhlaWZFaE9sS2pLT0NSOUhkc1pHaG1kTkRNbWxpdXZ2MEJYdWtJXzl6SDduT3ZEY2VQMWp4OGdpdnNDZjNiUGhNT293NEV3bndVbWFveG9tVk95WHVwdnhQaDBna2pLS0Nqb3BoNHZ4SWppc0JVVE9pUEhzRGhESzJzQW9Eb3JLb2laTURsT2Yxa01Ob2tqOHlCNE1EYkxKcW5BZ3BSSVJLMHFhZEdZcy1lWnc?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "President U Min Aung Hlaing returns from ACMECS Summit, CLMV Summit",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3I1VVJOU3R4SDdQWjRhV085N0g1U2ltS19jM1YyUUlCaDZ0UEhkY3ljS3VTUjUtV21CaVpKa2c5Ry1vT1hnX0owcnd6UG1oNzdkNldTZGdIaUQyRmdlbU1KbUViT1N1SEdoeTZ4b0tYbkZwRV9oNWYxSFJoLWt0cVBZVVNWWmU2S2ZITUNFb3RkNWdrbUE?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Myanmar, Vietnam Discuss Deepening Bilateral Ties, Trade and Regional Connectivity",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdk9aQkRMbGNIajFpcnc0eWYwV29rRktZVWU3UTF0cy1WUEgxamRzTFBFNWEyNTVRbUZ4VWVXcHZWbkhtMXNHcTdxLVNkYkRKWWxoQUI5NmxLMUlEazhaVThFRHpBc2NwZDJtY0N2MEs4NWpQY0NVRkNSZXNBZWh0VnB6cmVkZ0NtN2F5bkkwVWVWWkZVVVpZdG04UjJPa0UtWHJVUXdHVGs?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Three Russian warships from Pacific fleet depart Myanmar after fourth maritime security exercise and goodwill visit",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYllkWjEzeTRwMTgzN01tWVl6YjhiY1dDSGk5dFZYMWxRZ1d1UUdzVGRidFhqRWZaVHJURXhtU01TZkJPQTFMelNEVFBMR1hfN3VrSDdXaGw2cnBFa01EYVYzU0ZPS1B0N3hMNEpub0ZWbU9ZdG45SkdaZG44NHFfU055Z1lTelRYV0MzRzd5aV83R2tldmJCUldvWklDaU4yNmV0NVQyeGJhWHoyTkFwNHlyN0hVVS1aZ0ZFRG1sVzAxQnpXX2hZS3JWVTFwRGFHUUdmdlZCaw?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Enhancing the quality of life for persons with disabilities",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3FnNkV5d0xUYXh5bDRmNEpUb2VQTDlSQ0s0Q1hPbWJHcVppMF9hYU5mZWZsNGVXSHdCNnl0TjVEekRzM2lGWURNS2hwQXVDU3dIODAxakVuZzNLUWhKUExnY0x5U2U1S1Jkb2ZkYk9iSDhoSnJENDh4ZF8yZjdYQjZXbGZXM2NiUXdCVw?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "President U Min Aung Hlaing Meets Thai Prime Minister to Discuss Border Security and Bilateral Cooperation",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXhNcUp6RlNMcF9KbERuZjF4TVJVblZiVU5aSnczYjJ5Y1FtcEc3THBrZjhjc3lPTzBnRk9JU0RfTVVTT2NpZmVveERHWWJETzNjdkNFTFdkd1FKRzBhSGRZZXVhanlxQkVKemtNeV9WV0xDSXNkR0huMmQtU3pfM2FPN1c4TXctd3ZfbWYyLVQ0Z3lFUWJWWng2S3JzWUNrNEY4SUREWDQxMXMzOTV2VnZkRHYyaV9VOHE4aktVODFlMW0ybkt3ZS1iaw?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Myeik University hosts International Marine and Environmental Science Forum 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndCWlNiaWxJZ1gtUkhmSVZaU0tOTTJmeG5xdHRUejF1RFhnYTFSVzN5UWtBbHRfSWYzUC1kdHQybmJzcjVKNkVNbVNwWnhzWk5QUmhRS05pQ3l2OWhtNnBvNGZUMFBVejRITnlydFkxVWlRU2lYdFJ5SUxuNjY2Z2xxTmZQX0g0Uld2SlFUb1d2LWtiNVNlaHl2SmtIdHBwRXoxMkkwcG8?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Taunggyi to host Shan New Year Festival…",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHeW50cTltZl92QnFCS3oyY0Y5X2p4cGhyRnhOZkF5UjJOTmh2VXh6UExKOEMyMEptekViQmd3UDdBdUVKQzhsRThqOFN0QmVFeFhCVE0tR3ZKbzY0SGZua1laNGZmRVRpNDZGQW5vSEFJdw?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Voice Journey Myanmar singing competition set for Jan 2027",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1M3a0g4cmtEdTFzUmxtSndxcTRHU3FTZy1OQlpaek1JMlV2LWpxWEpVeUh1QnNWdzB1TzN0Q0FPQ1dlZjJnYXpOT0NoSGM3c08xYVNfMEpyOUNjU3B4RlhJdXdraE4welBka3lKV1N3OTMweWZHcUZ1WGQteEpPb3Zzd1hOT20yelpB?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Rakhine Chief Minister inspects development projects in Kyaukpyu",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVZ2czRRbGlQQm5MMVJ0OWlCR0tjdUl6VHZXYTBROVE1MTV5QnZiRkFJQ1d2R3YwNFRDX25JSGhKc0JWUFpsRVl6V2oxZUVrcWQ1VV9BREFRb25JdWdLWGU3YU93ejJVdXh2UXl5QWZreldIaURkc2djUGY1cXRjenpHYjNFakZJb0xwclJhOWRBdXM?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Mon State Gears Up to Modernize Salt Production",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMEtFQ1ZHcXZ6MGRmMS01aW90QTlnaThQX3I4ZmpFb05tSTJtUHlTX1VnMENBQUNfN3k2aGRoQUpPb3B0WURTOGJTU0x6T0hHQ1lONkZ0Um9XUTZ3d3Z0THNvNmFMcDBLSEZfb294NjdybmtPeXIzMldIWmI?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Preparations Underway for Myanmar-China Investment & Trade Expo 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGJRWFZ0MlB0bU12OEcwZG53M0ZVaWRZczJ5OGd1VGY1RzZRX1dBZWxRYkEzWEZiSmNDZlhoS1d4bmJxZXZNTVJJeDZXVTFBX2lOZWJFRDA5czdHN1RYVTc4X2pzaktSQXhacTAtUU11TXZBT3ZhTVBmaS1KMl82VExMVUtwd0g1bGpUOGZJa0EtLUJ1eVE?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Myanmar Consul-General attends briefing on Fifth Plenary Session of CPC Central Committee",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUpGbE5Uc3QzcmpkNDQ2Zkp6WmoyTW9mcXdIX3NsUU0zTTdJcmJkLWFNSzZmSUtsdUdId3cwSUhtMHlLQXNYSlczdjUwRkNDSUM3MjAzN2g2eEROczFZc2k5T04wVjJwRmxGWWxjdUtNaTBBVWItYmFKemt1R3pWalVvYjRvZ3VINndxNnQ1THE1VnBxYlA3SVhoM0ppSl9Ib2gtZE9RcmcwQ1c0UVdScGc2LWw?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Specialist medical team treats more than 1,500 patients in Monywa",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcndBdTBHenBtbEQxUHJtcVFIcW80YWItMllfS1NFR213NHVnRnlBdEE5Ny1tRnREb2VPMUctQXJtWVNHeExiM3BfbGVNbnI0SVdSUWlYd1g4cUMzakd3MUVjdDMteVJlLUdfRmYtdlMtYzl2SXpvNUZqc3MwMnJrWlA0bTNEOExuY09FNmZhcE1kVmc?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "13 companies granted permits for oil exploration and production",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUdZZFVIb3p1UTltUnhDLWVfRFpHS2p1bE5xU19qQzZCOWMwU2VaaXp4aVZaX3VfOUN4cU9rbEFCMXFTUFlTNFdfMkdaOUJWTlQwa2pHTFpsMUxwbnVpMGVEU1VIWGlLS25SQ0VuV0tZRUdPLTM3TWREZDM1VERoWXZ0X2xGcGJjU1dOQWViMzhadw?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Avocado quality needs to be higher for export",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VSlc1aWRNY2FldV9YM2dVZl9DemFPTWxtQjNlYnF4NkFuczd5RjFIM2t2NFF5cVI0UVVZekljUEVzNlQyRFpTVmdjSU1BVTdyX0hZNUtsVXRxVEpGRnl4LVRrZDM5MDI5UzRmSXk1SVBaZkJmY21sMzFn?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "Shan New Year Festival to be held in Tachilek",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wYWZxZDZXYnFhWU5zTGdfVm9OVFBOYXRENXUzaFZDd2FYeFpaMW43NmhRR29LZlhwM1ZDb3VSbHdzMHl3MHpFZE5GRW9NMEJNMEp1MVJaM21wRE1uWS05bVhTaFBYVFppVXd2QzJkODNjWUQ4RjBnUmhn?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "YGN Moves to Boost Industrial Output, Stabilize Prices",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1RkclpiMGFTaXYzMVlVUzlveW1WMVo2aGI1RW5GUkJLR0c5RzZyTFY2YW9jenVnQWc5LVl1RG9HY2ZfZk9MZWM5d2tIcXJLXy1WbEtJWUdRbXlZOFYwNWxTMWJ4Ynl5d0xRSVF0OVlxMUNDWUJ2dHp5bXc2UXNwUUxPV2w?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:15+00:00",
+   "title": "30 November 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JZHlmeEVaQTEyd1EyTFVESWw1N1ltdy0tTVZQS01rZGRlbFhDVlhESU9zeVBJVVM2Wi14ZGZyT2JTekNjekdfSTJPaTNGUlRLa0Zj?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:14+00:00",
+   "title": "The Irrawaddy News Magazine [Covering Burma and Southeast Asia]",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aeDY2MDlRakpSNjB0ZFViQmotbGJkTm5sa24tNTZ6UW54eGI3ZlJtZnpidTllSmNScG9tTWVhX0FCWVFNNU9zNEMzTzZrQ2dDWTVyOEhacG4tLW9odFRidEwzbHZCNU84?oc=5"
+  },
+  {
+   "ts": "2026-11-30T02:38:11+00:00",
+   "title": "ပြင်ဦးလွင် အိုးတလုံးကွေ့မှာ ကျောင်းသားတွေပါလာတဲ့ ကားမှောက်လို့ ၂၄ ဦး သေဆုံး",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.co.uk/burmese/live/cm8e0ydj1ydlt?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-11-29T20:50:45+00:00",
    "title": "Ceremony where President of the Republic of the Union of Myanmar U Min Aung Hlaing gives guidance to students of the Five-Year Education Degree Course (Batch 8) of the University for Development of the National Races held",
@@ -2002,202 +2198,6 @@
    "source": "Myawady",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1FFRDhiSTc4QzZ1OTk5WWZLaTUyaGNQMzNlb2F3bGRpNE9PeHZVWGY3NWZydm5LQnhRM0p2YUN6YWRaYktsSk1LSlVNR3lNY2dNRk10M2ktdFFpX1R4dEprZWF3RnJpc1UxSF82aGVOemxuQV9sd0hhN2RhVURLU0tPMHp1c2p4Z1RaX3Vpa1d4c2QwM04zWWtXYmpSMThfNFJFcWNDdnhLelk0bzRJN1R5dXRoaVB4OGJKTjVIT1FpdWtzUk5WRzY2dDdTeE0?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "President of the Republic of the Union of Myanmar U Min Aung Hlaing and high-level Myanmar delegation visit China Railway Construction Corporation Limited (CRCC) in Beijing; arrive in Shanghai from Beijing by high-speed train",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMG1sZnI2cWlOeHZiOGhxYkN0MnNqQUJaRndLc2cwd1dKSjFlbDY5MTl3RHFrTllWNDlEbF9acHhqeFBSRkJXRW9mN0VWbVB2enFSMUk0YlJMeUZ1MlhtcEN1UmVkNi0yZDBDVXNsdGhVVFlUZV9rWGM2NzJEcVM0NmxWYWVwRFZma29HYlVQZjVucVFrT1FXb3dETURERklNVWp4WUFWRDdVak5ueFNfVjNSeGkxWnpLYWVEamxlTUI?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "Chairman of State Administration Council Prime Minister Senior General Min Aung Hlaing addresses opening ceremony of Myanmar Rubber Forum 2023",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWWlVNXNyWHlmcjR5MVlXeGJVOThSYkN1bkUxWmlVNUZucldKRUs4enpXNy05MElnNFgwM1UxNWxoQnE4UVhMcGh4SUVnbTFJVml6OE41cFpXNEtzb2xmX2dZeW1QY0JldGRlVDk1V0s3UkpSQVhyYlNDZTllX0U4UlVpWEtyWW1Ka3dyVXFUWnFLZUx6SVcyYXNnOXNNLVdvQUMybkdMbUxTQ2t1YmJKQko2bUowSERuRERn?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "Vice President Daw Nan Ni Ni Aye attends and delivers remarks at the opening ceremony of the 2026 Myanmar Traditional Food Competition and Exhibition (Mandalay)",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUExUWkM4QWJvdDZNMExfZHVPZkZla2lMWmg0Q3FOTl9YTzlPRlJTWmdPUTRHaE9kR0ZlMG42dGt4RUJ4RGtKXzJNZFFORnI2YlZEbUFGYWdOMUdiaVljTU1ldXloaDViZ3ZiNUpOOHNaRjhEck9wWFp3a1ctTUtWa2pMT1F0Y3RacmJXYm5zSjRuWE9CMGh0NGEtSmVfZ05vM01JS1g5X3dRbGVhcUlmbFB5MUo2RU41d1BkWGpsN1ludw?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "A sandwich a day could shrink your waist, cut cholesterol and slash risk of heart attack, major study finds",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTVRmM0ZtXzJkbmI1eWxZeEt2Wm1taGdVUE50TGc4ZHZzZ0JtVFBDS28yVHAyMW9hNGtSQmtOWmtfTExsWTRXZHVfS2hjeE1JcGpWbnpUcE5NOU85ZnhlNW9XOE5fRGQ4akw4eS0xU1lYajNWZTE4aG5KRENNZ3NmazdvdmNmdFJaOUNHdTRUZEZwS3Q3NnR5LWxkRUFSanhzV0cyOElxNGlWOUlPdURLeHZqd29DVXV0aUk1NUoyQ2pEU01pS3p5MWVQQQ?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "President of the Republic of the Union of Myanmar U Min Aung Hlaing receives leaders and representatives of EAOs, who attended the 11th Anniversary of the NCA",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkZvSWlielFRRkRtYUdpR2k5c2FwTUxQS0ZCMW5ySzJiN1k5OEtSSlV2Rmw4N2x6N05XSVExT1Y1SUc0bWFWWG5teXEwbFNaOTY1RmdkaTRlTlMxVTNCdktmZjVQdFE0bFJNMFRrV2daTk54ZjVqQmo0TkxhTTVDSEdLdzBKbXBSUERjLXdCWFdibFkxYzZnUjdxQkhWak9Td1BpRjlOOHA5Nk9JOWc0RmFVYVFZVU1DRTlrUjV2MnM?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "Statement by the Ministry of Foreign Affairs of the Republic of the Union of Myanmar on the ASEAN Leaders’ Review and Decision (21 November 2026)",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUYySXprcm1UcmNQRjFsSU5sWlhQZ1VaRGUzS29YT3ZEYlF3aFhWVzkzMTQyZVNuWW9MQWEyY28tVzRuUW10UnhjOEVzQ2FnQ0QydW9lb1V1SFJDMlVpUGY1QUR2VkdhRVhhUnFxYTJLNW90WHNKUlhUSkczUTd6eThBalVnWlVHYm1Mc2J1X1otTGxhOXFZVDQyakF1eGZyVEkteGxrbndnX2pzMHdlMGNxTThNeWRI?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "A total of 106 suspects involved in online scam and gambling activities, including one Chinese national wanted with rewards for capture by Ministry of Public Security of China and the Longjiang Public Security Bureau arrested along with operational equipm",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3dWRkVsWWJTRWJSaFZfeFAwcTJtVjRnRFNBX256N0hXbmxYdEhxdFVNYndRSU9LbUZmV3VJYkhxNXk3UFNBM2tRUlpmSURObXNNTVI1UVZSam9uNThwVEd6QjdHSFpDeVJ3NkZ0VHdEUzhGcF9TcVUybHdPbFVmSzdGMUstQVhvSmczeGgtNklvbkM0RzVtM2VxWkZ6R3h1TjJOSDRvejJnNElOeFZNWFhTSDNZSlJG?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "Crackdown in cooperation with the public to ensure border-based online scam centres targeting Chinese nationals cannot continue to operate",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTBUQmJkVUJNVnhuUENwdXRHMWdEWWlGMzBLQ3JTamgyNUJ6SFc4NXd1cHltQnZYZ2lacm91ZzNYeEFGQXRBRTczZFhPMWp3bEo5bmp5Tjdpb1RpTTNBRWVtWklILThmcHp5V0wwbm9tOG12eFZHS3ZsZmowa0l0TnpRZWhoYUdXLXZyUVVMUDRxeGFlZUVubzBjNDlxV2U4OHVkVnp4bFF3cjdNb3hKc3VKa1p4SE9wR1BJ?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:39+00:00",
-   "title": "Military columns arrest 25 individuals involved in online financial fraud, seizing operational accessories, near Lonsam Village in Mongkaing Township, Shan State (South)",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjI3R01GVzIzVTlxWlp0OVpGdWdHa0xKQXRBMjc0bHVwYjZ3dTh5aER5QVpPNUt6YmZqU0ZQM0lMdW5QUm1UOHpvVjJDZElXU1prWDJ1cG5GaGZMV2s3VzhwS1R4ZDJYc2lPRjB6dHQtdUZyYjNrTEhvdHpab2JDR2dNdUpiR3g2azRGZU1fR19hbWNVNkhQWG55aGNaVGRCaHF2dWgwWVhBT3lZbldjNF9WazlFck5C?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:38+00:00",
-   "title": "Union Constitutional Tribunal Chair-led delegation arrives back from Russia",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHZrb04tTzZIMk04Y3p1Y0FMUmQ2ZlZRMEdCX3ZScTBGQkpuYkxjTjg3eXQ5Z0ozVEtYS0FWX1VMb0xwdEZ3VHhRTklYVmFaVmdfTE9vX2RWa29mam5DbGpfMHd4eWtacGJvMDFienNJeUVHMEFMNzRleXVIdUxaMDlwNV96N3IyNy1wMG9iOTE1OFpwTElhTUNOWXkxSXkzbWc?oc=5"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "နိုင်ငံတကာ တရားရုံးစီရင်ချက်နဲ့ AA ရဲ့ အခွင့်အလမ်း",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/82427/"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "စစ်အာဏာသိမ်းပြီး ၅ နှစ်အကြာ ပိုကြီးမားလာသည့် မီးဖိုချောင်အခက်အခဲ",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/82433/"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "AA ထိန်းချုပ်သည့် ပေါက်တောကို ၂ ရက်ဆက် ဗုံးကြဲ၊ လသားကလေး အပါအဝင် ၄ ဦးသေဆုံး",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/82442/"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "ထင်ရှားသည့် တော်လှန်ရေးဘက်သား ကဗျာဆရာသတ်ဖြတ်ခံရမှု ကရင်နီပြည်နယ်ရဲတပ်ဖွဲ့ စုံစမ်းနေဟုဆို",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/82447/"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "လူမျိုးသုဉ်းသတ်ဖြတ်မှုကို အဓိက ကွပ်ကဲခဲ့သော်လည်း အပြစ်မှကင်းလွတ်ခွင့်ရနေဆဲ ရခိုင်တိုင်းမှူးဟောင်း",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/82450/"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "Malaysia scrubs post announcing plan to send Rohingya refugees to Turkey",
-   "source": "Myanmar Now (EN)",
-   "markets": [],
-   "url": "https://myanmar-now.org/en/news/malaysia-scrubs-post-announcing-plan-to-send-rohingya-refugees-to-turkey/"
-  },
-  {
-   "ts": "2026-11-23T11:10:36+00:00",
-   "title": "The Myanmar general who went from overseeing a genocide to taking a top post in a military business empire",
-   "source": "Myanmar Now (EN)",
-   "markets": [],
-   "url": "https://myanmar-now.org/en/news/the-myanmar-general-who-went-from-overseeing-a-genocide-to-taking-a-top-post-in-a-military-business-empire/"
-  },
-  {
-   "ts": "2026-11-23T02:32:50+00:00",
-   "title": "105 more online scammers arrested in Mayangon Township, Yangon Region, along with related equipment",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFdfSGZRaXFYQ2NIT2E3SzRxS3ZLYV9HWmhBN3RWdzdxbURlNmFZTTk5Mm1VckhMajZYd095VmVKaXBGdFMxM2l3bHg1Z0llRTAzeFlSNGFhT0F4LVA1Snh3dzZUTFZWaWhybV9mSVVJSTM5dGNiVjJLNHVxRGJIZ29vcjV3aXluZDlfYmxEeDh2M1NQeEdzTzFVNXBodVlYOTlQMV9oMVlPUWo1ZEFqckdn?oc=5"
-  },
-  {
-   "ts": "2026-11-23T02:32:49+00:00",
-   "title": "Self-Worth Is Not Measured by Approval Alone – but Neither Is It Built Alone",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLURFcWNOVm1VeHp6ZGJNTjdQVUNZXzNLTnFuODB1UEZnYXdkODNUdjB0WF9Za2h5MHJwNmdlNGpsekxITVV6bl9HNlBWTTd1dl92RFN3djdKUDJpR1J6ZGFrQVRHcjZvbXAwSGlUT3FvZkZNMmxDNkZuWndEZnUxYm9PbkdaRXJxTXhYMmoxTno1NjNUNUJ2Rk40TGJLQnRX?oc=5"
-  },
-  {
-   "ts": "2026-11-23T02:32:49+00:00",
-   "title": "The Night When Medicinal Dew Settles",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rcHBydWFjTmJ4aDZsNUJzZE5iWjZETHA3ZXFBNFhtNC1VRUZ6SHJCUzNpMVk4QzZEZFZncnVWcHVPekZVODRMNFRwSkNyX3VTOVBoMENiTmZCb2syTlFRdGViQm1RemU3dTZXakdn?oc=5"
-  },
-  {
-   "ts": "2026-11-23T02:32:49+00:00",
-   "title": "Communal Kathina offering in the month of Tazaungmone",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSjJ1ZllFOURHdFFPWGxvLTVGRnFrcXRLVVRNZzhHLXFmYnA0YmNsM2s3TUdkcndJZGJLMTdFb0hQa1lDTjFhNl9MSjlMUEVSWGlaenRFZHFxcEZRZ2E2ZW5EeDdDeW5kbjZDTFRSRk4xVXZaQlh2UDFKWmYxTnNNVDV5NlE?oc=5"
-  },
-  {
-   "ts": "2026-11-23T02:32:47+00:00",
-   "title": "ICJ စီရင်ချက်နောက်ပိုင်း ရိုဟင်ဂျာအရေး ကုလ၊ OIC၊ အာဆီယံတို့နဲ့ မလေးရှား ဆွေးနွေးမယ်",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.co.uk/burmese/live/cmz6q3jyp93et?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-11-22T21:41:51+00:00",
-   "title": "President Opens Tazaungdine Lighting Festival and Hot-Air Balloon Competition at Maravijaya Buddha Park",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQnR1OVgwTWhkbFVxUDhVaXoxb1Zjcjdpc0dlZnVCbFhtZElnbGhTWU5OZlExd29BRUVuT2FMOWNqUGlKTkVZT21qMU45LUdsRGhwZHRROHFqdXRLXzY2a3BBaUJoZjBOZERBeHRGb1ZkOG5rNWlQdmlKOW9uM1lxbENva1hnS1hoRzRYMVUwLUVnYnlYUDA3WjR5a3JSMjg4c21oQXZMS1JSc3gwR3JXZm54c1pWTWxPenY5S1hoRjR2aU1fTFdZ?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:51+00:00",
-   "title": "Myanmar avocado exports poised to generate over US$100M annually",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODFTaEdkZ2NYOUx6anRqMkx4NUNKSmdYZGJ6bHNMQkJNYXZkQjBNUUNzaE9DN3Z5YnozUi1EZHFpN0pPcDVHX3MwcTFHODVISDJodk85WldBck4wdkpLT0tvNENBXzlabHpGVWZnVDhCTUhfdDVrZkM2NkMyU2t6dnJUUDVBbGFrZDF6VGRHMkI5UQ?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:51+00:00",
-   "title": "Taunggyi Tazaungdine Balloon Festival Sees Record 561 Balloons Compete",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzREQjJGa1FnMkRRc1RMV0lNTllkZ21sOHpMMmNWbEI3UElyZmRUeWtNckRGa2ZEaWI0UldXNFF2ZG1rQVhhNHpZNW1LTU9ESXV0eklmTWF5dmhVdGRaNWVCd0QzczBlRXZodkhqcDNwU196T19JUmtudk5xa21JZUIyVlA1M3NEOU9QWDI0bmNDWUlfUkdRN0dmOA?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:51+00:00",
-   "title": "4th Kathina robe-offering ceremony held at Maravijaya Monastery",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0RWaGxZOVpaT1ZjMmsyNE9QVmttWks1ZTJuTGtxempXLUx1T1d0WmtFcGI5QjYzWERSU1I1VTNqWEFXN0wtMWhSNzJVazdMamhvVkh3MUVublIwNHpNaERtYzdoeERHZjNuc2M3SFZQMjl5LVhkMGJOX2x0RzBJcGFab0pIazQxZ3FldlY3a2tydw?oc=5"
-  },
-  {
-   "ts": "2026-11-22T21:41:49+00:00",
-   "title": "Magway Chief Minister inspects factories and edible oil production",
-   "source": "GNLM",
-   "markets": [
-    {
-     "market": "edible_oil",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "Edible-oil story — read for direction"
-    }
-   ],
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcU9GZDdjNU04Q0FDVklfUURxR2RGck5OWDNsdUJpYlZHeUhaVTlMZXNJbjdsbVEyMVRsZldEMXBUYU56TmVidk11LVBoT3dRa1FRZmh3blhZdDRPZWJubWdfRmJ0UE9BTG16WDdIR2FtMFF0cU51dXRqeTkxdlluUW1WVlpLOG1IWE5zNFhqaEVha3o5Rmc?oc=5"
   }
  ]
 }
