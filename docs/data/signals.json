@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-11-30T13:22:32+00:00",
+ "generated_at": "2026-12-01T04:08:57+00:00",
  "signals": [
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "About Us",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rSzI3Y3Q5bGYtbnVuZGJNcGpTZ3lzRHFpWTlXYm11NC14RVlEZXE2Y0Y3X0hUeUZXRjJjY1BtNjcyREd3Y041bl9JMlo?oc=5"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "Nearly 170 Houses Relocated As Irrawaddy River Bank Erodes",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeTJaaEFGN185Y2tpdkxQcjV0LXlaMHFzYzA3aDlVUHVKeWdpU0NBU1M3U1JSMjNFTHA4VFFCelFxWllEZUtzalhocjNkZFpRcFVuVHBCSmpURkNCckhobTRvaFA3SmFsOG5EN3BJY2FkeHZnTEt4b0hGVkZ4WFdnRDh1dVJKU1lCTEtpR1lLQWRJQUxKa2kzbms1Y3JuZw?oc=5"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "Death Toll from Myanmar Weekend Airstrikes Rises to 50",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkZfdDFJR0Y2T3Jlck5rWTNOVWRURnFUaU12LXNQTjZtYmdKUE84ZU15VlV3eUt2bTB5dDFJbkpGY1RSNHUta1BCcXhEeEIzNG9RTDJsS2o0M2VyclJqeHRwSHIyemtLUElOVk1DTnJOWlJxQTVLNXluYWxWamUzcll1T1lwbm5pdzZJT2ZPbW5zQnJuWTVETXVtbWg?oc=5"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "Myanmar Regime Boss Dismisses River Contamination in Talks With Thai PM",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVE53RmVoN0Z1YXJOTXVPRnR1cE5NM3NkMkY4cVQwMTE1OHVzTFZNb1JFMkduSnRVZGZhTkJERmtVY3lkVWxLbWhtTV9QaUdFLWVKMjRLS29NN1YzcmxDZVZEZnBPUGN3S0U3emJJakFEOTF4cWhqTXlNZTk2MXRTekF3WlYyUkVBVWpXOVE3ZWwwOTcxSE9yS0ZQZ3ktUUlLc2hMQ1hwSlVWb1VZaHNWSG1JRQ?oc=5"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "Regime Rejects KIO Proposal for Peace Talks in China",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHEtZDhoXzRiNEpwa0tLVjd4OGZWRU8yQUstS3Q1aDNoTU5pbjJmVHhTT1ppemdrMkx0R1B0cU9PQlI5TVFQSzFsR2J1c1M4TktFOXhRUGxaS3NKSVBMb1NCM3lFM2lwMVc0aVF1ZzNjZktvZ2lzNEpzb0xqWHR1QnI2T0hwVXVDcU1wMlRpMFJlOTJ5S3JhV25PZUp0dw?oc=5"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "Myanmar Nationalists Protest UN Court’s Genocide Ruling",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQblRoeGY3R291YWhLbU9NRXpvU3BlMnVRazhOQ0RodTBkT25oaEl1RFBSWGR6bWpnaUpnTHlPcm5pa0Jwd1JEVUtzbkgtUUk2QmFfSURkNWYtbzFsdUs1aExBcm1YTkRsNGZfX1R5R1U0RWRWZGdJRUtSZ2VvdUxmaWJraDE5YkpDMDFjdE81eXFWQ05sN2RMR2h0LTI?oc=5"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "North Korea’s Kim is heading to China again. What does he hope to gain?",
+   "source": "RFA (EN)",
+   "markets": [],
+   "url": "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "Taiwan’s local elections send mixed signals on China",
+   "source": "RFA (EN)",
+   "markets": [],
+   "url": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/"
+  },
+  {
+   "ts": "2026-12-01T04:08:55+00:00",
+   "title": "EXPLAINED: Why has a North Korean children’s camp sparked a row with Switzerland?",
+   "source": "RFA (EN)",
+   "markets": [],
+   "url": "https://rfa.org/english/korea/2026/11/30/north-korea-songdowon-childrens-camp-sanctions/"
+  },
+  {
+   "ts": "2026-12-01T04:08:53+00:00",
+   "title": "မြန်မာ့အရေး ICC ကို လွှဲပြောင်းပေးဖို့ ကုလလုံခြုံရေးကောင်စီကို နိုင်ငံတကာလွတ်ငြိမ်းချမ်းသာအဖွဲ့ တောင်းဆို",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.co.uk/burmese/live/cmwy9pexnlrgt?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-11-30T13:22:31+00:00",
    "title": "Press release on airstrike against course conclusion ceremony of so-called PDF terrorist insurgents near Inyone Village, Sinbaungwe Township, Magway Region",
@@ -2148,76 +2218,6 @@
    "source": "BBC Burmese",
    "markets": [],
    "url": "https://www.bbc.com/burmese/articles/cw99e1zrlxdzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Pyaing San Badminton Tourney Draws 600+ Players",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zXzZ6MWdQUno0M2xuRXdHc2xqZkQ5RnQ3bmZxNlNTZFZsRUo0N1BwbUpLcmZrZEZHS3dVbWJTV2otUDl5ejk0T0RoNEljdTRPMFoxNmE2Q1U4Zk9tWDJzTUs2Q3VUdTlFWGNXQWtRMXNjbnd3RkY4LXZucw?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Yaksawk opens agricultural technology training",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zejJYWXBhWm9qeHhCb1BIZkhPVkdfeGR6MUZDc194T25FRUVtTzFnQWRkOEZaVEQ4cHZsMFNhSWd5SXhmZmF5Y1ZvUGVqajVMRFdFcFVIZWpNRzlnWnpkS18tSHBQUzJ4LUk0SUNwOXJWUzVoSmNJT2dNZw?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Tatmadaw Captures 28 Terrorist Camps in Kyaikto-Shwegyin Area",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmw3aTVVTlJjd3VoSl8yekJKLXBjSzl0bEFkNTVBekR4NHN0aVdiZjhteUxUV0Yzbk1vcGxDQTNzemVzWUVBbFJCWC1KdWpaQUh5NmRZQ3ZjQnBacV9HZ3ZqNkZyZEpaRlRmeS1qNlpmeXJYd0NMREptZzBYZllORVhBaXlWWVFhUTdrdEdrTQ?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Myanmar reach 1/16 finals in 2026 SSL Gold Cup",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBSXJnUmhHb3hZbjlUeERxZE5UV0FHUzY3Z2gzTUpfaFh6OG5qVV9CaXRsQkxqeWhlVHA5eWVSRnZFbDJuNHoyWEpQY1Q1TmhtekNKbFpEOWhheGgxbmQ2Qkt3N01yVVEzSUJNdE0xYTY3RGdlU01JdWRsRQ?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Myanmar Junta Recaptures Kyaukme After 21-Day Offensive",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3RUR1hIcGdHdEVJN0ZaYlJ2UkZHeHE5aUh3YzVFdXBYS1dFaV9wdnN2SE4zLWRxbWlNNTBSWU40ZXFBcWNlYm9KclZFZTRyU0tkejRmOFVIdjdSLTVMRFFkbXMxWlZZcWZzTTFpelRsN21tN3FEYlQ2RUlWeE5YelA3dEM2OFQ0RGtsQUp2QWpMWUVkZWM0eG90d3VoY3hNeWtzUjhqNWxkUmRTQjdXT2o3OA?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Myanmar Junta Keeps Pushing Revival of China-Backed Hydropower Project",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3lJaEVVelZ1Ul9QRGlOVnoyLVd1dTlZcFROT0VlTGJzT1lkWFRBWjVCaEVjZzhNbHRvOTNtLVpWcXNmd25MTTZYb0lCbXMwbnRRUDFabE5SQ01zMzFhWW15b3FyTlVCVWNBbjJMUkVCYmFVbEE2NVpIZVRLdnZfRDFZVzFYc1h3ZnFJYXhqZ2xDR0hyTm9XR3U4UVBBQU1CZ05rZmFGQVhHbmtJbU9aSTZ3?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "14 Countries ‘Acknowledge’ ICJ Ruling on Rohingya Genocide",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelk1QU91TmtpYkg4cFdtVzlwSUw5d1NjTEV5WTRnRWM2RGtLMzFUZnpVRTVqSENZN3RsM083VFdULUUwbzZNbFhobHZGY0Fqa1ZkSFM1cTVma1VTNm8wZWR5d1J4bXpTLU1YQVlFdDUySkFzNmEyUU13QWF2YWV3T21paGRsek04MkR4RUdQeENwVEt1bXQta2pYWVhRVlU?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Interview | Myanmar Migrant Workers Have a Weapon Against Junta Abuses – Here’s How to Use It",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOUNQVXpkZkVzM0NfTllRekpQb2ZHcUFraEhQZ2dkWnRadFFSRlVRVDVCOGZfRG9JRDdJMnpZdncwWFpsS3VzaXJzRmktSjk5Mmd3NUQ5MnB5VEFRcWRqZVNxeEp3NFVHd2gxd3o4YmxJZnFidk5wX0FkblJmRGZoM2JNTVhoMFJvaGZ1cGJnTEhSNFBTdG9oNWRZUTVFMGkyeG5oUFlJOURBOXVBdWdPbmh3T29zaU9lYmRhRWdKZTg5ZDJaMWN1SA?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "4,500 Myanmar Refugees to Get Thai Job Training Under $3m Project",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWhOaURsTHRuTE9KeEFpVzR5ZG9oSUQ1V0JTbmVldmNFS2NuaEt4cmhNMmhFMzhnbUU1UFRWNmpSSFZHMTV0SHRldlNBWGhmS3VUX1JHVlQtTVJqWlg5d183b3l2eW01anROeGNyT2lvWDZaQy12eWdfR3JJS045UDFjbUo0T3FzUS1JeWFQb0g1X3FkWU5KbDFXbm9KMlZRMl9LQ1BVdEY?oc=5"
-  },
-  {
-   "ts": "2026-11-24T06:54:28+00:00",
-   "title": "Analysis | Inside the Shadow Networks Helping Min Aung Hlaing Consolidate Power",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXBLUjBmYzFia21taHFNNnpZTjhxY01ILTUwWmJKOWhLLUVEdEpHR21GVWxMNDdSekIwVmViTENaOGRnOTNRc2hnMzl6ZkJVdnpBWWoxbUZEYno0T3QzbmoxdEh0dDFvaXhob3F2cTR2UkgwZlBDb2lNcC1ILUcxelVLRXBHWXBmS2RIQkRrdTF6WE95ZU8tOVE5b1ZIQWhLZXdkU3hhQlJjb1VET0VfY3RING5qRlU?oc=5"
   }
  ]
 }
