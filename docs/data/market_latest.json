@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T12:43:37.961027+00:00",
+  "fetched_at": "2026-12-03T16:56:19.983242+00:00",
   "tiers": {
     "official": {
       "my": "တရားဝင် (ဗဟိုဘဏ်)",
@@ -25,16 +25,16 @@
     "note": null,
     "rates": {
       "USD": 2100.0,
-      "EUR": 2291.94,
-      "SGD": 1627.47,
-      "THB": 62.03,
-      "CNY": 315.54,
-      "JPY": 1314.14,
-      "MYR": 508.35,
-      "INR": 22.73,
-      "KRW": 158.32,
-      "AUD": 1396.5,
-      "GBP": 2745.33
+      "EUR": 2272.1,
+      "SGD": 1621.81,
+      "THB": 61.87,
+      "CNY": 315.34,
+      "JPY": 1306.54,
+      "MYR": 503.3,
+      "INR": 22.55,
+      "KRW": 158.86,
+      "AUD": 1391.25,
+      "GBP": 2722.23
     },
     "per_100": [
       "IDR",
@@ -44,7 +44,7 @@
       "LAK",
       "VND"
     ],
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-03"
   },
   "world_gold": {
     "tier": "global",
@@ -58,20 +58,20 @@
     "status": "ok",
     "note": null,
     "index": "MYANPIX",
-    "close": 866.21,
-    "change": -3.8,
-    "change_pct": -0.44,
-    "volume": 5166.0,
-    "value_mmk": 54566300.0,
+    "close": 873.66,
+    "change": 7.45,
+    "change_pct": 0.86,
+    "volume": 5868.0,
+    "value_mmk": 61610400.0,
     "listed": 8,
-    "market_cap_mil_mmk": 1643093.0,
-    "as_of": "2026-12-02"
+    "market_cap_mil_mmk": 1657226.0,
+    "as_of": "2026-12-03"
   },
   "stocks": {
     "tier": "exchange",
     "status": "ok",
     "note": null,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "stocks": [
       {
         "code": "FMI",
@@ -80,11 +80,11 @@
         "close": 20500.0,
         "change": 0.0,
         "change_pct": 0.0,
-        "open": 20500.0,
-        "high": 20500.0,
+        "open": 21000.0,
+        "high": 21000.0,
         "low": 20500.0,
-        "volume": 854.0,
-        "value_mmk": 17507000.0,
+        "volume": 1127.0,
+        "value_mmk": 23105000.0,
         "listed_shares": 33109694.0,
         "market_cap_mil_mmk": 678749.0
       },
@@ -92,74 +92,74 @@
         "code": "MTSH",
         "name": "Myanmar Thilawa SEZ Holdings",
         "number": "00002",
-        "close": 8600.0,
-        "change": -200.0,
-        "change_pct": 2.27,
-        "open": 8800.0,
-        "high": 8800.0,
+        "close": 8700.0,
+        "change": 100.0,
+        "change_pct": 1.16,
+        "open": 8600.0,
+        "high": 8700.0,
         "low": 8600.0,
-        "volume": 4041.0,
-        "value_mmk": 35222500.0,
+        "volume": 4214.0,
+        "value_mmk": 36641800.0,
         "listed_shares": 38929150.0,
-        "market_cap_mil_mmk": 334791.0
+        "market_cap_mil_mmk": 338684.0
       },
       {
         "code": "MCB",
         "name": "Myanmar Citizens Bank",
         "number": "00003",
-        "close": 13500.0,
-        "change": 0.0,
-        "change_pct": 0.0,
-        "open": 13500.0,
-        "high": 13500.0,
-        "low": 13500.0,
-        "volume": 1.0,
-        "value_mmk": 13500.0,
+        "close": 14000.0,
+        "change": 500.0,
+        "change_pct": 3.7,
+        "open": 14000.0,
+        "high": 14000.0,
+        "low": 14000.0,
+        "volume": 51.0,
+        "value_mmk": 714000.0,
         "listed_shares": 10400986.0,
-        "market_cap_mil_mmk": 140413.0
+        "market_cap_mil_mmk": 145614.0
       },
       {
         "code": "FPB",
         "name": "First Private Bank",
         "number": "00004",
-        "close": 7000.0,
-        "change": 0.0,
-        "change_pct": 0.0,
-        "open": 7000.0,
+        "close": 7100.0,
+        "change": 100.0,
+        "change_pct": 1.43,
+        "open": 7100.0,
         "high": 7100.0,
-        "low": 7000.0,
-        "volume": 164.0,
-        "value_mmk": 1154000.0,
+        "low": 7100.0,
+        "volume": 36.0,
+        "value_mmk": 255600.0,
         "listed_shares": 31144738.0,
-        "market_cap_mil_mmk": 218013.0
+        "market_cap_mil_mmk": 221128.0
       },
       {
         "code": "TMH",
         "name": "TMH Telecom",
         "number": "00005",
-        "close": 3150.0,
-        "change": 50.0,
-        "change_pct": 1.61,
+        "close": 3300.0,
+        "change": 150.0,
+        "change_pct": 4.76,
         "open": 3150.0,
-        "high": 3150.0,
+        "high": 3300.0,
         "low": 3150.0,
-        "volume": 3.0,
-        "value_mmk": 9450.0,
+        "volume": 102.0,
+        "value_mmk": 336300.0,
         "listed_shares": 12823224.0,
-        "market_cap_mil_mmk": 40393.0
+        "market_cap_mil_mmk": 42317.0
       },
       {
         "code": "EFR",
         "name": "Ever Flow River Group",
         "number": "00006",
         "close": 1650.0,
-        "change": 50.0,
-        "change_pct": 3.13,
+        "change": 0.0,
+        "change_pct": 0.0,
         "open": 1650.0,
         "high": 1650.0,
         "low": 1650.0,
-        "volume": 1.0,
-        "value_mmk": 1650.0,
+        "volume": 338.0,
+        "value_mmk": 557700.0,
         "listed_shares": 19977223.0,
         "market_cap_mil_mmk": 32962.0
       },
@@ -168,13 +168,13 @@
         "name": "Amata Holding",
         "number": "00007",
         "close": 4100.0,
-        "change": -100.0,
-        "change_pct": 2.38,
+        "change": 0.0,
+        "change_pct": 0.0,
         "open": 4100.0,
         "high": 4100.0,
         "low": 4100.0,
-        "volume": 2.0,
-        "value_mmk": 8200.0,
+        "volume": 0.0,
+        "value_mmk": 0.0,
         "listed_shares": 10497598.0,
         "market_cap_mil_mmk": 43040.0
       },
@@ -188,8 +188,8 @@
         "open": 6500.0,
         "high": 6500.0,
         "low": 6500.0,
-        "volume": 100.0,
-        "value_mmk": 650000.0,
+        "volume": 0.0,
+        "value_mmk": 0.0,
         "listed_shares": 23804946.0,
         "market_cap_mil_mmk": 154732.0
       }
@@ -203,19 +203,19 @@
         "premium_pct": 151.4
       },
       "THB": {
-        "official": 62.03,
+        "official": 61.87,
         "street": 156.36,
-        "premium_pct": 152.1
+        "premium_pct": 152.7
       },
       "CNY": {
-        "official": 315.54,
+        "official": 315.34,
         "street": 797,
-        "premium_pct": 152.6
+        "premium_pct": 152.7
       },
       "SGD": {
-        "official": 1627.47,
+        "official": 1621.81,
         "street": 4110,
-        "premium_pct": 152.5
+        "premium_pct": 153.4
       }
     },
     "fx_spread": {
