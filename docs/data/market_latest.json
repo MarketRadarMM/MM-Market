@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T22:13:04.888148+00:00",
+  "fetched_at": "2026-12-05T22:01:38.261041+00:00",
   "tiers": {
     "official": {
       "my": "တရားဝင် (ဗဟိုဘဏ်)",
@@ -49,7 +49,7 @@
   "world_gold": {
     "tier": "global",
     "status": "error",
-    "note": "ConnectTimeout",
+    "note": "HTTP 404",
     "xau_usd": null,
     "as_of": null
   },
@@ -199,30 +199,30 @@
     "fx_premium": {
       "USD": {
         "official": 2100.0,
-        "street": 5280,
-        "premium_pct": 151.4
+        "street": 5380,
+        "premium_pct": 156.2
       },
       "THB": {
         "official": 61.87,
-        "street": 156.36,
-        "premium_pct": 152.7
+        "street": 161.75,
+        "premium_pct": 161.4
       },
       "CNY": {
         "official": 315.34,
-        "street": 797,
-        "premium_pct": 152.7
+        "street": 812,
+        "premium_pct": 157.5
       },
       "SGD": {
         "official": 1621.81,
-        "street": 4110,
-        "premium_pct": 153.4
+        "street": 4236,
+        "premium_pct": 161.2
       }
     },
     "fx_spread": {
       "cbm_usd_mmk": 2100.0,
-      "street_usd_mmk": 5280,
-      "premium_pct": 151.4
+      "street_usd_mmk": 5380,
+      "premium_pct": 156.2
     },
-    "implied_xau_usd": 3636.1
+    "implied_xau_usd": 3599.8
   }
 }
