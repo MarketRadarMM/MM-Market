@@ -1,6 +1,167 @@
 {
- "generated_at": "2026-12-07T00:06:05+00:00",
+ "generated_at": "2026-12-07T07:55:54+00:00",
  "signals": [
+  {
+   "ts": "2026-12-07T07:55:54+00:00",
+   "title": "Deputy Commander-in-Chief of Defence Services Commander-in-Chief (Army) General Kyaw Swa Lin addresses opening ceremony of 9th UN Peacekeeping Course",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnE2VkFoemMtMGRHeUFvQXNrcHY2U3U2dzJGMi1fbGZnV2hudGgtNVZLV3JaMC1BUlJPenBlc0xFdzg3a3B4WVVUekFTZWZ1aXBqSndFUy1XMndrY1FPSE9QNmFtTjZtcEtxMjF6M3JrWjlHRGk3UVlUS1p3alFxdkhTUFZFeGNMWGpoN0I2UVVVa0I1R2ozSlZYbE82S3plS0RDWmh6dkxRaFJFWHp6T25CVmp3MGp1TFFabzBGWQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:54+00:00",
+   "title": "Deputy Commander-in-Chief of Defence Services Commander-in-Chief (Army) General Kyaw Swa Lin attends 27",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDhHNWVoemFPRmFUM0pERjdYRGdUekFpUl9icG9qZHo2ejhfR2NxUlRkU2JWSHd6UEhEX2QxbVlReTFYT3ZRMmoyeWxTY0NEaFJUVHZ6TFpfeTY0VEZCN19BeEZqVjdiM2otT2piQU5mYk9RUDNWUzlhT0luMFJHenRUVHRTVUc5NmVtOEtMQjZkOVNmNXcwdmFheVJLc3hWdm1fUksxcDRKR2xSRjhxOGw5aXo0ekp5?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:54+00:00",
+   "title": "19th Intra-Military Performing Arts, Anyeint, Drama and Magic Show Competitions openCommander-in-Chief of Defence Services General Ye Win Oo delivers address",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzg2RDY5b2s0U2M1MFV0ejd2aUNOaERuMVh5NWtFZDFMLThfN0ZCa3FhcHhjemtxcFo0dXhxdWlWQXVPa20xaDhvSXI5bnpxR2sxSi1kUG1FVEtFUnUxSm5uOVBGVTZWY3FkWVV1SUxlNll5QWh6bFBYVjMzSzNjcl9RbUk4dk1mOEZrMmwxalFxVHkxOTJPdmRxSW1zRXpaemZZaTA3U0NMdjRIQmRCTzdQVlBHak92RVdHdTc5ZHNQUQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:54+00:00",
+   "title": "Coordination meeting on India-Myanmar-Thailand (IMT) Trilateral Highway project and Kaladan Multi-Modal Transit Transport Project held, with an address by President of the Republic of the Union of Myanmar U Min Aung Hlaing Sector-wise efforts should be",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaDJPUm1laUJWSGxZRy14TXZqRU95NVpmZzV2U1hOSl8zWnZYT2VXVFVVY1FsUUJiUDl5WVZNcENiemx1QlJ1RURpby02M1dWRjJnVFIwQVZpcUpLVFBPd01XWFhsQmNfZFdfRGtfdF9hX2FrbGczZXlRYnUtWXNwWlVKaDdlWDlwd0QzWXRHM2Myb2E0NzdjME5iWjU4Q0pDMUZqQ0JBU0FPN0tCNGxqbVNiLWFFX1ZSNEstYmhETS1EZXJmYnVRQl9GTQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:53+00:00",
+   "title": "136 PDF members rejoin society in Sagaing Region",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzWmxhQjN5ZEZNNnVBRm9LTlpsUUtZUWFWU1FLTlgtYjRSOFJZTWl5azZEUnpXbUY3amJTcTNQY09HXzk1d1ZMWmRwam9za2w4SmFOelMydnVaclZBSDcySTc4eDM4TnBrN3NvTXFSaEh1ZVk3dUxwQW15VEJCQQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Taninthayi Region Harvests over 88,000 Acres of Monsoon Paddy by End of November",
+   "source": "GNLM",
+   "markets": [
+    {
+     "market": "rice",
+     "direction": "neutral",
+     "confidence": 0.5,
+     "rationale": "Rice-market story — read for direction"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnFEY0IyZ3d4ZG03MndSc0RwVWstYWN3Wnkxbnp5NlU5T0xhTHdtSnFWWWFzaXEwWk5BSVVzV3hmN2VJOF96d1JzNHR3eE50aENDdTBJSjBxdWRtS3VaLTJEeGNkS0xlODEwbUZKclItbnc4Q3NyQ2tYRXZaMGp5NVFoeHB5d0NKczNnanFpRVNldEtOdXU0bGlIMEhaN09oVFRqRU1YOA?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "9th 47-member SSMNC continues second-day session of 6th meeting",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2hKVkpLcHEtdlRhYlFnd200bVBtR3NmLVZsZWdQNmtsMVYtRmEtdUkwYU5xcHp4bTR4NUppdzR1RC1HWWJ2dU92cEVZNEphVFJocUZqeUZvY0xxN241c1d3SGRmbkJWRnAtd0FLQVNCa2RSZ3ZVRGJUYkNaelVJb25CdzBraEEwSWJ4Q2FiNlN5UQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Tatmadaw Interests Must Come First",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEVnFmRnAtelZPYlowU3JFLXl0SkZnenA5aWVxRlpEQzVKd3VDVWV0cWp4VF9qYXJvVjh6UVh6MTFRX2VfcDBPOUxRZTVYUHZDdjJPNzVSRzZocUY2YnVxRDRJdGpFdmpHTWg4?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "MoALI Union Minister calls for sustainable livestock development, stronger technical capacity and increased domestic production",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPckNCbjZVUWtGU2pCLTVxNm9YZS1XLXl3Uk5mc3p1dWM0RWJIRkYxNllkTGtoMzZ5c29peUJ0ZzJxeUttTDNFbl95eW43M0xTWDhiRnVTU1Q1cXB4Rkk0QkZsQjRTNmtZQUN4MERRLVJ1YnJiNkNoclpzekM3WlJZRG5NQU5LYkR0d0VVRkQzTml6ZkZRZl9zWTlsSmVhS0FmemJZR0RESnRKOGR1WkdyeEJfS2gyMEFSN3ZvcDJpUjFkM3lMOEZreXR3cFV1a1RJaDFzc2xoT0RJblVyQlZ1TnNWajl0QQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Myanmar displays booth at Los Angeles International Trade Forum and Expo",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHJEUDk5SGRIdTQ0bVptcTl6WmdNNk10ZjB6REJIRGtmREtmbGFXOFBRU19keDVVNzY1M1lNdDJNVFFUOENXLWc4eFFPMko2aWlVUmFzRk9scTdzR3dyLThyUXJTVXlpZU9Ybm9xMS1WQkhhdkloZ1ZUZm9fc09hc2tibkJzRV9fQ0xLNEVubkJyLURNWFY4YXU3eDMtQQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Ayeyawady Region Pushes for Modernized Farming and Livestock Expansion",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2RoaG9pZTJmVWJtRzdkZGRicjdUZlpIYlN6U0JJZjczcXhLS1Y2cTNvUXlXSkJZSGtWOFhCd2FfLW5PYW1MazJIeU54cG5YOUQydWViV1dMSmxObmZtUFg1bEs4WFFNOHZwZGhVTUFWMXQ0Y0loajljSW9FSmY0MnA1eWhTaVlFR05wQUlQNUpCRGM0amxWZE9Zdw?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Dawei records new temperature highs from October to December",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWJnVWNjMm5VdUl6MGJVUkduVHFUMF9CVzBpWkRFOThVUEs1RGtDSENFOXhaZUtmeW13ZlJhbjRCamk2X2IzUm5JWDcyZ0FCLXZNcTZnb0JGRF9yRnRKLTl0cG9fVk1pSXZhU2U1RzVTOS1QYU9vMHpzYzhIalo1bVhMdEQ3YU5fOUNZbGZB?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Systematic demolition continues in Shwe Kokko Phase II crackdown",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemN0akNaMUtoRklTSl84c3BLZHpzNE8tUFZVcGFjc1NFc2piVWtKanFfSWpTMmdfUGM4eFAzMjZ2WW1BSEtuUjBUYTNUaEVfLUNpYmNzeXZNZDlzNm5VSDA4bGhkTWZ4bWxmc0MzdWtpMnFWN2lEZ3ZreHU4TVh2b2ljNVBkalAtVUZtRGFyOTNCX2U0QVE?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Damaged Churches and Hospital Facilities Inspected in Falam",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjBBanViZkNvNlo0dzlZY2NtVTJ5dDQtRWdQaVY2bk95bUhjaEpZa0k5cE9rbUI1blFiaHJlWnlrUGg1RnlBUW4ybG83Znoxd190cGtEcUtCcXh6SFBYNEttUmN6YWhfWDRPQWZkX0g2YnV4UFNLQTVKMTEzQlc0cms0WS1pU2s5bmY1Mg?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "3-Day Rakhine State Day Festivities Set for Yangon",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnNvaWU3NWpGb1ZnZWNYbXhvd1dvckZTemtnWEpGR3VMZm5vX19VYmUtN0FYR2Z1dUlLbkhrejk4d0lpeG5EWEY2bnFfRkcyY2NRVG1mZzF3M1R3N2lwSXZVb2hBeU5Td1pKcC1qdGVJTk1PVzJab3VhVG9zclJiYQ?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Dredging Begins on Ayeyawady Secondary Channel to Curb Myitkyina Flooding",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTlKMG1xbGxiVXd1ZUFkcUdQSXV4VnlXSEZDSkN4MUZLb1JCSVdnS2V6QXJIMUpWNW5BT3plYTlYZHhzMWU5OGMtejJTS3Z5X1dld3ZKdy1KX1ozMlp4X0VoaTk1QTNMRXVxcF9DLXNXN0s2bldHWnhzUnktTHFzcmRIaEdEZzY4Wm1zNUdOeWlDNi1ibUxrSlMwQW04RUU?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:52+00:00",
+   "title": "Frontline troops welcomed back in Kayin State",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xZjVseEJjZVdyQ2pqUWtvR2FnTVhvbTNZNkRuUXNqd1dZTVM1U1NjVS1OZmdiSHVlOG9keG5GellmODE2UjVhR3RJS01wOFpjd00tdmZVSnBaVWtWNlVHMEpCUTVHbmpnYXJQMDNlLXlGZzdvZUN1bHRn?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:51+00:00",
+   "title": "Malaysia Starts Second Round of Repatriations to Myanmar",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGFMUVhoUDhYSFNDTFBoMGhhTVVMbW9oRVhkY1Y0Z21xRENQSTJvT2Q4VVJYZ19ncm5mdXptSnhYc1BMMFFDejlIS2FMWjV2dUdscE9ZUXBqakpzVGNoR1JtM3hwTHhhZDgxSTI4dTVxV3Q5b0pvZ0wxVkNXcXlaYXhCSFNyOVljeHIwQ1dQN081UTZtLVpuUE95OFg1NGs?oc=5"
+  },
+  {
+   "ts": "2026-12-07T07:55:50+00:00",
+   "title": "ဗိုလ်မှူးချုပ် ကျော်ဟန်နှင့် ထိုင်းနိုင်ငံသား ၈၀၀ ကျော် အလဲအလှယ်လုပ်ရန် ညှိနှိုင်းနေခြင်းမရှိဟု ထိုင်းနိုင်ငံခြားရေးဝန်ကြီး ပြော",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/82822/"
+  },
+  {
+   "ts": "2026-12-07T07:55:49+00:00",
+   "title": "Thailand denies negotiations to exchange AA leader for 800 Thai nationals",
+   "source": "Myanmar Now (EN)",
+   "markets": [],
+   "url": "https://myanmar-now.org/en/news/thailand-denies-negotiations-to-exchange-aa-leader-for-800-thai-nationals/"
+  },
+  {
+   "ts": "2026-12-07T07:55:49+00:00",
+   "title": "Malaysia starts second round of repatriations to Myanmar",
+   "source": "Myanmar Now (EN)",
+   "markets": [],
+   "url": "https://myanmar-now.org/en/news/malaysia-starts-second-round-of-repatriations-to-myanmar/"
+  },
+  {
+   "ts": "2026-12-07T07:55:48+00:00",
+   "title": "မြန်မာ့အရေး ကုလသမဂ္ဂကောင်စီ ၂ ခု နယူးယောက်နဲ့ ဂျနီဗာမှာ တစ်ရက်တည်း ဆွေးနွေးမယ်",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.co.uk/burmese/live/cqlykj2411rpt?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-07T00:06:04+00:00",
    "title": "Myanmar participates in 2026 Belt and Road GCCAC in Beijing",
@@ -1953,174 +2114,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSVlRTF9lVnd6cmo1QVNCazFqaWFBUlBielJWR1VyMXJJcUp0VjdHRl92ek5QZVRxc3Y0cjFHSU9BTEtrX2xuQS1EeFdodWNGMDZuRllQUVBYNHlvbW9ES2NKNUxqanhXU1E3bll0NDhMeTRnTXNmVlIzbDZqVlMyamlITmNKN0pxejBJ?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:40+00:00",
-   "title": "MoIP Deputy Minister receives UNRC/HC ai",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pUF9yS1VqRGhNRVYtODNld0MzLVBERXNXOEJYWi13c3BiZFZlMUFTaDh2TEpKTXJ3aGRNUzlIc0pyLTZvWlJMZk1jOXQ4RV9ab29kX3dJZW1Bc3FONEs3aUg0VGxRRFVweEJ1U0pGSFRUOUk?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:40+00:00",
-   "title": "Pindaya sees largest wheat areas",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iVkQ4MTZONkQ4Ql8wQlo5alM5SEsxX2JmNlNmV1N3cGZjRmMyZEkwQlJHQ2xRT2s5d1gzYWpMWkxTSklEQ0Y1NFFCOUhLM19aSnNhaEg0bjNmcHU3cDZKeVViZ0FBQkMw?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Fuel price caps rollback for third straight week",
-   "source": "GNLM",
-   "markets": [
-    {
-     "market": "fuel",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "Fuel-market story — read for direction"
-    }
-   ],
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0a0pCY3BNNTFDckpGa3RQYkIwWlQ0Z2ZBLU9rYnR2dXpUZ3MtT2RlWlZfYUh3S3RjaHcxNXVoa3pwMDFEbnpub0RqcWNQZk5Xck8wMWZfRklVX1JSZHdhbEFSVkktLVlRRkV3Tzg5WkdvV0hkWlJxelozM1V4UQ?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Bangladesh-Myanmar Chamber of Commerce officially opens in Yangon",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlhyTWVZdG5vQzRIb0JPU2xKQW9GZU1TVENHOHpZM19FeW5IcXRjTWNyZ3p3YlRoSEdQbG1iYzJvMmxZZDhJZHp0a2hmcndGV0x2VzIzMDRaUHRNaW9HR1VYdGRzcVdydm9Lc1ZwSWNDbVh5aXhzMkFMQVB5Mm1TbXFXQmpmSjlsR2t6c2FVemFEOEta?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "830 Thai nationals detained in Myawady illegal gambling crackdown",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHEzamFyMU5Ca0Q0dVpZQzdfTGQ0UkVONHV3MzBVSjBCcDAxM1NPTXBubGtZZTBvTkJqVlhmQ3dNWFIyMXV2SlV1RHNELUJKN0Ezc1RQRGZrWVViLW5hUUJxTFFRQXIyYXJJNmd6dDJ5X1RyNVM0V2F0OWUzek1wUmFSOWlXNnVGMUR4VFJCOXUzenNq?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "YRIC approves 3 new investment projects, creating 458 jobs in Nov",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNjhXMFh5aTNNY1R3VElpSGY5NGRZT29TYXE3eXFNbFNIYng2c1NIZXAyOWtTcTl4eWtWOUZkdHhoanVnRnRDbnV5YWxuekRNZGlJWHlULTV0SFpzeURDTnhDeGFuTGktV0F0MU9HRkJSVHJjVlRBR1c0UmxtYWFFc0MzUHpPREdEbWZpQ2pFbmFDeVk?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "MoFA Deputy Minister receives UNRC/HC ai",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XUkpKcG5Tc3VZTm4zTHJ6OF9qZE5PdXRGY1I4ZEhjeDlWb09uV2pFTFMxLTNPUUx3SlJyZUQtR0pVNkRQRnlLVG1YU2pQanNzR1hheE9sMTRFYmxDTUpfYTJDOUtDcjBSQkNvelFudzYwS28?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Hot-Air Balloon Craze Lifts Bagan Tourism",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fb2YwZ0pMdW93VHAtZ19qdG16dTFLblZFMjRDbnZCZ1pncHk3TGFjV0xIOHBIamQ5ZGNYdmxaYVgxREtRdFd6dVF4X0R0azFZUFJQTnBodEdWY1Q0c3Z6S01ua3ZrS2lWazN1ZXBFang2YVEz?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Myitkyina’s tube well drilling work inspected",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pcGFTdlRfd2RtbHNrQ1B3c0hoQzZfM0dPT1FOb2JqYUpCVWY1R1o4S3lfelJwLVlMRXRHejEyOGpqMTFCM2NCVTFHZDlESmVsS09vQ0w5VkZ3dnZDVm5tOWJvb2lveDhta0NrMUwxMlhWbFJyWnBxTA?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "AQI for November 2026 released",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wX2FERU5hczNEM1NrVWt0b3hPZ2RuQmlkTkRiRkxXU05SZ3VsNmpSVmtwTDBZUk9ydnZEaUI5dGV0Zll1RFJuSWxCaXBGTmxJeFhaNklmYlROOVRENjRCTXBHTmtJdw?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "25th Traditional Myanmar Medicine Practitioners Conference and Traditional Myanmar Medicine Symposium kick off",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMl9mQ2o3c1hTQTFPSS1nRjI3RVZiWjRQZGVTRi0wa2R0SFp5R1drZ0ZUVjBGb1JYRkFGek1nd1FLUUR0VzQxYTRHUF9NTllhRERwRkdYYzcydUs3MUhPY1A4RG1fOHI2YUpsSFRyNWlMXzFwNmZxbUtOS0RTRU55Q0FBZnRqRXV3UjVqNm5LNWZjY2h4WHhCdzVzelVWVEtsTklmdnY1Yk9XbTNWNlJaQm55UXpHNl93Qk9PZlpoZlFLMzM1eDlyTGRhQTd3QzY4?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Myanmar joins World Buddhist Sangha Council opening in Colombo",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUtETml3RXh6QlhnMmZKNEVIWExnWGRqem1hVmlMeGF6UFdpSlpBTEZYYjExU3VieEVlcS1Ma3NEUHM2cmRkUnpwT2FkZHlBekJFbVdEcEdidFJHb2I5Z0M5a2hBWTZ1cG1mQmlZM1dVRkpUdnl2THMxWFpPaVRUZmgtX1JPTnRMTldWTGNYMUY?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Myanmar wins 22 medals at 6th Asian Vovinam Championships 2026",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQnRRZzlvelNIeEduOUM4b0RvZ1lnWWx3Qk1xanBVeHdyQ0RQZVBGTmlnNW8tMEZycWJGcGdFaFA4bGZGNzVmUjlkWFIwQ19leW5GN2pTaHZaLXhfY1A3a0VjSjdzRmRQZzNETE1MVnllOUdTVXhpVzV5YVBNVWxLZXFEazhSeTYtN29ZWFBxc0k?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Myanmar attends World Buddhist Sangha Council opening in Colombo, Sri Lanka",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmVtUnNJZThhOGFUaUt2aGRpY2pXVU53c3hXUXR5SzRkMG95OHp0WGszZTQyamtBTElrR2xzdnM0YldwZTdKWTFkVXlkckZtYkxNZW9rUjM1dHBKcnBya1RjY0RRdHR1U05QZHI5Zjh4b0otZ0tMZ0JmdHRWS3FncGFtdGt3azZ3NlRkY0RrZGZmbUV4LTllM2VtU0dwNUpM?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Pyithu Hluttaw Speaker receives NCC Chair",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtZ0ZVN21NdzZZdGdSRFBQQU45TENOVTN6NUpJQklkaE9VRl8xR3NmU2NFRV96WldKOEJOYmtDdEJrbmVFZkI2Q1o1cm9xd05GY05ObHluLUJwaW1Vc3NEME1UY3FpS1hPYUhONWlKeGZpdDd5?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "Ceremony for completion of urban planning training course held",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM29xeXNwX18tSHA4VG9EazQ1WWE0emZmenRhSGVMTVhKTk1yOUowb0VNQ00wUWY3UVBWa281emNub0JCSmd5STBZcU9KSWdKeFh1SGhfVHByN204RWhYTGpNRmxjWUJOeFh0QmtYdWtrZTY4UnMtMHd1MjRIV2QxcXR1bkhaVEx3dXoyblJGODU?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "MSWRR Union Minister receives UNRC/HC ai",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqV2dlTVlDbDhhZExfR2VsSXhoRGlvdTljQXpfbHVqMXNsQjE4eUVUeElCMFQ4NVhHYm5mVkY1bmMtbmRjejU4YUg0MzYzdm94aEhsWUZhdl9nRVZ0M3FNQ3ZTNC1ET2RXajlpeHdBZVJRbGM?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "World AIDS Day 2026: Ending AIDS Starts with Access: Bringing HIV Services Within Everyone’s Reach",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1hOamhVTWc2SURHSjgwMmp5YmRCbE5JOFoyZ2pSSE9kdEF0SUxkWDNNV2RocWx3bFJISDdzM2NjZFEta18xaUxLNEZSN0VObFRaTEg3aW9XLWNJTi1UN1lhYUxtQTl0NmJ0ajcyYmxfSWFCNldYS2U3aXBudXlRa1A3SmZfSWlRM08yLV8yc3JMSUZBVXJDUmdvRktwNy1paHd0cXJUSmFPSHo4QWxPbUY0cWdEb3BObHF0aA?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "1 December 2026",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85R1oxdWh0RndtSTJ2UEJKbC1tUGQta1RMdUxSVW1rRFJHdGVwR2VJSG02eWhCWDRPODJTNU1MTWVTOWUzUjltaHFVMkRqbEFOY1E?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:38+00:00",
-   "title": "2 December 2026",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nT1M5WjN1WDV5cktSTHRmMy1yRVpicU5QNEowRUJUbm0tTzRGd3ZJWDdrTWU0TnNYUTA1VjN0bkpPc01VajJwWEFCRkJENVlGdEE?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:36+00:00",
-   "title": "Business | Myanmar Gold Price Surges to Record High Amid Economic Turmoil",
-   "source": "Irrawaddy",
-   "markets": [
-    {
-     "market": "gold",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "Direct gold-market story"
-    }
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVpMMXU2WTkyZDByTW00RHF1eHZBN1RobWNHc0RER1ExYlNRYXBWdlRrLVNMcm9JU2Q5enlfcmFOaGdjZ2xnZFNZblp1czNOWERHWDFxbnc5VG04TjVXczZaY2dvLU9hV0hTQjkwSjhld0pWYzJnNkdHUU5QRG5xd3pZSml2Y1dPTEkzTzVlWFJwSzZwWm9ScmZXd0JRVkZkeFUtbw?oc=5"
-  },
-  {
-   "ts": "2026-12-01T23:02:36+00:00",
-   "title": "Amnesty Urges UN Security Council to Refer Myanmar Atrocities to ICC",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGg3ZzB5NGRaOEQxdUtmWXVIT1JjcW9PNllua0VsbFlkamlQX05TdkZRdjdZRlpQX0d0Q0VBNmQzZGxlMEROWGVieTc3NDRBNC1TeFlKQlNVbmNtaUtPUkNQclFGYmRIU2hwUW9YeDN5cWRha1l5S2JZRUlSZ2wzajNVcWFtRGJncjFpbnVUOVFGa1FiWHJjNlhybERGZHFPLUk2MTk4TTA3VmtZaUotMUZaUDdZcFE3ck53Y1pyWWZ3bXF0OFg4bGlR?oc=5"
   }
  ]
 }
