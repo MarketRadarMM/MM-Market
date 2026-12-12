@@ -1,11 +1,11 @@
 {
   "source": "community",
-  "fetched_at": "2026-12-11T07:21:02.293729+00:00",
-  "status": "stale",
+  "fetched_at": "2026-12-12T07:16:44.836858+00:00",
+  "status": "ok",
   "confidence": "amber",
-  "posted_at": "2026-12-05T05:15:43+00:00",
-  "post_date": "2026-12-05",
-  "age_hours": 146.1,
+  "posted_at": "2026-12-12T05:35:04+00:00",
+  "post_date": "2026-12-12",
+  "age_hours": 1.7,
   "labels": {
     "gold_16pe": {
       "my": "အခေါက်ရွှေ (စနစ်ဟောင်း)",
@@ -39,27 +39,27 @@
   "unit": "MMK per tical (ကျပ်သား); ရောင်းဈေး unless marked",
   "values": {
     "gold": {
-      "gold_16pe": 10340000,
-      "gold_15pe": 9720000
+      "gold_16pe": 10460000,
+      "gold_15pe": 9820000
     },
     "fx": {
-      "USD": 5380,
-      "THB": 161.75,
-      "SGD": 4236,
-      "JPY": 34.34,
-      "AUD": 3765,
-      "CNY": 812
+      "USD": 5340,
+      "THB": 159.89,
+      "SGD": 4187,
+      "JPY": 33.94,
+      "AUD": 3722,
+      "CNY": 802
     },
     "fuel": {
-      "MDY_92": 3470,
-      "MDY_95": 3555,
-      "YGN_92": 3315,
-      "YGN_95": 3400
+      "MDY_92": 3415,
+      "MDY_95": 3500,
+      "YGN_92": 3260,
+      "YGN_95": 3345
     }
   },
   "source_disclaimer_my": "ခန့်မှန်းဈေးသာဖြစ်ပြီး တစ်နေရာနှင့်တစ်နေရာ ကွာဟနိုင်ပါသည်",
   "source_disclaimer_en": "Estimates only; prices vary by location",
-  "posted_at_mmt": "2026-12-05T11:45:43+06:30",
+  "posted_at_mmt": "2026-12-12T12:05:04+06:30",
   "source_label_my": "လူမှုကွန်ရက်မှ စုစည်းသည်",
   "source_label_en": "community-reported"
 }
