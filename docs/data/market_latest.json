@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T07:12:49.978535+00:00",
+  "fetched_at": "2026-12-16T22:23:45.628775+00:00",
   "tiers": {
     "official": {
       "my": "တရားဝင် (ဗဟိုဘဏ်)",
@@ -25,16 +25,16 @@
     "note": null,
     "rates": {
       "USD": 2100.0,
-      "EUR": 2255.51,
-      "SGD": 1615.57,
-      "THB": 61.84,
-      "CNY": 313.55,
-      "JPY": 1297.82,
+      "EUR": 2251.73,
+      "SGD": 1611.73,
+      "THB": 61.76,
+      "CNY": 312.91,
+      "JPY": 1295.62,
       "MYR": 502.27,
-      "INR": 22.81,
-      "KRW": 156.85,
-      "AUD": 1355.24,
-      "GBP": 2696.72
+      "INR": 22.8,
+      "KRW": 154.75,
+      "AUD": 1345.89,
+      "GBP": 2684.96
     },
     "per_100": [
       "IDR",
@@ -44,7 +44,7 @@
       "LAK",
       "VND"
     ],
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
   },
   "world_gold": {
     "tier": "global",
@@ -203,19 +203,19 @@
         "premium_pct": 154.3
       },
       "THB": {
-        "official": 61.84,
+        "official": 61.76,
         "street": 159.89,
-        "premium_pct": 158.6
+        "premium_pct": 158.9
       },
       "CNY": {
-        "official": 313.55,
+        "official": 312.91,
         "street": 802,
-        "premium_pct": 155.8
+        "premium_pct": 156.3
       },
       "SGD": {
-        "official": 1615.57,
+        "official": 1611.73,
         "street": 4187,
-        "premium_pct": 159.2
+        "premium_pct": 159.8
       }
     },
     "fx_spread": {
