@@ -1,6 +1,27 @@
 {
- "generated_at": "2026-12-17T19:15:27+00:00",
+ "generated_at": "2026-12-17T23:00:34+00:00",
  "signals": [
+  {
+   "ts": "2026-12-17T23:00:34+00:00",
+   "title": "on the Commemoration of the 8th Anniversary of the Anti-Trafficking in",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoWDREVTN2X1ZORUFSWVpJaDc1LXpLaUVObHpzRkVOZUl3Zy16UkhrQVNEeWRVVGFJTnRQYTRCMXAwVnZid3pZ?oc=5"
+  },
+  {
+   "ts": "2026-12-17T23:00:33+00:00",
+   "title": "Dignity, Provisions, and a Five-Mile Journey",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SX3ZRU19QNGhlUWF1WkU5T2VfeU9mZXpzOHlEbUt0V254OGlLRkFsM2x0Wlg5QzZRZTlicnBhX2N4TnZzSGdNRi1kN1M2blJ1N3RELVRwNlpnbTJNcU9RNkVuckd2OGRUTDMtZmlJV1FVOHZmOXc?oc=5"
+  },
+  {
+   "ts": "2026-12-17T23:00:33+00:00",
+   "title": "Career Break or Career Brake? A Science Teacher at a Crossroads",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2hzQmpoUndKS1JZWjFoaEtIOXdHZEFveENYVUM0dmxkeDFtOTVrNkM5dTZNRmFGQndQdHdWdmJtRm5rcHloNGhJcUlXaVZCcUFtMjlSYndkR3Z5UHVxbXNDVkNOTnV2djhXMkNKOUpJUDRsZTVHLWhwcnBYS1pOVzdNZkxjcVBhNXFGN3JIUEo?oc=5"
+  },
   {
    "ts": "2026-12-17T19:15:27+00:00",
    "title": "Commander-in-Chief of Defence Services General Ye Win Oo welcomed by Lao Deputy Minister of National Defence and Chief of the General Staff Department, lays wreath to pay tribute at Unknown Soldier Monument",
@@ -2209,27 +2230,6 @@
    "source": "Irrawaddy",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nUmV1eU1xSTdSb0s5b01pdGs5YnBtQV9YMzRNWm1Gb1Z2RXVxajd3NE9vcGZONkRDbjhkaUF6a2ZlNFJ0ZmNNdlBWTmZfNXZyNXBMcg?oc=5"
-  },
-  {
-   "ts": "2026-12-11T17:59:03+00:00",
-   "title": "Direct Moscow-Pyongyang flights remain limited as Russian tourists prefer Europe",
-   "source": "RFA (EN)",
-   "markets": [],
-   "url": "https://rfa.org/english/korea/2026/12/11/north-korea-russia-moscow-pyongyang-direct-flight/"
-  },
-  {
-   "ts": "2026-12-11T17:59:03+00:00",
-   "title": "ကန့်ဘလူနယ်မှ ပျူစောထီးရွာကို စီးနင်းပြီး လက်နက်ခဲယမ်းများရ",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83013/"
-  },
-  {
-   "ts": "2026-12-11T17:59:02+00:00",
-   "title": "Myanmar opium poppy farms expand to two-decade record: UN",
-   "source": "Myanmar Now (EN)",
-   "markets": [],
-   "url": "https://myanmar-now.org/en/news/myanmar-opium-poppy-farms-expand-to-two-decade-record-un/"
   }
  ]
 }
