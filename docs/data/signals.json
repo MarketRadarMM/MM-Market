@@ -1,6 +1,108 @@
 {
- "generated_at": "2026-12-17T00:53:13+00:00",
+ "generated_at": "2026-12-17T07:07:06+00:00",
  "signals": [
+  {
+   "ts": "2026-12-17T07:07:06+00:00",
+   "title": "President of the Republic of the Union of Myanmar U Min Aung Hlaing attends Myanmar-China Investment and Trade Expo-2026 and formally opens it",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODVmakRYcUh1MF9EdlVSSy1oN291WnJKcmtHaEhqMGFqVzNRemR2RXZnWWpOMGJIV2NmanVOZ1RUNFRSNXR2c3dyUm0xRjhxS0NxY3F0S3RYTGptSGxLRk1DelRZS2NWNGJsM3dWUTBqN2JkZGRYZ29uZW1idHRkRkp5anFGR3NjTE9oWDdYQWcxVVMxaU1neW1XVFFCQndNeXVrUklYTjFhLW1fckxqN2MyTF9yMzhFbEhvYkJna1ZCb1JNMWU2UzBaNA?oc=5"
+  },
+  {
+   "ts": "2026-12-17T07:07:06+00:00",
+   "title": "Vice President Daw Nan Ni Ni Aye pays homage to Lawkananda Pagoda in Sittwe, inspects regional development works",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUtyVkVMOXJoWHoyVUFDRFVaalhJSHlCWDVmVlR6cG1jRE1iaVU3Wkh6OFV4NjZQMkVNVlBxWVdZbXZHeGhkMkUyMjNCZ3RmR1pwMEkwTlFfREVrdUZSYzFITDMwX3NpTFNGSU9udlRCbXM5cjltb2YxanRVQnB3S21SeXJxN295MGliVkYzU0kycWpDU3ZVOEJfTUdDZ1F6MGlMRGlHVFN4cV80S0Y5dUZ0azJ6N0IyZXdCcTRqbw?oc=5"
+  },
+  {
+   "ts": "2026-12-17T07:07:05+00:00",
+   "title": "YUPT operates 25 bus routes in Yangon",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySFRFQlRpZ3lDUnoxd0JOMkhLUXlMaGNHNGFaZDVJOU1rTXBjcGFVYVowTGdiRlFnaGtfQmJocXctUXZLbWlmdmJ0d0pDc1NBeHVwbzRyNzNNaWRSMU5JVmhTaDBjZlpxVFFNUlpSNA?oc=5"
+  },
+  {
+   "ts": "2026-12-17T07:07:05+00:00",
+   "title": "India extends free import policy for pulses to March 2027",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTVUTDlDQU5LVHRQaXlEcDZ2QXh3SjdiR085Qmo1ai1ydTFyd2JQYUE4WVFHMHlGTTJhVXhGQjdaWGxnMkozOWlGVW1qeVFMaXA5ZDNiZ1BsYTZjMmtPR2RpQllrUEpKdTI2Sy1NWThMV0ZMNm9ZNFFjQlJnQjZLMlZKb0NoT2tlbHc?oc=5"
+  },
+  {
+   "ts": "2026-12-17T07:07:03+00:00",
+   "title": "EU Parliament Calls for More Myanmar Sanctions After Genocide Verdict",
+   "source": "Irrawaddy",
+   "markets": [
+    {
+     "market": "fx_kyat",
+     "direction": "bearish",
+     "confidence": 0.65,
+     "rationale": "New sanctions pressure the kyat"
+    },
+    {
+     "market": "gold",
+     "direction": "bullish",
+     "confidence": 0.65,
+     "rationale": "Kyat pressure drives savings into gold"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeTlwamxKZ2FRZHZLOXc4SWpqZ2FuRWJua0ZDQ1YweHdzMHV3VmFpblJELVNfWVBEdUVZSzF2d0VDdDBPcDJibW9id2pjRWNueU5nRVREOUFvS19LajZROWF0TlZyRzdubzZrUTh4YjYxQUdidmw2NnQxejQ1bEZ6OWtMYXJUZWJXQW1jUU5rS2tCbmpFYzA3VnVmQmJtcEhFYXhLbkt6bXRSYUdKSFlkMVdJemx6TmpxdlFDNmdpTjZkQnNlU1NlV3Uzbw?oc=5"
+  },
+  {
+   "ts": "2026-12-17T07:07:02+00:00",
+   "title": "တရုတ်ကုမ္ပဏီများ၏ မြန်မာ့မြေရှားသတ္တုတွင်းများတွင် ဒေသခံအမျိုးသမီးများလိင်အမြတ်ထုတ် ခံနေရ",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83132/"
+  },
+  {
+   "ts": "2026-12-17T07:07:02+00:00",
+   "title": "မိုင်းကြောင့် ခြေတစ်ဖက်စီ ဆုံးရှုံးလိုက်ရတဲ့ ရခိုင်မိန်းကလေး ၂ ဦးရဲ့ မျှော်လင့်ချက်",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83086/"
+  },
+  {
+   "ts": "2026-12-17T07:07:00+00:00",
+   "title": "EU parliament calls for more Myanmar sanctions after genocide verdict",
+   "source": "Myanmar Now (EN)",
+   "markets": [
+    {
+     "market": "fx_kyat",
+     "direction": "bearish",
+     "confidence": 0.65,
+     "rationale": "New sanctions pressure the kyat"
+    },
+    {
+     "market": "gold",
+     "direction": "bullish",
+     "confidence": 0.65,
+     "rationale": "Kyat pressure drives savings into gold"
+    }
+   ],
+   "url": "https://myanmar-now.org/en/news/eu-parliament-calls-for-more-myanmar-sanctions-after-genocide-verdict/"
+  },
+  {
+   "ts": "2026-12-17T07:06:57+00:00",
+   "title": "EV ကား ၀ယ်မရလို့ ဝေဖန်မှုကြုံနေတဲ့နေပြည်တော်ကုန်စည်ပြပွဲ",
+   "source": "BBC Burmese",
+   "markets": [
+    {
+     "market": "fx_kyat",
+     "direction": "bearish",
+     "confidence": 0.65,
+     "rationale": "New sanctions pressure the kyat"
+    },
+    {
+     "market": "gold",
+     "direction": "bullish",
+     "confidence": 0.65,
+     "rationale": "Kyat pressure drives savings into gold"
+    }
+   ],
+   "url": "https://www.bbc.co.uk/burmese/live/ck9d77l2yd3et?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-17T00:53:12+00:00",
    "title": "UMFCCI Urges Shift from Resources to Value, Trade to Partnership",
@@ -2115,69 +2217,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMXFMMUVKWWtJNHljZnFmUVZzeVZfa25PTVlWc2wyMTFPLU9ENmZPd1ZFdEJzYzlsU1gwZUFYVWZocnhmeDNTal8xQkxhTkw1R2V2TkJXRDY2NVdRX1R5NE9ibjRmeFlWaktoRG4yOHg4Mjc1d3ljY1RGRzdXWUJkMldRY0djcUFlQllvUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "MoFA Union Minister receives UAE Ambassador to Myanmar",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaHRxTWlOQ3pMWGtUNi1iOGJzNkk3NGlkWlE0Tk5QSVRkTmh3SExHdWx1bVVSUlhMYXcwMUMtLWh1dkdhYmRKRndYZHZ6eGNSclhVMVpGMHgzMzllYUxLN2tSc3QtME5ja2hSRGlpaGxFdFFBNUtsSHIzdEtSb1RWbU9RUi1KUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "Official lineup of national team released for PUBG Mobile",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0ZMb1BwWDBwNGVvdXR4M1hUZ0NGckVGVXZhLWQ3ZEdyUE5yNUtxODlfSUdlMmJrQl96dzZlVXl1R3RsMGo4bnJJM1J2M3FmVS1lODdOX2FiZm1FXzhhMXRUcTZNVlpNQjNTcW8ybVNKaE1nRnRISlpJNUpVbEhjWFFhZ19hdHdvY2c?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "Myanmar men’s U22 football team appoints new head coach",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZnk1WnhNME82alhmWDBaRG9lNnp2S0Z4bzh1SXVzZnplLWt2cHZxZ1FheWZ0X1pCRHU2bHc0MGJPSmNNZ0tQUzJPZk5oSGt5dFJ1dkwzUzhNZWRyaWVUSnRyUl9qMVB1STVNSTJpTldzXzNMSS1la1lud29xWEpicHpqZV80dw?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "MSY village projects inspected in Thayet",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lV3pKaXRjT25nNTM0S01aSHpRM3c5Y1JKSnlnY1lIR2NaVzRFYkVUNEtDTjhlWmt2WVN3dzhxMHI1b0E2Y0Rjc3V5TU1STjQ1Q1pnX0syVjFjbl9jaWZRNmZtT3lUcDVQXzhIU1k2Qks1eUk?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "National PUBG Mobile Team Lineup Unveiled",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EVTY3eno4T3lPS3c5UmRtclVGT21fSlVpY2t5cno1Mks4Vnpzd2ZnZVRFN3ZyajhZVzlZdnBZYXhCdzB3UF84bGlvQ2F3alkzMTdhLV8zMkJkQjlqN0VkdnU1R0NMZmNDSTB5WF8yeGV1SExx?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "1,450 Myanmar nationals return from Malaysia",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uUm5qWjJ2eGczNURiS1JkR25lSlNGRTJFbFN6LWNjZlAybk83S3pZeDRDTnBGZ0NWQ1lNSEJLZ0dvbGdFT0w3ck1wcFJxSy1aaXR2d21lNDZDOFRJcjhnNTkzUW9EcWZUNllkVkllcDhzRTRJcGFF?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:24+00:00",
-   "title": "11 December 2026",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEZlNGc2VISWZxZGNmVnU3cDAzRnNQNWZlekVpWEhnT2pKQlRGSVNVOGRuMFcySmY2NFVFa3dwX0tSUjZBVUlSTDktbDZya1dwcGRv?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:23+00:00",
-   "title": "Communities strive to shield youth from conscription",
-   "source": "Frontier Myanmar",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemtuS0o5NVdHRzcyZ3NEVlpMeW1UT2U4eTkwQlpKNmFXWXYwZ1ZHYXJxX2w0ZHlKeHdKUDM1WVJYcXpqd3h6NzJXQU5PWEFwZTAySlRvaXJ6Q1VsNmpBZy1qcVV2SnJEeC1VanNvM3NWcmJzZEU3R2RqZ0MxanJYU21KcllLSUhvYUJjc0hxRVlFdw?oc=5"
-  },
-  {
-   "ts": "2026-12-11T01:57:23+00:00",
-   "title": "World Bank cuts Myanmar growth outlook on Iran war, El Niño",
-   "source": "Frontier Myanmar",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbkQxV1p1Q21kWnB4V0JxMHBVYXhjLXFjOFZXcW9uNVN4TFlQTEVNYnVyU19KMC1HLTRVMWVfbUZHUGNxdmZQMHhYT0NwUnFuSHE1ekdpdXRNQXhRT0xUYVpCa2QweWQxSGliX0lhX2ExZHNKQVBmaTRycVIwdjVhMHBtd2MyRTA5VXpLNHI5TEZ6TFZuM1lSQ1Zn?oc=5"
   }
  ]
 }
