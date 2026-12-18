@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-18T19:40:30+00:00",
+ "generated_at": "2026-12-18T23:35:16+00:00",
  "signals": [
+  {
+   "ts": "2026-12-18T23:35:15+00:00",
+   "title": "Promoting mutual respect, appreciation among all ethnic groups",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekNkY0o0aGktQzYzN0pfSlFpOUlFT0VBZUVmb0FYQjBxcjktdWM5aUNROWcySTF1LTRSTURvRTg3MEdCeWFyZDg0ZTVuSjN1UnVQY0NQYVJzd0dndW9Jb0xMMk5EOThtMDZjb2lIU2NvTXhKQXFmQlk4UE84RlFOaWFfX1poWFhDTGhZdjJJNA?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:15+00:00",
+   "title": "MNHRC conducts human rights promotion, education, and protection activities in Pathein",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjlZUHRvaWZyRl84aEY0YW44QlJaLWd6Y1Q0YUcwMy1HcmM4NTBYRTNnVG5TMTVqMzRWcVdFS0hxWDdCZ214YnpwMUVUTWo1R3Q5VTYyQWc2T19Oa2pNQ25DM21Yal9KdzR5YUNWb2ZEV1VwVGRwMWZ1b0NHajhIY0ZHNWpnTl8wOGh5ZGQtc2Npdzc4LVQxNVFQZ3phblEweC1UcEtiZjZiTlY0RkE?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:15+00:00",
+   "title": "Bagan sees foreign tourist arrivals climb to 15,983 in 11 months",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHJXM1hCZzVzek0xQWZKckFlQlFEbHVCOURVTWpDam1KUklVeG9qanVQa2IxUy10Wnh0M0FrbzBpLUQwWGRmVXo1ZmNPcEtkMHg2Uk5ibWhsNUlFRGlXRE9McFJ6XzJYbTM1XzV3WjBFYkUzeWJ3VG00bkRIZXdOSXczWEN3LXBSOGFJQW9KLXdhZw?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:14+00:00",
+   "title": "Palm Oil Reference Price Holds Steady for 4th Week",
+   "source": "GNLM",
+   "markets": [
+    {
+     "market": "edible_oil",
+     "direction": "neutral",
+     "confidence": 0.5,
+     "rationale": "Edible-oil story — read for direction"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRWp3VGo2Q0tRNXdoekM0OFAxZmY5UC1zdlpYaVhndF9VOTJFSzNES3daRjBxdDBZNl9NSXcyUG1pVjBhY29aTFVFLWVUMEkySDNBWVFmeWhEallNRnE0eERrS0dUbzI0djJQY0o5cXhEc19xV0Y5WTc4MDZqUXNsRA?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:14+00:00",
+   "title": "DaikU’s laterite surfacing work on productive road inspected",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXB4TV9ZNlFuZWhQQTV0bHFxYkstWDFubWlWUV9aRUw4NUN3eUx4bFlJNGJzdUc5VS1LNFZpV0NlMXVYWmFjcEx6YVFHTVVNUEc5aWlzaUlRRnFlMGMxMGhpRmtoa1dDaU1HbFp6REowa0VPTkZvVEdqNEs0NEtQNi01WTVMMk5FV0hsNQ?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:14+00:00",
+   "title": "Scam Hub Demolitions Thwart Revival of Online Fraud, Gambling",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVJuU1RFb0otR0lCN3pXaWwtZmtMcGtXc1ZEOGpsYUlvTldWTjdydllnUm5WWHU0YVVPQ0VnWkxOOTBaUm01S3JzSTh1TW1lNkNTeUw4NW5WR3d0MnNXcDdOR3hiTzN4dmdJS2dvSThvbXBfWTdBdEJ0M3dTT1gtc2pyanBFMGJKOHRLTTZn?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:14+00:00",
+   "title": "Yangon to clear tangled cables along railway lines",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0hldHlaN0QyNlRFZG54SUxUYUlybHpVaHlDdVRYNHlnaXF0Z0lBMXhycFJHVWgwMWtjLTFIVG5kVVhqSm5ZZmZCSUJPSThWRnRVNVVXZjJ6OElnTmd0bWUxMXJUaFV1Uk1GenQtblBDd1JvTUhsRzJsVEJxZDR5bA?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:14+00:00",
+   "title": "Myanmar customs to auction 33 lots of seized goods",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEpxV2tBcGtORU4wNGRLa29kRmtaVUFUMjlsY1JMbVZRNjRlS1pHZHZISlpKd1VjY2JDcVl6VFpTMGk4ZXZ0Y011Smw0cl9tdXg2VlZ2ZTg2MHVrRXNFR2dXRU8xSUtiWmk1bmZNUFhQTmh4Z2twa19DdnRCa0NlXw?oc=5"
+  },
+  {
+   "ts": "2026-12-18T23:35:13+00:00",
+   "title": "Learning from China, Vietnam to use AI cameras to track citizen behavior",
+   "source": "RFA (EN)",
+   "markets": [],
+   "url": "https://rfa.org/english/vietnam/2026/12/18/vietnam-ai-cameras-china/"
+  },
   {
    "ts": "2026-12-18T19:40:30+00:00",
    "title": "Honorary awards presented to Tatmadaw member athletes who won medals at the 19th Asian Games, 33rd SEA Games and 13th ASEAN Para Games bringing honour to the State and coaches who guided them to win medals",
@@ -2198,69 +2268,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1J2eXhOcXdzeExUdV9aWVVFYWlZR3JzSUxFYWYyMXdXeHdVZ05fNy1zZjAyT1dfRGlNTlBuSmd4X2tVWGRuSWFIQ09UVW0zMG1XY2ViUGh4ejNBdVdTczYwXzhzT29tWWs4T054eWtQdGhiRGdhSGhqM3VLTmR3WlVJRUVGRUFnUWhUQUtfTQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "Myanmar envoy joins ASEAN-S Korea partnership talks in Seoul",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNC1TeWFFVGtkYXFnbmJYZnJONXluMFdEcG9YWmhMOWsyME9mcndva2RHZTFTa2tEV2JPbFFwcVYtUk82NlZQa1pKZ2wxNGpMVm8tdDNWZnJkQW5YbndjMHJNOFlEbzBUY2R4ZnlwTXRSU3pwS0o0VVFqT0JYMTBSRmFEZHdlazRnRjd6QUVB?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "Storage of MEVMs inspected in Shan State (East, North)",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekJ1aTJHZ1lpNEJRVE1xNFVNRzJXekR1SFQzdW9JOUViQ054RDhRdHprMDdjR2stajZOVkNLMGtpRUo5Njd0VWxhb2xKd01VQk9mazJleWR0MlF6SjJOYmhzM1dOYjVYWG5WYTJVelp5WmllUGJhVUc0ZlhabG91d2pB?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "YR wins overall championship at 2026 Inter-State & Region Aerobics Competition",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU094LWl3RWxJOFprRGE2WWhqM3FYLUJDMThwTUszdlY2U052dE05Ykl3cTNlN0h6c0hpRmozY2ZDM09qTV9Vek9qdS1uUUlHdDRYYWd0YWs3TXVRNGlvdndYQ1h0SlVNZ09ackJSeGtvTnJJVEk4SU8yNXVKZ1FlTTJfZGlXa252TVh0NE5kZ2I0U0w1LWkwU2pNMVYtTkRSOG1N?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "MAI Bagan Race 2026 draws 2K+ runners from 13 countries",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVI2NjZZUm5DcFpmMEhHa21CSkFBWFZkT1Vjb2d4Zm9LSmZvejc2NzZ0T0NTYWppcDVDbWh2WWZDTWx0UTlKa0oydjJGRFNCdUEwcl9waW5iQV9VLVR5Um1VYmxzN0NYNjJveXBRemI3SktuNzZ5Wndpc3kyaHBvNmdCaU0tQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "Myanma Thanaka Culture Showcased at US Embassy Event",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkN4dlg0cUlkNEdhY3JNcGY5bDJTQjZSTEdFNDNNbFNia1NLeDJQTWstMlhtZ2tyYjBsQVYxV05WaGoxS0lXYl9OWExpSUR1ZGNkY0R4anVKOExnR3Jyc2swQzV1OWxqWVpCcGhMVkVja1RDd2tpUTR1QUVHdlk5STZiOA?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "Departmental staff join hands in cleaning activities in Falam",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmVsaUVpVUFmQmRRZlNEeG9pUl85LXNiNDh5bklZbmpjNzRhdWRPamNlVDZyTWdpblh6VU5jTWtuaVRzSjRINDk0WGY5bXRWakpEVUd3WXlrNTlrNHJuVWdsV0hUN3RFYkRGWFJJbm1kSjZSV3Q1OUl6cWJaU1BFMDN2aGhEeG1vWlo3QWdiSQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "Demolition of buildings used for online scams continues in Shwe Kokko",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNazhnUUlsVmFlZGwtV25sRDZ4MmdiMTdBcEpPeDB6SVkyRTRBaVMzRHVnWWZWazFUTWVmN0pTRmRnb1JFSV8zbHcyanhLUFIxcGNENHRjRWtiZHBjTTQ3UDBIUWRUOFB0ZGtnYzItYTN5Vnpyb2wtRjY5U3loMzVlZkpYQnlHVnEtN3ZhVF9kTlNmaXVMZUJVNHFn?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "MPC holds graduation ceremony for News Media Training Course",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFJFUndpUXdSYkJjOThjbDd3QnJuTF9CUFBhLWRTZUxodjRJSFl0MVhoUlZPU1VaU0hxcjFZdDdCbjloTDdlMVhmQ1BQNUJSdHZERHNEbkkweXEwS05pTkl2QlZPY2dxRFNJSHBEOUViYUVnM0VhQ24tcjZ6S0s3QkNUMFMxczlEdnNNdE5n?oc=5"
-  },
-  {
-   "ts": "2026-12-13T01:30:14+00:00",
-   "title": "Books donated for students",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJNkZSR3lWSUw2T1VoQVhyLXJZeXA0bkQwTnFZTnJGOWpESVNNS3d4XzdzNXFjUGVmVXBpeTc0cnpxV3hNMXp2MUpudU9LWnpJa2RvdGJ5S1dkaGgxVlJYdA?oc=5"
   }
  ]
 }
