@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-19T08:33:01+00:00",
+ "generated_at": "2026-12-19T14:35:09+00:00",
  "signals": [
+  {
+   "ts": "2026-12-19T14:35:05+00:00",
+   "title": "ဂျပန်ကာကွယ်ရေးအသုံးစရိတ် စံချိန်တင်တိုးမြှင့်",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/c6ge3e5x1j0ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-19T14:35:05+00:00",
+   "title": "ICJ စီရင်ချက်အလွန် ပိုဆိုးလာတဲ့ လေကြောင်းတိုက်ခိုက်မှုတွေ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cmq5v5qdn3pqo?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-19T08:33:01+00:00",
    "title": "President U Min Aung Hlaing holds talks with Cambodian Prime Minister Samdech Hun Manet",
@@ -2247,27 +2261,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbS02TFFnYTNDX2lSZmRPSEZuc243TktCVE81S2RsNGs3amtYaExCQmIyRnRQNXhSR2xISU1tQ0duTFpwX0lSWUpvQVMtYUZCdkp2bG84ZjU5Z21YWXlMM1JVMEVSQU1UdjVwQnpMUGVjYkVPWUtZaWdaaW9fRWV6QjdwaEpBWEFOallwU1BB?oc=5"
-  },
-  {
-   "ts": "2026-12-13T14:58:27+00:00",
-   "title": "Family income increases due to VRFP in Kyain-Seikgyi",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3RPZVVZdTlSUnc4OXdTSHlBM2JoVHNVS09CN09RSWNwZ3RWa3RXV0ZDa3g1dXhDNi1UYlo5Y0IzLVJadkpWSEIyTUZQZ1ZRTkRWWFktVFZKdVIza1pJMlpwMVNmdGpXTnU2eERSZ1J6QndzZDJIU0dzTE9kYjkyV3hlUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T14:58:25+00:00",
-   "title": "Myanmar’s rice exports top 1.2M tonnes in 8 months",
-   "source": "GNLM",
-   "markets": [
-    {
-     "market": "rice",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "Rice-market story — read for direction"
-    }
-   ],
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CczdWTUt3OG5aeTRMYzBYV2FOSTZhMmc4N3QzMVRIcG1ZbDg5MWpwRUJCVmVsLW9KZmZXM3R5alhTdWpDMFRYX0h5SWhwVGdvV1EzSk1lYkg4Ynlvclh4SDJRbkg2b3lMWmRqem1JbnotZlU5ek9vaWNkMmVJUGM?oc=5"
   }
  ]
 }
