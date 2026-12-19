@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-19T18:46:41+00:00",
+ "generated_at": "2026-12-19T22:00:14+00:00",
  "signals": [
+  {
+   "ts": "2026-12-19T22:00:13+00:00",
+   "title": "World Archives",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PeU5PNjBpWVM0MUVYZ2FUWHhMelVTbDBvSGhKYUhyWGFyMS1sRlNjUzNISUtSWEpad0lUT194Ym9kTVZCdmVoVjRna3djd1JJ?oc=5"
+  },
   {
    "ts": "2026-12-19T18:46:40+00:00",
    "title": "Myanmar-China Investment & Trade Expo Sales Top K37B in 2 Days",
@@ -2254,13 +2261,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekRyZVo5UUJvVUxrUXhJLTBuSEE1NVZWMzdmT3gyMzhVbmstVG1NWmRoR2VFTlhUR0V5NUVzaFFjMXVJQnlHRWtpNnU2cjJsYzF6cFd4SmFjNXF6bjZzX0tRSWJzbk13UEdkNHFSY2MzS1JIZ1BMeEJzM3dSemhJa1F4dUlXSnNsVHVaOUNibmdoUlBSWkVpUmlOT210R2UxYTR2REYzWQ?oc=5"
-  },
-  {
-   "ts": "2026-12-13T14:58:27+00:00",
-   "title": "Pyithu Hluttaw Speaker meets Mro cultural association officials, Nay Pyi Taw youth",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjRjcHVtQy1fOE9hNnM1WHdubXpNck1tVVRTbTdIcjBjdnZ6dWNmTldwZUFsakVKNWpHa3lqa2FwbHEyU0dnNGZ2clhMQjQzUnhhVzN6LUFYYjU1OGhkel9nUEFVVkhYRnhVbGtWemtvZzlnVjliX3EyLWlaUnk3WldqZjZiSk4zaXBkSm90RUJDNFFJV2oxTXRmeUhxTV9kUWZZaUFBTFpvZw?oc=5"
   }
  ]
 }
