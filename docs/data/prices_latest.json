@@ -1,11 +1,11 @@
 {
   "source": "community",
-  "fetched_at": "2026-12-19T18:53:32.522646+00:00",
-  "status": "ok",
+  "fetched_at": "2026-12-20T18:54:11.955081+00:00",
+  "status": "stale",
   "confidence": "amber",
   "posted_at": "2026-12-18T05:37:33+00:00",
   "post_date": "2026-12-18",
-  "age_hours": 37.3,
+  "age_hours": 61.3,
   "labels": {
     "gold_16pe": {
       "my": "အခေါက်ရွှေ (စနစ်ဟောင်း)",
