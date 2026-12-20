@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-20T12:48:04+00:00",
+ "generated_at": "2026-12-20T17:40:40+00:00",
  "signals": [
+  {
+   "ts": "2026-12-20T17:40:39+00:00",
+   "title": "Police arrest 17 online scammers in Mongkai",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFYlAzTkg5YUJNbFlXTzRtRWR0NVNOa05JWk1Qc0VvQ3ZMb3hhdWMyb3FYcDY5OGdpaVJjampCajhsNWJlWGp3R1JlSGF2QXJQVDZOdDU2dG1RT0p6TjhqS3psUWlLemZUXzJIR2hUQUVOSlpONFBj?oc=5"
+  },
   {
    "ts": "2026-12-20T12:48:04+00:00",
    "title": "17 individuals involved in online fraud and gambling arrested along with operational equipment near Narpong Village, Mongkung Township, Southern Shan State",
@@ -2261,13 +2268,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IT2I5ZXZ1R09vZE8zd1JvMHB6Z0ZvOFZMZ1B0U245dmdDQVNsNmRuTzFBb0VrcndkTS13ZVFKYjVmWkttNFZELXIteUl1UmVRZHd5Wm56N1NDbzZWNGlNVFR3VDQ0U2pxQXlVdC1fSWZXYW1xZ3pRY193?oc=5"
-  },
-  {
-   "ts": "2026-12-14T05:35:43+00:00",
-   "title": "Pyidaungsu Hluttaw Deputy Speaker visits Mon State Hluttaw",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR3E1LUdFTDJNSmU1ZlJqZjhod0E5bXNMaVlZT0VQYWhNRTNiWFl1T0xnVFM5czBlTFVWMGNPZDEyZXRzVkNHN20yMHVYaGJzVVA1VTlWeGFIVDZxa2J3SVhMNWpqR096Q18xLUdRUTdmUU9VUE5xZERDdmU3emFWU3FNUkY5ZklncVhn?oc=5"
   }
  ]
 }
