@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-20T00:48:11+00:00",
+ "generated_at": "2026-12-20T06:07:31+00:00",
  "signals": [
+  {
+   "ts": "2026-12-20T06:07:29+00:00",
+   "title": "President of the Republic of theUnion of Myanmar U Min Aung Hlaing inspects Diesel Locomotive Factory (Mahlwagon) of MR, Ministry of Transportation",
+   "source": "Myawady",
+   "markets": [
+    {
+     "market": "fuel",
+     "direction": "neutral",
+     "confidence": 0.5,
+     "rationale": "Fuel-market story — read for direction"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2JPZkVWcWs5Y0JrZkZiSkI5RDQzMW1zRjNIY1JtVXlvZWEwQkRMQmpFSXIxSGtRQUx4TzhqdDJZcHN3N2xCR0lXYXVwSWRaQmYtdUM4Q0ZJYTJ4dm0wUHUzc2daYWpqYXlaZkl0RDY0SUlFQUxybzM5LWVNU2FUejY5aXF2QW0xYXVJbnlCNEd0Rkg1RENLYzNKUWZOUlVBbG13Y1F4RHYwSzVLRUFPRUYwclFvWVBhaWlxNnJ3?oc=5"
+  },
+  {
+   "ts": "2026-12-20T06:07:28+00:00",
+   "title": "5 military service completers sent to Thailand under zero-cost scheme",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS2g1X283andLa0pFNWswejAwdlVZMERBQlVBZ1lRNTNqOHVrNzFTeDRmd0ZnWlNrZktlOVJFYlJhc05TWEVTVmVid2hUY19IMUE2emZRdU5YbmJiSXJ0Um1DMnhIQzFkbXcxaVJBcVg3TFFMWE5OWkl5bHJ6emVOemo2Z195U3V0dDFWWVg3anhvb19tNmZnVzJR?oc=5"
+  },
+  {
+   "ts": "2026-12-20T06:07:28+00:00",
+   "title": "Completed laterite road inspected in Kawa",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbnZleWVTb0FPTEJpVDRFU2U2ejRyVGRQNnpYWG9NbjhrVTVuOVRsUldjU1N5dkRLSzlMQkFBSlVlWkZGb2JFNkh5VUlWTHF5aXFSa0NZeEw0QVJVZHVpQ0J6TzA0VXV1WWtlZ2M2QXhqZzJt?oc=5"
+  },
   {
    "ts": "2026-12-20T00:48:10+00:00",
    "title": "President U Min Aung Hlaing Attends Final of 2026 Inter-Ministerial Football Tourney",
@@ -2240,27 +2268,6 @@
    "source": "Irrawaddy",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1N0SUVSOGJjajZ4eDROZGtSVTdaTmZWZnNZYWZZQ2lINEhXMy10d09jYkpaRXMwd0tXUWYwQWljalNrTjNUd3ZmMFV2OVB2TnZLRTlFaXJHdEZuYU1qVDFjZmJOZE5VQ3FneXlaRHZRaVRrODAzaUpEN0RzdHJZUVdyUGxBaHh2amZZV3M0V3BlNHNRMjZ0MUZvSUo2Yl9EektJbDh6bzFRdVlMOWtTV1dJaUJhRy1ORzFuREtKYTM?oc=5"
-  },
-  {
-   "ts": "2026-12-14T05:35:42+00:00",
-   "title": "G20 in Miami: Beyond the Trump-Xi trade talks, what is at stake for Asia?",
-   "source": "RFA (EN)",
-   "markets": [],
-   "url": "https://rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/"
-  },
-  {
-   "ts": "2026-12-14T05:35:41+00:00",
-   "title": "ကရင်နီတွင် ကဗျာဆရာ PlugX သတ်ဖြတ်ခံရမှုဖြစ်စဉ် မိသားစုကို မကြာမီ အသိပေးမည်",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83019/"
-  },
-  {
-   "ts": "2026-12-14T05:35:40+00:00",
-   "title": "1,500 migrants sent back by Malaysia arrive in Myanmar",
-   "source": "Myanmar Now (EN)",
-   "markets": [],
-   "url": "https://myanmar-now.org/en/news/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar/"
   }
  ]
 }
