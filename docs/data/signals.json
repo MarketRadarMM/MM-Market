@@ -1,6 +1,125 @@
 {
- "generated_at": "2026-12-22T06:33:19+00:00",
+ "generated_at": "2026-12-22T14:32:53+00:00",
  "signals": [
+  {
+   "ts": "2026-12-22T14:32:53+00:00",
+   "title": "Vice President U Nyo Saw delivers address at first coordination meeting of Central Committee for Organizing the 80",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX21yNWF0TnZwRURnYnRqUWw2MjdPUlpUWTJQTHhhMmVIV1JoSndiUXp0d2lvTDhvRlFSaGtvc2c3dzZiUDRSRzl2Z1I5SnNWZk1kREhNdWhCUkE0U1d6TEVEUlRRWDRsUm13N3M1RU9DQXZnRjZVdVRDcFRKV1ZPUkhCNk1nYm5yYnF1ekViLVdyZVQtUXVaWHlUZEJzdjVvVUFYdVdaNzhOWUNYNnV2VUNES19sX1ZaMzFXcw?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:53+00:00",
+   "title": "103 Chinese nationals engaged in online scam and gambling operations arrested near Tatmauk Village, Laihka Township, Southern Shan State, along with operational equipment",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRm1CdkdFa3UxZ0lQNVZfTmlSblNteGhRZjhnOHJUY2trS1R1WW9WZDlBNDBPdHRPN0paSTFPTFZTSlhiZ0tDQlZHcTd4ZUdueGlWNFRLSUZIdzFYUWtUWWMzYlZ5QUYzMmVNQzdXUVN0X0hOeFEzdzlORGU0aWRKdVRXMGV2QjNaNXh5SXZwTlE2aXFScU9tbEgtSDV3dmE3b2k4Y3pYcWh0S1lXT0NSQm9Ga0xiUnlwUHJDWjAySQ?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "29th graduation event held at Defence Services Nursing & Paramedical Institute",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFF0NGZBZXhVMUpHU1UzOWNzSV9sdTdRMHRSYnhZSHRHRThvR1IxWS1GSmRISF9MaTUydVhpOEo0SjBSYXlKLXhVcnJrd2pkTVpWd01qQzZ6bmp5Mi1sOV83WllkeFd6b0YxdWZFeVJ0aTJyTUdkUi1meXZWRTVsWjM3bDlxajZSVy1HRWp4Mnl1clVqeGE1bUl2NGpIX0VCTDg4?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "Myanmar Sentences 18 Thais to 27 Years in Prison Over Scams",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGk0b1Azdk9RbVVUY1VpYTg4aU1Td2w5REdIU3pSdWlJRGVfdDduQ3FYamJDMnBjOWg4VmxwNHRhOGR4dGE2Zk5jSU1ObEw2T1hxSjRHQzR1Z2l2Sjh6elBTMEFaR0Fpd2NpZnpmYXFzNTNob3hTYjFOdzhMN21KaFJpUENHTEs5Q21iTm1RM2JkZHk1Rkx0VzRPcjFoNkY4TzNjbW8xMG5xRXd5ZnFSeF9tcVF6Rll3UGNISkJR?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "Myanmar Regime Bombs Kill 24 as Coup Leader Preaches Christmas Peace",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFZUd1dHRy12X28zanZzcVRpaVE4VHBrM3RmX2pvbERWRWZMbFJBampvbUx6WEpmM3YyNmljNzAzNzhHLV8xWmpubG5SN2R6MWF1Vnlnc1JubG9sdm5xMURjUTU5UnZMa250NXBudVRiUmhyTWhSUnl5LU9xNjVVcWNvYzhMR1FSMHQtczcwMFROeVZnQzBuRVhNZy1DS1RFUExjMHVHMHJHMTJwQl9V?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "Myanmar Regime Battles ‘Friendly’ Ethnic Force in Southern Shan",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWVudk5lSXp2eU9DQmIzSk8xZEp6N1B3Ny1wTUZvOHhUeGNmaG5VOVBocURoQTdHa29kSXRBY0IwYmtGaXBDOVFVeFlrZzA5UUdzcy15c3R5LVd4Z0JDcGd0bk1waFBhblZwdzVRVDVDWkN2ZXJMUXhEWEYtQVNxTWIxOE9qQVcyNFlTTnVpX0stQXlnbkctV0lXek5VTVVWQVc3LVNHTVlwMGxYLV9WTENQNDFoVGR2R0VN?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "Nyunt Win Swe Archives",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81ampNUHJOSl96QlN5SjRHLUM2RVFrNF8xVkpUUjJwMTVLN0VUVTRVanhzTWdhbDNZV3pPUndndDdQVHd1TGU2a1RKRDJ3WEZRN2FRNk53?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "A Karen Nation of the Heart",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44MlR6MHluT0hTZ3BTRTgyX1loUnVUNjNMeDlEWDE4bTd6ZlEzNzRYU3FCSE9aOGI4WE5xbzBXZ3lOOTJKZGd4X21wZHZXUVRfbGxXRlJhcHNCQThUeFhIV1FrZGFJcUcyazB5a1JQYnpZTm9tYjVDU1FUdWg?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "Business | Another Myanmar Garment Factory Shuts Amid H&M Exit",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDh1alp2c3JPVzVxNDRITkt5emNCVWZjRHROSThsR0JsS3BERWUzcGY2Uk5faXNPTW83TkltNE8zc0JjZ3JDc1poV2JwalpXcTZjREVrT0FMTWh2bDZ2cWhQdFoweTFrYWcwcXN3dFZydWd5SlpIbFUzckRGRXEtRjVkaGV6eDl6NkVNNEFPWHFYWXVM?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:52+00:00",
+   "title": "Min Aung Hlaing’s China Trade Fair",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fekdFLVRvWWsyVVo0MXNHWDRRbWpNODdHS2hHeFpQd2RJM1l1M0F0RWdENHdFb25UeHFUeFhqTEVJX09rM0g3a19kZlNhZWpDMW8zMHJxMzRhVVdyYVBZcHc0S0xBUGgyRlJBMU96Qzc4Y1ZqdHE2UWxn?oc=5"
+  },
+  {
+   "ts": "2026-12-22T14:32:51+00:00",
+   "title": "ကချင်ပြည်နယ် ဖားကန့်တွင် ဒရုန်းဗုံးကြောင့် ဒေသခံ ၄ ဦးသေဆုံး",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83249/"
+  },
+  {
+   "ts": "2026-12-22T14:32:51+00:00",
+   "title": "စစ်တပ်အပြင်းအထန်ထိုးစစ်ဆင်နေတဲ့ ဝက်လက်မြို့နယ်မှာ ဘာတွေဖြစ်နေလဲ",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83253/"
+  },
+  {
+   "ts": "2026-12-22T14:32:50+00:00",
+   "title": "Myanmar junta intensifies Chin offensive in lead-up to Christmas, killing eight",
+   "source": "Myanmar Now (EN)",
+   "markets": [],
+   "url": "https://myanmar-now.org/en/news/myanmar-junta-intensifies-chin-offensive-in-lead-up-to-christmas-killing-eight/"
+  },
+  {
+   "ts": "2026-12-22T14:32:50+00:00",
+   "title": "Four young siblings among 18 killed in Myanmar junta weekend airstrikes",
+   "source": "Myanmar Now (EN)",
+   "markets": [],
+   "url": "https://myanmar-now.org/en/news/four-young-siblings-among-18-killed-in-myanmar-junta-weekend-airstrikes/"
+  },
+  {
+   "ts": "2026-12-22T14:32:50+00:00",
+   "title": "Thailand seeks China’s help after Myanmar junta ignores river pollution",
+   "source": "Myanmar Now (EN)",
+   "markets": [],
+   "url": "https://myanmar-now.org/en/news/thailand-seeks-chinas-help-after-myanmar-junta-ignores-river-pollution/"
+  },
+  {
+   "ts": "2026-12-22T14:32:49+00:00",
+   "title": "ကင်ဂျုံအွန်းရဲ့ ပြုပြင်မွမ်းမံထားတဲ့စံအိမ်များ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/c98rrx2knjgmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-22T14:32:49+00:00",
+   "title": "ကုလသမဂ္ဂခေါင်းဆောင်အကျပ်အတည်းနဲ့ ဦးသန့်ရဲ့ သမိုင်းကို ပြန်ကြည့်ခြင်း",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cq988y5nkz4ro?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-22T06:33:19+00:00",
    "title": "Acting President of the Republic of the Union of Myanmar, Chairman of State Security and Peace Commission, Senior General Min Aung Hlaing gives instructions on urban development and pleasantness in Mandalay",
@@ -2168,125 +2287,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGdrNHRvSFBNTzlkWW9valhISVVoTUZlYTUzTjRqNndJMVhWSGwyV29YWjJPT2hPN2R1WEF5QnNvc054aERHR3Nfdnd1U1lBcy0tUkJkM0hNbHhnemJIRWdhWnk0dXktTEJqdVJ5SlNtVXRoYi01Q1lYQ1k5NHpUZmdRSjdvSDdLS0QyWEhmNVprMTVNU1o5SGFrX1JZQWUxMm9MRw?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Digitalization for Myanmar’s Economic Development: Building a Connected, Innovative and Competitive Economy",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ293WDZOci1yLWZoWTUtOTFIWUQ1UFd4N3g2T05FNTFVTi1NZk9YQ21SaEg5LW9KeWphM2k5WnZ0SWMtYVRlU3hUSUZFZFNYaGFXLWpkdWwyM1ZjQ3JMWUJNSEJodUZHX0dEc0h3LTdEZl9tQkRNeDVFSzJXdlVVeEpjdDJ4VHJubUg3YnhELXRLRGFndndaenpES2pSUUVCUDNObGloUDViX3FYejYzVFhmTTlUTzF1VVd3bWl0SDN0aUtqQ2U1Uw?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Peace Begins Where Expectations End",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96ZW9wRUs3bXlDakk1bmZ0alhlckY5Q2VLYzgxSzB5NUpPSU5NRlJmLVlUVmpDbnZaQ2N2YVVVWThCVXdrXzBnVTdVNGJ0YXdTRHR0cVp4LUJ1TFdsX2c3ZG9zbGRuLTVJMVEzWg?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Towards the Warm Embrace of the Social Environment",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZWhGMFdrcmMwQXdzRVFTMEpfaU8xMlVpSnNGYVBXZnQwOHBiX1lWdWZQbmowTUI2eHZjbmR3aFVyRkRHSTNkOVhjTk5JTjRLbWhjWWtfRTF1bkx0ek1pOFZQZXNkaG5zNmlvZ0pTWVhuR21nRGZHVElGeEFCVjgzSQ?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Clean Governance Paves Way for Corruption-Free Society",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0YyYWFKUEUwamNlTG1wdFdkdUtJNWxPOEZ0eUF0bkxZYVdidjRyeGRidlg0dVAtUklqUTcwYlUtUVdqaC1MX1Znc1VHQVE0WGRQVmNGcy1xYWdHa0tzejZwUUxQMjhVcjBhTjMzMldVdUlLT0dlWXF4VGdXYzBXemo3TUJRUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Universal Health Coverage (UHC) Day 2026 — 12 December",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVEh2SlVxejhjLWhIaHIyWGRlVUJPTmFOb1g1WEo4VnlqZFYzaVhCMnJiQll0cGtRMzQzMk0tRFVTcGp1MFRYYVhDRWhiV0xfWjZ5X2FvUDNpN2xsYUtqZzQ1MWI3UDJveUVBUWZwbTBwT2dudGgwSVRiZ2VpNTFDQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Karaykya — A Traditional Myanmar Sweet Treat",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90VkVJSVNvT3gyd2xHRy1vdzMzRG5Rb1plMFBKa0E1ME9oa2c1cXA2VERkWWNrME90YS0xVVdzcVJQMnFaRVQzNTN5RnZNS2gtWFVhWTJjZWdLT1lHV0htX1dScmZOZEctSk1DamJ4UjFxa25DYlE?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "How to Become a Healthy Youth",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XZnpCd1IwRzFRVzBDRkd2TEd0YWJYWDlhTlVZOUkxYzkxYWJDOS1LMU54MzgwNnpTc013cjNnazk3b1BOaWRHZmtiZnc1NHVZbklrWkg4ZW5zZHlzVjdlRklxZFA?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Three Root Causes of Most Failures",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BX2wwZktPdnppNUlyOU5RTHRyMURJWVhaTWFFSHpGLURFX2QwdG9OaHRINERfVTMzOHJHS2tVUExIUUZJMUhHZ295THlQVGE1VjVkMGtldEZ4MlpyZGZxNENTZ1FUWHIwOFZV?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "President U Min Aung Hlaing on inspection tour of development projects in Nay Pyi Taw Union Territory",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOFRwaVhyU0Q0akVqWVAzU3FVb0M1QnRXSkozcFJNd1U2dkxJeE5IaFlsOFNlS0NMWkZJaXVVWWRjNElOVkdCU1BjVGZvNWItb0RhSkdweGVhOXd1X1lnX0V1QkdnLXpqNmxvUDFBUThqRXFabENkdXpMMEhkaVVHV0tsT1cxTGtnV1g0MUh4bmZHVkNiTENuZkNlUW0zUWhjclhXc1BvZ1hQR3ZWOGxVX3ctVkdLQi1NcDB4SDBGTHNPU01R?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Republic of the Union of Myanmar President’s Office Notification 158/2026",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmNTYXhEVGJ5dWRzbDRXaDVzUkNBQzZwVmRsQnowZjA2bUctdV95ZEJXLTdBakszdF9iRTFiT2l6SF9Cd3NFNHd1UGxLd2ZIeW1fQzhUdmR4Rk5BLVVzX05lMlBUajZ2Qmd2ekI1ZE5pQXZCRXgtcnhzQktQbU9SaHFZNnQtdGJQR05nLWgwQklkRm91ZHBDd1VfN3ZEUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Our Music",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HU29lRnZBNTE4Vk40OTRDNnAtTWljbncyUWRENXRMT3Rtdl8wYURTVzF5cGhoZ01JRmFjS3pIcFlac25LdUFtRkRB?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Effective Utilization of Allocated Funds Must Follow Prescribed Procedures",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcW1TZHVlMWg5Zzg3NW53MVFxblNKOWRVb2FyMktQQWFyOF8tazFkZkxEQXdWOVhHcnlzaFJYWUV4S3J3TXFWbUgyMzVjcXhtZEZDLVROXy1CMUE1QWhWNEVpaEdESmcweU5MM3EtbUgtS0FBVmswSHhYbTB4ZTFjZVZ0QkotWEZ5NlQ2dXl0aWo5bDBtcjJad0JRMDBpcTha?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Live in peace with free from corruption",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0MTBaNnBibnJra2VLNzJwLW1VTlZJUjlJRXFBZXk2eXItelU3TmlHdFZibDFocTJwQnlaUEM2X0xya1dyY2xQdlN4bjZ6dl9RaEZNQzVPalp3Wk96NlJneDNfN2c4bDJzVUt0MWJNQ0M2QQ?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "1,450 Myanmar citizens repatriated from Malaysia in third mission",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWNfY0t6YTNmWTdCbDYzdWZteXNGMnRrNVBCbDhnZDNQcFFXb2lweDBmMERFM2xUNmY5ODlWckg4cG84c3BDWW9CaldTZzdLMDV2WnZwdzRUQ21XMHRDRWlkYkVmMFVYYTZtdVN1UzAxUjBGc1hXZ3U0OVlxSVhOdnBrZ3huNUdOOURDeHR0b0s3dTA?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Study explores EAPR system using water hyacinth roots to remove heavy metals",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDJSVVVhYlNWdDMtU2pRR2pJNFBlRWU1eGdfdmVFRHZhbmFjZWF4V1B6Vy0yYkQtZlE2Rk5TYkZBNzJ1SlZFQmlDUWxzMDFsRzlGRFEyRFlyYkxVbWxNVzN0X1c1RGtaMUlfMldINXhla1J5cENLNEF5ajUtajh4MUFBN2dueDI3NHpQSVFpZUxONW4xLTdkUTBrenY1UDlJdUxN?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Vietnam’s Kim Long Motor hands over first batch of 600 electric buses for Myanmar",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlN2Q1liR2hrelVNU3EzVTlZRlR2cEZkNWNvY016OUxtcS1UWGs1cnBfSldjMnZ0RnE4WW93dU9EU3VqbUt3X2lja2k2RHVXN0FQWVZEZFZHX2FUYkVJTU93UTlSN3ZUb2dTVzVmSU1YamFJODJQSFBzbHV4c1BUWFFuZjBMQ081eWVwbTVEQklHb25haXcxRUlxdms2SEZNVkJNRXhhaXo?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Union Minister for Health stresses quality healthcare for the public",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTEhfeGY4d3p6MXpCazBUaW92S2h1N3hIYnRlSDRPS0J3V2xQY2RWa2l4LUJ4c3NiVUNpOURxTmJPZWZlcjd1QVNQNXZzTXBncFN0ZU5CX2NZXzZteUkwTnRENFBhTS1hOHFNY194SW1CcG9SWXJyZlY2MmJWazdIT1VZVllZRXJFaGdZNmFqRENoOTZQbGFOWg?oc=5"
   }
  ]
 }
