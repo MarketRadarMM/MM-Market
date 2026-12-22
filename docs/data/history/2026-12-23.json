@@ -1,0 +1,68 @@
+[
+  {
+    "source": "community",
+    "fetched_at": "2026-12-22T20:35:12.827756+00:00",
+    "status": "stale",
+    "confidence": "amber",
+    "posted_at": "2026-12-18T05:37:33+00:00",
+    "post_date": "2026-12-18",
+    "age_hours": 111.0,
+    "labels": {
+      "gold_16pe": {
+        "my": "အခေါက်ရွှေ (စနစ်ဟောင်း)",
+        "en": "Pure gold, old system (16.606g)"
+      },
+      "gold_15pe": {
+        "my": "၁၅ ပဲရည် (စနစ်ဟောင်း)",
+        "en": "15 pè yay, old system"
+      },
+      "gold_16pe_new": {
+        "my": "အခေါက်ရွှေ (စနစ်သစ်)",
+        "en": "Pure gold, new system (16.329g)"
+      },
+      "gold_15pe_new": {
+        "my": "၁၅ ပဲရည် (စနစ်သစ်)",
+        "en": "15 pè yay, new system"
+      },
+      "gold_16pe_buy": {
+        "my": "ပြန်ဝယ်ဈေး (စနစ်ဟောင်း)",
+        "en": "Buyback, old system"
+      },
+      "ygea": {
+        "my": "YGEA ရည်ညွှန်းဈေး",
+        "en": "YGEA reference price"
+      },
+      "wg_usd": {
+        "my": "ကမ္ဘာ့ရွှေဈေး",
+        "en": "World gold (USD/oz)"
+      }
+    },
+    "unit": "MMK per tical (ကျပ်သား); ရောင်းဈေး unless marked",
+    "values": {
+      "gold": {
+        "gold_16pe": 10480000,
+        "gold_15pe": 9840000
+      },
+      "fx": {
+        "USD": 5410,
+        "THB": 162.59,
+        "SGD": 4258,
+        "JPY": 34.52,
+        "AUD": 3785,
+        "CNY": 816,
+        "KRW": 3.98
+      },
+      "fuel": {
+        "MDY_92": 3465,
+        "MDY_95": 3585,
+        "YGN_92": 3310,
+        "YGN_95": 3430
+      }
+    },
+    "source_disclaimer_my": "ခန့်မှန်းဈေးသာဖြစ်ပြီး တစ်နေရာနှင့်တစ်နေရာ ကွာဟနိုင်ပါသည်",
+    "source_disclaimer_en": "Estimates only; prices vary by location",
+    "posted_at_mmt": "2026-12-18T12:07:33+06:30",
+    "source_label_my": "လူမှုကွန်ရက်မှ စုစည်းသည်",
+    "source_label_en": "community-reported"
+  }
+]
