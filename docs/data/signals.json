@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-12-22T14:32:53+00:00",
+ "generated_at": "2026-12-22T20:30:33+00:00",
  "signals": [
+  {
+   "ts": "2026-12-22T20:30:33+00:00",
+   "title": "President U Min Aung Hlaing watches final of Inter-Teacher Education University and Education Degree College Men’s Football Tournament for 2025-2026 AY and presents prizes",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnpyNUhZQWMyVGJzdHc1V0ZVb0diUVc0WnJVU0laNm5OSGhCV1I3S18yRnk3ekpWdG44UFBkMW9qYWFjcXZ2TzY1NVBVZHRMSU4wZ3BuczhNb3JweHJ6bFEzeE9JWVlJYWVQa3VyempNSWpzOXJ6UlFDV242T0tkdWpqZUdhY1RRU3FpM3hOTDZTMHdEbkhjaUJRRjVKcF9TRFhMb1YxTnRWOWFLZUF4ZDQtMW9mb3lMSkhoMA?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:32+00:00",
+   "title": "20 buildings demolished in Shwe Kokko area",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LSG9MZzh6RGFZQjNyOEpkeVZmTGpwM3hKZjBIV2p0OHJjRGV0WUd1QWRWVFdBZzQyOHlETXlVNHk3aXNRcngwS2dEejV0bXc3SnZ3MmloVHRjeFZWN21HSFRiXzEyTmVqaXlRWVlHN01ySEk1MXc?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "Octane price rebounds, diesel price remains low this week",
+   "source": "GNLM",
+   "markets": [
+    {
+     "market": "fuel",
+     "direction": "neutral",
+     "confidence": 0.5,
+     "rationale": "Fuel-market story — read for direction"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk5tLWkybFN1ZE40VG4xck91WU1zZzdvdk1kZEtpcmxuQjd2WmlmNklJS01GcmNFalR2Rlk5THE1RjBwRmxKWGkydFZEY2taR1FSdGtmZVVSbmo3M3FscmRQbTRkcXFyQVpOWlBrQWFfdk05SEpkTmpfcTA0cWlQZDBRLVRzU0xj?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "Producing Qualified Medical Professionals Key to Healthcare Sector",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOclhnb2RqbjJRSlRieTBVdmxxcHI1T0duWW1jcjFNSzlLeWpETTN6c3RRZjlHbjNLbGZoTnJ1cWZPcXk5VTduWlh0SG1FcVRjd0xURXZHWklDdlJxamRkZFNHNE5XS1NtZXlzTFVKX2Y4djVNRUlFQ2tPbEV0T19pa3lZTHdmMW1YRXo0R2JxRWk3WWVpR0E?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "MGMA invites members to Vietnam Textile Trade Fair",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHNtVlpSLUxvSjIyMnJlTlBLaTdsN2N5b05qN1JiUmxrbFBNQll5c0p0c0d0N3dwdzNSdXU0Q1V1ZTQ5TW9QTmVEcWFtSGk2cWttQXBZLXlSRFRDeVJxNFkxNWlGOGNxMVJQekJzclJITHBpS0JmeEpuYWhJYzRhWA?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "Tatkon’s MSY village project loans disbursed",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03anppZzdQLVpaM1FxeUl2RVNERW85ekhfUmRDanp3c29VYllKcXBRTzZrUGxST0Z1MmU2M3FCQ0VLSUhSampjMHU3amg5OV9Lc3RIZk9QZkRkMWxmT0Z1cGE5UzFxZ1Y0Ml9LSmVwR0MxSEZ0TVow?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "Traditional sport referees undergo refresher training",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMm0wUzBqMm52eFlYZnVLdjVKdTdaYnQ2OU9udzNSSDlUWEJ6TkNiQnh6ZS1wbEE1M3o5ZFhjV3ZqYXcwVUt0aU9RNkFza1h2cjRweTRnZGMteFZBbDl2VW1uTmY0UHRvNkJtWEQ1bjBHUWVaQkplc251X0M5RTNreUhjZ0E?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "K10B for football academy reconstruction",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQWVpQ0NmNWZVQzZzUVNDV3htY0VOOXZWZU1NYlhKVkRBYWhaUmc2dVVJWHNPX2pWaGdTRVpPSWRXYmhRVFNjZ3lzLVZhYlNBTm9pYkdBNUt1LVJFXzhtRXJLZXM5MWNNMnBBNXcwTTVKSkk?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "Staying online in Myanmar is a matter of life and death",
+   "source": "Frontier Myanmar",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVBmYzFaTklNOHdYSWkyTUp0R05VY3RjRzB5dk9wYm51S0h3QjdjUXpiSU43YmZHMWVpdmpENi1sZnhlNFgzNUdvcW5kNWcyRnZrZlUwcGFYd0VpbldXREthZGY4NlB5S18yVUdPOV8wMURaTzNjemN4aEQyM0t6N2dKMHBmcTFaNHV1ZE5qU1NxU2NPcFE?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:30+00:00",
+   "title": "The problem with staying at home: COVID-19 and domestic violence",
+   "source": "Frontier Myanmar",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZkVtWVJsY2s4OVB2SEV6RTQ0REtWS21qbE11Zm5rNWoybnBKUk5IR0hFVlY2LV96ekZKVVJGak04VFZPZ0w2VTZDOVU2SGFZLWhUOEVITFN1eWt4NE1SSVRuNl8wUF9hRVMySzhoSTlOYmFuUmo1N001MHliYnUwSmZ2U01OX2R1czdmd05lXzNGUkxpc3N1a1N0WVpLN3hL?oc=5"
+  },
+  {
+   "ts": "2026-12-22T20:30:29+00:00",
+   "title": "14 years on, Lao activist’s disappearance remains unresolved",
+   "source": "RFA (EN)",
+   "markets": [],
+   "url": "https://rfa.org/english/laos/2026/12/22/sombath-somphone-laos-abduction-14-years/"
+  },
+  {
+   "ts": "2026-12-22T20:30:28+00:00",
+   "title": "မြန်မာမှာ လက်နက်ကိုင်တွေ ရွှေဘယ်လိုထုတ်နေကြလဲ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/c6z9djnn2n2go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-22T20:30:28+00:00",
+   "title": "ICJ စီရင်ချက်အလွန် ပိုဆိုးလာတဲ့ လေကြောင်းတိုက်ခိုက်မှုတွေ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cmq5v5qdn3pqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-22T20:30:28+00:00",
+   "title": "ကျူးဘားမှာ တစ်ခုခုဖြစ်လာနိုင်တယ်ဆိုတဲ့ထရမ့်အပြော ဘယ်လိုသဘောဆောင်လဲ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cq742ppkl4mjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-22T20:30:28+00:00",
+   "title": "အိန္ဒိယဟာ ကမ္ဘာပေါ်မှာ ဆန္ဒပြပွဲအများဆုံးနိုင်ငံ ဘယ်လိုဖြစ်လာခဲ့သလဲ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cv5y1nr1wz3no?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-22T14:32:53+00:00",
    "title": "Vice President U Nyo Saw delivers address at first coordination meeting of Central Committee for Organizing the 80",
@@ -2156,137 +2268,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdjdMakJQVnc2ZlVpaUJSZ2U1ZmV1OE5hLVhub2xrMFRRMGx0enVDRm5qTWMzd2lfbGhhZWpLNk9nNXpyanBKZktSU0IzQUthSjhEUVBHanJRQXFsaTU5Qm00S19xcmlpc3ZLRUJxTUZIZ3BjRllSeFd6alpTRjFIMDE3R1hzR0RodGhvUUJGNGpXeTVX?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:52+00:00",
-   "title": "Foreign Ministers of Myanmar and Thailand hold bilateral meeting",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOck91dEpGRV84Mm9sTThkN2VudjVNcXBQNG1mUFVGbDN6SS04VXVMdnJIdjJVSXJqT1d3a0prS0xOVG9nb3VYaFVSRk9MRFBEcjA4TmJNdVZXM0xCRGpLdXZrdnZMVFpUb2Z1R2Q4bTBQT2FNUGNBbFpaWnBEaFlSakJ3dXJvMjRWWHA4TzNCa19hTEU?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:52+00:00",
-   "title": "16 December 2026",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50RV9MemthQ1I5Vl9WMmJtQ1JJZ1VwOWpQcW5xVjlEdHFiUUFBMkp0UEJMRTBBTUE5ZWhrcjVEbWI4X3RReW5LZHV4WTNhcXdxMko0?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:51+00:00",
-   "title": "Thailand Bids Grand Farewell to Late Queen Mother Sirikit",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlNmM0JLdEsyRVUycGxlWFhCSk9TWnUtR09nMGZPNXQ0ZHZ4eEppZlNiZkx3V1l6Z1hnZloyMmhVRml1N0ZaelFfVTJtWDBSTGVjMW0tN1VsbmhqbjhyaUxndFRQNm1iWWk2LXJwUnJkZHZOLVJQS3owYXVJOEloZkF2TDh5NXcyY3FnaW51TE5FWmNocXhtSjdKb1p0TkE?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:51+00:00",
-   "title": "Arakan Army Recaptures Strategic Village in Siege of Regime-Held Sittwe",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaklUZFJ1Tkh6ZllPQmdOU3pha3RQWVZ1S2l4YWJXaVFMWnlnY1dBQnRtTVVPWk1PTVpYWEhQSEY4SWtBUlZ1TldUMHgteGpHaEk1VE9Vc3BCUmtUZXFYN1F4SWlySmRTWVVqRlpIeXdlX1Q0S2dzT0h4WGdaRVdVSXFWSDNObnE1U2U3dHhtNkdralUtUE13U2FhRG5NZV9YT09zMzhmMEhZeEYwdXlhV1FiMmI1M2VZN2ZkRHhOLXpUbXpGTlZuRw?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:51+00:00",
-   "title": "ACLED Archives",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XcDJrdlJVcE54NUNORnBWN29TSmkxWVkzd2h5QlF5dUt2X2piQjNRQWY5TTFJV2s2c1hvalNxTFRDaGJhdjRyVGpuZw?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:51+00:00",
-   "title": "Military Airstrikes Archives",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cEI0Q3lPV0pVZkQ2RkFZNlBOa1lmLVFuRVU4OFEtcDVVOHhSN1JPY1hGMF91WnZwQXpMMG9zTldPWmNja0hYOHFDNEIwMmVfWWlCaHFjQVFWRTdJQWc?oc=5"
-  },
-  {
-   "ts": "2026-12-16T07:58:51+00:00",
-   "title": "North Korea signals nuclear buildup ahead of Trump-Xi meeting at G20",
-   "source": "RFA (EN)",
-   "markets": [],
-   "url": "https://rfa.org/english/korea/2026/12/15/north-korea-signals-nuclear-buildup-g20/"
-  },
-  {
-   "ts": "2026-12-16T07:58:51+00:00",
-   "title": "Tibetan Buddhist monk dies in Chinese police custody, sources say",
-   "source": "RFA (EN)",
-   "markets": [],
-   "url": "https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/"
-  },
-  {
-   "ts": "2026-12-16T07:58:49+00:00",
-   "title": "မြန်မာရှိ ကျားဖြန့်စခန်းများသို့ အင်တာနက်ပေးနေသည့် လာအိုကုမ္ပဏီကို အမေရိကန် ပိတ်ဆို့အရေးယူ",
-   "source": "Myanmar Now (MM)",
-   "markets": [
-    {
-     "market": "fx_kyat",
-     "direction": "bearish",
-     "confidence": 0.65,
-     "rationale": "New sanctions pressure the kyat"
-    },
-    {
-     "market": "gold",
-     "direction": "bullish",
-     "confidence": 0.65,
-     "rationale": "Kyat pressure drives savings into gold"
-    }
-   ],
-   "url": "https://myanmar-now.org/mm/news/83090/"
-  },
-  {
-   "ts": "2026-12-16T07:58:46+00:00",
-   "title": "US sanctions Laos-based internet provider supporting Myanmar scam compounds",
-   "source": "Myanmar Now (EN)",
-   "markets": [
-    {
-     "market": "fx_kyat",
-     "direction": "bearish",
-     "confidence": 0.65,
-     "rationale": "New sanctions pressure the kyat"
-    },
-    {
-     "market": "gold",
-     "direction": "bullish",
-     "confidence": 0.65,
-     "rationale": "Kyat pressure drives savings into gold"
-    }
-   ],
-   "url": "https://myanmar-now.org/en/news/us-sanctions-laos-based-internet-provider-supporting-myanmar-scam-compounds/"
-  },
-  {
-   "ts": "2026-12-16T07:58:45+00:00",
-   "title": "ကမ္ဘာပေါ်မှာ ပဋိပက္ခအပြင်းထန်ဆုံးနိုင်ငံအဖြစ် မြန်မာက အဆင့် ၁ ဖြစ်လာ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.co.uk/burmese/live/cr20vw8x9eypt?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-15T16:59:36+00:00",
-   "title": "A message sent by President of the Republic of the Union of Myanmar Agga Maha Thray Sithu Agga Maha Thiri Thudhamma U Min Aung Hlaing to the ceremony to mark the 52nd Anniversary of Rakhine State Day (15 December 2026)",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnVseWc3bGZNOUUxYmpPcHZ2MC1wdFJ3cVB0dlZObDlVM090ZFhweWdiMnRhUmlGMnhNTEg2VmZOaEpGXzRqTjJlUE90bTduSENnVWhJRHhVMU9RRXBBcXV6cEJBZGYwcmlSaVJUTG5nRUR6aE9lbUtnUk5wOVJGTUFnS0U3T2xjeGxENVVFVmFtcEpKYXBPUzhTLUpodk9QRU8tSkdsUHl5Ul9ycDEtTTdMYlpMOU9nb09xaA?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:36+00:00",
-   "title": "Vice President Daw Nan Ni Ni Aye addresses first working coordination meeting of Steering Committee for 27th Myanmar Traditional Cultural Performing Arts Competition",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2lrMGZONUhxMVY3Q0o3eXI3VFZmdkVTWFp6eDk1Mk12Y1ZFQ216ZFhEQ2N4UkRTdmlLclVWY29NMDNINzBlT1psUGxhTFRQOW5kYXFKdnBLSkZ1cE5XNTRqaEhqbFRFLS10OWdZWEZWVWY0c1MzYU9aNHc4OEc0WlRSNkl5cENWbElrczRoSlppR2FMdWs1WlRlYVc4c2xuRnpLa2dwcGRwOFJRZWFhVzRTd0ppTGE2VzM4R3BKV24?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "- yktnews.com",
-   "source": "Khit Thit",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16WWxBMzN1NEFOM09xRkxUVVNrNVN6RmJDWElaT2ZnTC1MOGpSdlFWNWdqd2tVUlFiQVo0YjVDSlh2OVdaX09nTDNmbw?oc=5"
-  },
-  {
-   "ts": "2026-12-15T16:59:35+00:00",
-   "title": "Armed Conflicts, Political Differences Major Obstacles to National Development",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGdrNHRvSFBNTzlkWW9valhISVVoTUZlYTUzTjRqNndJMVhWSGwyV29YWjJPT2hPN2R1WEF5QnNvc054aERHR3Nfdnd1U1lBcy0tUkJkM0hNbHhnemJIRWdhWnk0dXktTEJqdVJ5SlNtVXRoYi01Q1lYQ1k5NHpUZmdRSjdvSDdLS0QyWEhmNVprMTVNU1o5SGFrX1JZQWUxMm9MRw?oc=5"
   }
  ]
 }
