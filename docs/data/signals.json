@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-24T00:46:01+00:00",
+ "generated_at": "2026-12-24T07:19:07+00:00",
  "signals": [
+  {
+   "ts": "2026-12-24T07:19:06+00:00",
+   "title": "RBF Project Disburses Funds to Boost Rural Economy in Falam",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPek1sQkdsWU1JUVhZRzE3WGpwRkVONGwxSUkxcExNS2VaSXF0YWhyMFNTcHNlVE5MU0hzYU5NV0NHQ1hFZS1WYlNoWGJ3WXV6NHBqSW1yN3NXRnc1SHZHMzFGcEJ1TTAtU0NoUHdib3hQMXQ1LUdNNTlIWEx3MjFmZ1p1dlpleEJHSGk3UQ?oc=5"
+  },
+  {
+   "ts": "2026-12-24T07:19:06+00:00",
+   "title": "Entertainment Archives",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOYUVvWm11ajRROHo2YnBtcUk2NXc0RlpkQVhwaWk3bXpOWWd6My1HRjdwRDdFWjdHR043M25RU19HNGMtSGcwTVQ5YVA0TlNEYU94WFRxZV9va2hOWHdFbWNwMA?oc=5"
+  },
+  {
+   "ts": "2026-12-24T07:19:06+00:00",
+   "title": "24 December 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YQldWV3ZoWXM0bEp0Qms5dG90ZkR1Q193Z1MzXzJDTC1Obk5KT1dIX2Y2NlkwY1JYcXR0bkZ3Y0hFM1ltNkJoeWFseGZHVGNfNXBN?oc=5"
+  },
+  {
+   "ts": "2026-12-24T07:19:06+00:00",
+   "title": "Thousands seek to quit Myanmar after military service announcement",
+   "source": "Frontier Myanmar",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2p0b3h0QmNtUUpBLXVHYWIxT1F4QTFnd2daTElrMERCNm5kcFZqYlpTaGFyVnJUejlzN2NFODRvbFQxSEhhVDd4aEdMb2picnQ5dmVFWFMzNEF3RWw4d3M3bllRbHdrM2ZwQmZibnBtZDl1MzVpeFppWHZlZG0yUnlWVnFhLVhuMkRFN1FuYXIwZTZXVmZpRzlzajB5dE50UFQ1dw?oc=5"
+  },
+  {
+   "ts": "2026-12-24T07:19:06+00:00",
+   "title": "Myanmar Regime Leader Declares 36-Hour Christmas Ceasefire",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUU1pWlZGSU5tSzRIV0FyUmFuRGdPbEl6VnB1MjZiWnFLdVVwdk42ejhuX0N0MDc5TG9WTEVuNzFqYTRDeTJhOEU1RVpnWG14ZUIyRU1aZzZ3bW1lUXhwQ3dJTFFzQV9ZQWktOFB3VGgzSkxDd3ZuSHd0VkpCSFBGTHM4dVZldDZHelRwT1JZLUU3ajNFam1XM19NR3pIN3J0MWc?oc=5"
+  },
+  {
+   "ts": "2026-12-24T07:19:05+00:00",
+   "title": "ဒီးမော့ဆိုအနောက်ခြမ်း လိုဘာခိုရွာ ဗုံးကြဲခံရမှုတွင် ကွယ်လွန်သွားသူများ၏ နာရေး ပြုလုပ်",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83289/"
+  },
+  {
+   "ts": "2026-12-24T07:19:04+00:00",
+   "title": "Alleged Myanmar scam boss extradited to US after Japan arrest",
+   "source": "Myanmar Now (EN)",
+   "markets": [],
+   "url": "https://myanmar-now.org/en/news/alleged-myanmar-scam-boss-extradited-to-us-after-japan-arrest/"
+  },
   {
    "ts": "2026-12-24T00:46:00+00:00",
    "title": "Terrorists’ rocket targeting Monywa seized before launch",
@@ -2161,55 +2210,6 @@
     }
    ],
    "url": "https://myanmar-now.org/mm/news/83152/"
-  },
-  {
-   "ts": "2026-12-17T14:16:25+00:00",
-   "title": "Myanmar junta has yet to invite KIA, AA to planned February peace conference",
-   "source": "Myanmar Now (EN)",
-   "markets": [],
-   "url": "https://myanmar-now.org/en/news/myanmar-junta-has-yet-to-invite-kia-aa-to-planned-february-peace-conference/"
-  },
-  {
-   "ts": "2026-12-17T14:16:25+00:00",
-   "title": "ထရမ့်က မိုင်ယာမီကို ကမ္ဘာ့နိုင်ငံရေးဗဟိုချက်ဖြစ်လာအောင် ဘယ်လိုလုပ်ခဲ့သလဲ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/cmly7r09dzk8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-17T14:16:25+00:00",
-   "title": "ကွန်မြူနစ်ခေတ် ရဲလျှို့ဝှက်မှတ်တမ်းတွေကို ဟန်ဂေရီ ဖွင့်ချ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/c3ewe9ew79xko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-17T07:07:06+00:00",
-   "title": "President of the Republic of the Union of Myanmar U Min Aung Hlaing attends Myanmar-China Investment and Trade Expo-2026 and formally opens it",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODVmakRYcUh1MF9EdlVSSy1oN291WnJKcmtHaEhqMGFqVzNRemR2RXZnWWpOMGJIV2NmanVOZ1RUNFRSNXR2c3dyUm0xRjhxS0NxY3F0S3RYTGptSGxLRk1DelRZS2NWNGJsM3dWUTBqN2JkZGRYZ29uZW1idHRkRkp5anFGR3NjTE9oWDdYQWcxVVMxaU1neW1XVFFCQndNeXVrUklYTjFhLW1fckxqN2MyTF9yMzhFbEhvYkJna1ZCb1JNMWU2UzBaNA?oc=5"
-  },
-  {
-   "ts": "2026-12-17T07:07:06+00:00",
-   "title": "Vice President Daw Nan Ni Ni Aye pays homage to Lawkananda Pagoda in Sittwe, inspects regional development works",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUtyVkVMOXJoWHoyVUFDRFVaalhJSHlCWDVmVlR6cG1jRE1iaVU3Wkh6OFV4NjZQMkVNVlBxWVdZbXZHeGhkMkUyMjNCZ3RmR1pwMEkwTlFfREVrdUZSYzFITDMwX3NpTFNGSU9udlRCbXM5cjltb2YxanRVQnB3S21SeXJxN295MGliVkYzU0kycWpDU3ZVOEJfTUdDZ1F6MGlMRGlHVFN4cV80S0Y5dUZ0azJ6N0IyZXdCcTRqbw?oc=5"
-  },
-  {
-   "ts": "2026-12-17T07:07:05+00:00",
-   "title": "YUPT operates 25 bus routes in Yangon",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySFRFQlRpZ3lDUnoxd0JOMkhLUXlMaGNHNGFaZDVJOU1rTXBjcGFVYVowTGdiRlFnaGtfQmJocXctUXZLbWlmdmJ0d0pDc1NBeHVwbzRyNzNNaWRSMU5JVmhTaDBjZlpxVFFNUlpSNA?oc=5"
-  },
-  {
-   "ts": "2026-12-17T07:07:05+00:00",
-   "title": "India extends free import policy for pulses to March 2027",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTVUTDlDQU5LVHRQaXlEcDZ2QXh3SjdiR085Qmo1ai1ydTFyd2JQYUE4WVFHMHlGTTJhVXhGQjdaWGxnMkozOWlGVW1qeVFMaXA5ZDNiZ1BsYTZjMmtPR2RpQllrUEpKdTI2Sy1NWThMV0ZMNm9ZNFFjQlJnQjZLMlZKb0NoT2tlbHc?oc=5"
   }
  ]
 }
