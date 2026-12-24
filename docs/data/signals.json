@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-23T20:35:06+00:00",
+ "generated_at": "2026-12-24T00:46:01+00:00",
  "signals": [
+  {
+   "ts": "2026-12-24T00:46:00+00:00",
+   "title": "Terrorists’ rocket targeting Monywa seized before launch",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYlkxM1hNNFdqN1o5Unh1QnA3UjVTc0JIWU10ZkNXckVvM2F5c1pnUnIxOWRZb2Q1MGl3REc4TmtLcV91ZnlzNzVGMVBKWUJfR0FOLURDc0cwWmRMZ3FtQ3JSclVZSTFoYW1JdmpYWWtwVEtkcFR0NmJBSGlLUnhlX0lzNEpRZlE?oc=5"
+  },
+  {
+   "ts": "2026-12-24T00:46:00+00:00",
+   "title": "Year-End Art Exhibition set for Yangon",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XVkh4Z05hdW9oTW92SWRiQ2U5MU96RExtZ3Axai1BYXpRS1ZXcm1NbWtEb0J2dkRSWTQxbGNxNFRtak5KcVF1bUFBTDFFNTRwbHZVTXY0b1FaQnNqSlBtQ0xXQjBVa0pIWWpab1o4THg?oc=5"
+  },
+  {
+   "ts": "2026-12-24T00:46:00+00:00",
+   "title": "Export licenses issued under Myanmar-China Expo agreements",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWFYc2ZtSEhKcDFKVkNLcm5EVnVOWmpDZjU1dEtHVTJxVm0wQTBUYkVVSjdDQTRCOHdDOHNKMjRRbVNOQXVmTGtfc1BJYTJkczVqMUpreHQwcTBjakJENFo5Q0stM2FIaERHaG1TXzRnZTFEeHh5Y3d6Vk5qd3VUb3V0V1dhbjJ5XzZR?oc=5"
+  },
+  {
+   "ts": "2026-12-24T00:46:00+00:00",
+   "title": "Defence Services C-in-C visits injured personnel receiving treatment",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVm1qMVRsUkNnT2ZTWDdzZnlzUktpRU9vaHowYUZvWXZoNlVXLXFtMnZLWjNnNkRyV0Jlb1lnUUpnSXBLVzBNSlNUX1dqZWNjNjhwS2tyTFppbGcwSWxjUXloZHF6NmtMa0czdzQ0VGtWdjNfY0ZYeDdXRXlVWlRtOUZOS0h1ZWllTVotZENJYWVSa2JCdlVOMg?oc=5"
+  },
+  {
+   "ts": "2026-12-24T00:46:00+00:00",
+   "title": "Myanmar National Badminton Championship 2026 underway",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzUtVWs0d2szeG9HRkplMF9wYVBVWjBSZjJnSzBMM2xIUVA3NFJscV9RSlllZ2V4ckhma1FJYzQ5R2p0Ti1DWGlaOEhzbTVsNzdjZWYtUWtXT1hSU3c2eVJ4aVY2QURxYnJoY3JjSmhfOG52SlZSM091OEY4YTFLcUxMbmc?oc=5"
+  },
+  {
+   "ts": "2026-12-24T00:45:59+00:00",
+   "title": "Myanmar Border Cyber-Crime Archives",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNmh6V21HRnZOejJTVEFRRGR2a0tZTlk5Mm1PcHptbEF0X3Awd0VCTDZicTNDSkxKdjI2ZDVpbHpwZjNGb0p5Snk3Y3J4bEpHWVl2bC1HOHNjZE5fSFFJY2NyOVg4dk0?oc=5"
+  },
+  {
+   "ts": "2026-12-24T00:45:58+00:00",
+   "title": "ထောက်ပံ့ကြေးတွေ ဖျက်သိမ်းပြီး အစိုးရဝန်ထမ်းလစာတိုးကြောင်း နေပြည်တော်ကြေညာ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.co.uk/burmese/live/cqpvvzmnz4l9t?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-23T20:35:06+00:00",
    "title": "Commander-in-Chief of Defence Services General Ye Win Oo inspects production activities at factories in Yangon Region",
@@ -2161,94 +2210,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTVUTDlDQU5LVHRQaXlEcDZ2QXh3SjdiR085Qmo1ai1ydTFyd2JQYUE4WVFHMHlGTTJhVXhGQjdaWGxnMkozOWlGVW1qeVFMaXA5ZDNiZ1BsYTZjMmtPR2RpQllrUEpKdTI2Sy1NWThMV0ZMNm9ZNFFjQlJnQjZLMlZKb0NoT2tlbHc?oc=5"
-  },
-  {
-   "ts": "2026-12-17T07:07:03+00:00",
-   "title": "EU Parliament Calls for More Myanmar Sanctions After Genocide Verdict",
-   "source": "Irrawaddy",
-   "markets": [
-    {
-     "market": "fx_kyat",
-     "direction": "bearish",
-     "confidence": 0.65,
-     "rationale": "New sanctions pressure the kyat"
-    },
-    {
-     "market": "gold",
-     "direction": "bullish",
-     "confidence": 0.65,
-     "rationale": "Kyat pressure drives savings into gold"
-    }
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeTlwamxKZ2FRZHZLOXc4SWpqZ2FuRWJua0ZDQ1YweHdzMHV3VmFpblJELVNfWVBEdUVZSzF2d0VDdDBPcDJibW9id2pjRWNueU5nRVREOUFvS19LajZROWF0TlZyRzdubzZrUTh4YjYxQUdidmw2NnQxejQ1bEZ6OWtMYXJUZWJXQW1jUU5rS2tCbmpFYzA3VnVmQmJtcEhFYXhLbkt6bXRSYUdKSFlkMVdJemx6TmpxdlFDNmdpTjZkQnNlU1NlV3Uzbw?oc=5"
-  },
-  {
-   "ts": "2026-12-17T07:07:02+00:00",
-   "title": "တရုတ်ကုမ္ပဏီများ၏ မြန်မာ့မြေရှားသတ္တုတွင်းများတွင် ဒေသခံအမျိုးသမီးများလိင်အမြတ်ထုတ် ခံနေရ",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83132/"
-  },
-  {
-   "ts": "2026-12-17T07:07:02+00:00",
-   "title": "မိုင်းကြောင့် ခြေတစ်ဖက်စီ ဆုံးရှုံးလိုက်ရတဲ့ ရခိုင်မိန်းကလေး ၂ ဦးရဲ့ မျှော်လင့်ချက်",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83086/"
-  },
-  {
-   "ts": "2026-12-17T07:07:00+00:00",
-   "title": "EU parliament calls for more Myanmar sanctions after genocide verdict",
-   "source": "Myanmar Now (EN)",
-   "markets": [
-    {
-     "market": "fx_kyat",
-     "direction": "bearish",
-     "confidence": 0.65,
-     "rationale": "New sanctions pressure the kyat"
-    },
-    {
-     "market": "gold",
-     "direction": "bullish",
-     "confidence": 0.65,
-     "rationale": "Kyat pressure drives savings into gold"
-    }
-   ],
-   "url": "https://myanmar-now.org/en/news/eu-parliament-calls-for-more-myanmar-sanctions-after-genocide-verdict/"
-  },
-  {
-   "ts": "2026-12-17T07:06:57+00:00",
-   "title": "EV ကား ၀ယ်မရလို့ ဝေဖန်မှုကြုံနေတဲ့နေပြည်တော်ကုန်စည်ပြပွဲ",
-   "source": "BBC Burmese",
-   "markets": [
-    {
-     "market": "fx_kyat",
-     "direction": "bearish",
-     "confidence": 0.65,
-     "rationale": "New sanctions pressure the kyat"
-    },
-    {
-     "market": "gold",
-     "direction": "bullish",
-     "confidence": 0.65,
-     "rationale": "Kyat pressure drives savings into gold"
-    }
-   ],
-   "url": "https://www.bbc.co.uk/burmese/live/ck9d77l2yd3et?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-17T00:53:12+00:00",
-   "title": "UMFCCI Urges Shift from Resources to Value, Trade to Partnership",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGhmM293RUhnN051RU93dGd1ejExR0c1a0FqNF9fN2hpU2M3Qld1c245V2k5RXN3ajQyQUdGemJ6NUpZd1JVUmRWMm9Ody1uLWpmOWJvYVZqVk1DTHk2RzRwNi01WFVORkMwTVNrN25JLTVoVncwQV8wZkREMWsweGtLbmczRGZKXzNDM29BcG1mUQ?oc=5"
-  },
-  {
-   "ts": "2026-12-17T00:53:12+00:00",
-   "title": "Integrating human resource with technological advancement",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWpzTXRyM2xuNm1iQmlJUVpBSVlkUWQ3ZkFqbF9adkEwVVJUOFdNNktNSnoxQ0JlZmQzUE1YUjdibk9tMG9TMnZKbGk5cmlRRlg0aEVUWUVma0F1N3hHVlNmTllZWFkwLXlzbnF3WFJjYndITGFzTHk1N3lQclpxQlJrLXhsWFNFWUE?oc=5"
   }
  ]
 }
