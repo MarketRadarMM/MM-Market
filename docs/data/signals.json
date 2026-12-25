@@ -1,6 +1,97 @@
 {
- "generated_at": "2026-12-25T00:40:33+00:00",
+ "generated_at": "2026-12-25T07:35:41+00:00",
  "signals": [
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "Rehab and recovery efforts inspected in Falam",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5idUFyeFRVcGVqdjBPSk5NTjZOYXZjZFhwclJfVVdKYWJMc2Q2dzNnM3dkUEhHRHFvUDNVYkFQZHozMzVUM1VibVE4YVVFM2VrSlJITFBZLUFSbnZaX1E4OFFfSHVRc0M1Vm9VM2ZGM2VtdGJ6cVA2ZW9R?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "MCDC issues notice regarding outstanding tax on land lease",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTN3WkI5UWdfRmJsWWpKZ2o3YWRyaGFXMGFROHZCZkhzSUt6UXFXREZwQ2wteUljRW8xYl9TNngtZ1hEVXVqVnRMM3U0Z1JVRnZGSDJYYVdiY3Z1b1p5NmNpT1M4WG01V1JlUi1nS0lMa1A4NGRjTGtSMGlGd1lxY2VtUmdTb0N5V0tZ?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "Completed rural water supply project inspected in Paukkhaung",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWJKTnZoRERzcGVvSHhyV25HM3hlNWZLWVlCVDZMY01Qa1VjdGxzazFjUjFidy0wVnRGWjRwZGdmNGxUa2M2b01jNzRqSlF6enJIaWJmU1pUVHluTmM1SlZtSXV4UThvN3l2RV9wVWNncHlvUGh6ekVVcjJNbDNZcmdERzBnc2s1V2dzcG5B?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "25 December 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55ZHVFaWpMTzl2Qm0ydDBYd1kxOXJ1MTF1c3hxOXFPOFZ4Z1pSUWJYM2JKbnJncG9VMU9zbk5KdmhGUHZleFNuVkptSm9UMkdnV1ZB?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "Police Arrest Elephant Poaching Ring in Irrawaddy Region",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3FQaEVfT2dIQUJWbnBfZGpFWE16QjB0UF8zOHBpb1VDbk1TTDN5U2E3ekdfTFZNc0ZzZ3JSZEsyR3JYTXo2UHBnUGlMT1hqSzRWUWJZS05STkRYUnJyLVZzVTliWTc0TVNHTDAwa2twWS1fUU01c2doU3k5bW9ZLTNyY3dwLThUMlkzLUlRQ1Y3Z0dSanF4bzhQMA?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "Amid Quake Devastation, Myanmar Military Escalates Attacks, Rejects Ceasefires",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObzdSVEZtMzVuejEzQm1qeXczSkdxSkVoUGdkalJTOThkQTFIb1JzTVRWYll4MDk1ZzZVMUhRRXVUVXpfQjNNdXVxazRXWk1lN2tJUnRqRWxUS3duTGRRY0k0T1BLbGRCOE9CcWdMOXdNUTdJUDVlei1vd0FIUTdRY3BoTGdpd3lYaEVjVkxiUzB4Zl9UOWpFMnVTLUdsdFNMdkF2alJWaERnemhUNDh4TlAzekN5MVdzZlE?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "News",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EMVhXNGxfM3ViMHBpck9zcHFfN29yQVJpYzM4VmRIWEp5N1FpZzBHY29OeXJDM1lDcjh5LXo3ZzBIR1Y5WXJ3YkJ1MDFxdElN?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:40+00:00",
+   "title": "Rohingya Genocide Verdict Archives",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zVmgzSUlIajhLN25vZWxNazcwZjgyMll6SDBrUjJZREN1dDJwOFB6NnBJanQ0STROQnFFMkxJSXlLZlIyTlR5R1BwNTM2SFVOcWxzT19rMWczbG5NZ3NNMUQwSHJLUQ?oc=5"
+  },
+  {
+   "ts": "2026-12-25T07:35:39+00:00",
+   "title": "Christmas celebrations face growing pressure in China amid nationalist push",
+   "source": "RFA (EN)",
+   "markets": [],
+   "url": "https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/"
+  },
+  {
+   "ts": "2026-12-25T07:35:39+00:00",
+   "title": "အာဏာသိမ်းပြီးနောက် ပြန်လည်ပတ်ချဲ့ထွင်လာသည့် စစ်တပ်ပိုင်လုပ်ငန်း ၈  ခု ထက်မနည်းရှိလာ",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83340/"
+  },
+  {
+   "ts": "2026-12-25T07:35:39+00:00",
+   "title": "စစ်တပ် နိုင်နေပြီတဲ့လား",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83348/"
+  },
+  {
+   "ts": "2026-12-25T07:35:39+00:00",
+   "title": "ထိုင်းအစိုးရ၏ မင်းအောင်လှိုင်နှင့် ချိန်ညှိဆက်ဆံရေး အလုပ်မဖြစ်",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83351/"
+  },
+  {
+   "ts": "2026-12-25T07:35:37+00:00",
+   "title": "မြန်မာစစ်အစိုးရကို အကူအညီတွေ အလျင်စလို ပြန်မပေးဖို့ ၁၉၉၅ ခုနှစ်က ဂျပန်ကို ဒေါ်အောင်ဆန်းစုကြည် တိုက်တွန်းခဲ့",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.co.uk/burmese/live/c6lyy08v84m9t?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-25T00:40:33+00:00",
    "title": "Commander-in-Chief of Defence Services General Ye Win Oo opens Tatmadaw Canning Factory (Yangon)",
@@ -2126,97 +2217,6 @@
    "source": "BBC Burmese",
    "markets": [],
    "url": "https://www.bbc.com/burmese/articles/cqlyk1zm7pdro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "မြန်မာက တယ်လီဂရမ် အမှောင်ကမ္ဘာ သို့မဟုတ် လိင်ရုပ်သံတွေနဲ့ငွေရှာခြင်း",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/cmq8le9z8k9do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "ရိုဟင်ဂျာလူမျိုးတုံးစေမှုစွပ်စွဲချက်နဲ့ ဘယ်ဗိုလ်ချုပ်တွေ စစ်ဆေးခံရနိုင်လဲ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/c6kgvek50v55o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "မြန်မာမှာ လက်နက်ကိုင်တွေ ရွှေဘယ်လိုထုတ်နေကြလဲ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/c6z9djnn2n2go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "အမေရိကားမှာ အိန္ဒိယဟင်းလျာကို ပထမဆုံးရောင်းခဲ့ပြီး ခြေရာပျောက်ခဲ့သူ မင်းသား",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/cmkgk0jl32exo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "နေပြည်တော်ကုန်စည်ပြပွဲ- တရုတ်ဈေးကွက်ချဲ့ထွင်ရေး ပိုအားသာနေလား",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/cmzx9l49lg69o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "တရုတ်ကုမ္ပဏီတွေက ဂိမ်းကစားဖို့ အာဖရိကလူငယ်တွေကို ဘာကြောင့် အလုပ်ခန့်နေလဲ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/c6dj114m3v03o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-18T08:06:57+00:00",
-   "title": "President of the Republic of the Union of Myanmar H.E. U Min Aung Hlaing and high-level delegation arrive in India to pay an official visit",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYm9vd1l2ckVuYzF0TV9ROFBRb1RjcThPNzR4RWo1bGllbVVMZ3NRb1RuTGJBTHhwNVYweDM2N2s2MTFGOGhxNXVMRUt0b2g4UkE4NTZWU2pacjMxVDVOZFlleTgxYTFGUjZpVkxLRThVZnI1QTRqTmJEX0hzR0JWd3Jlc09UYWIyU2xvRzBwaTNUUURhUlRkcTM1aTBjaFNwSU1Da3FBOFVxVXlkbjBTaTQ4YXNXSnVwRHk4?oc=5"
-  },
-  {
-   "ts": "2026-12-18T08:06:57+00:00",
-   "title": "Commander-in-Chief of Defence Services General Ye Win Oo meets officers, other ranks and families of Myeik and Kawthoung stations of Coastal Region Command separately and gives instructions",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUG5FUlFVRTB2QTR5d0VSUGJwaVBKTWdlLXpMYXczaTl4QUMtTERFbTIzNGkzU19PNWF0Ri1ZdXptVnZvOGJNY2EyZndNVl8zWDdXVzRESWN6ZS1VTTZwaEVwZGpnamtVd2NLam9SN3kwQWF1MVpiT0MyY2hKNVRCT2lraGthTTVVZXN6WXVEU0dFb0tSYUFfY2pGSVR3Wjc5ekxBRmh5UkN5eXo2NmNKSExBaExlX3AtekVJ?oc=5"
-  },
-  {
-   "ts": "2026-12-18T08:06:57+00:00",
-   "title": "Commander-in-Chief of Defence Services General Ye Win Oo congratulates Myanmar Tatmadaw shooting team competing in 34th ASEAN Armies Rifle Meet",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX01ZaV9oSkFBVHhCN1hjbGMzZzU3ZVNWMllHTTdVd08ySjNsTTg0MUEyc1hXdnp4bGlBM3cwOVd2MXNSeWUtMlBtUUowb2lQcm5rZlVfS2dVV3FGZUhUSXp3RTk1RmhjZXpzeXZMR0JtYnBEUG8tUGV3RnZCTW4xODluUHhOOC1uZFRrSG4yOHBmQkFxY1o3ZVY5UUEybVExZ2xDc2JBZDZPZGliM0pBNzZjRWZnYjN2cV81Wk5WNA?oc=5"
-  },
-  {
-   "ts": "2026-12-18T08:06:57+00:00",
-   "title": "Commander-in-Chief of Defence Services General Ye Win Oo visits patients in local defence services hospitals in Myeik, Kawthoung, inspects construction of housing complex for war veterans",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHJzMFFlLVRIdmVSdUJLa0M0NlFWNUNRb0QxSTRrUlJhNFVNci1va1p3dUhwQVRHbnZmRUtBSEViX25EcUdnbjBKbVdmOFBDQTJvRVlQQ0xkLTZ5ejZObWNtTXNWUW9qb3hsVGFsNXd2Q2gwb0ViSHE1SExybHdNV1pweWxiVUQzcWpfX1pPN0t2Z1VNLUVyZnZfM2M1Q3VWU1RuOXNpdDFPQ1cxQl9ZVW9CR25SZXJIMy1GaGs3QQ?oc=5"
-  },
-  {
-   "ts": "2026-12-18T08:06:57+00:00",
-   "title": "44 Chinese nationals arrested along with equipment for operating online gambling and financial scams near Nartawlut Village, Mongyai Township, Shan State (North)",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXY0U3duZUdCSXNWb0dnR1Btb3Q5QUI2eFY2VzFlOWhRSk1MUWQ5dlNXakl2dWRrang4MWdtcmdURjh2Qm9zUUdjOGNnZTlraWdkWnRsVjNQUnBfMFZoT0dRdDRaMUs0LTBiSEFYSGNXTk54SVpDblJpcHNzQ0EtMnNjM1dKTEpjczN1R0xrdHp5b0VFMVNpZ1hwVXkzc19VNUxlR0J2Q0k2RUpCRjZLVDhYX3ZLbURuS0R6VnY3bzU?oc=5"
-  },
-  {
-   "ts": "2026-12-18T08:06:57+00:00",
-   "title": "Vice President Daw Nan Ni Ni Aye addresses 2/2026 meeting of Central Committee on Intellectual Property",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUU1tcWI1S0pBeWJ4Uld6YzBZeFhVbkdlb20zMWpKaGJXcFUyczZKQWFnUzV2TGpUb2dIdWFCY3FiSG43NzJTWTNtM1BublRxNXF3U2swVTJpRTU1S2RQcmZrTkZ0UlZfV1F5UG5Ba1dPcENNX3VnTUJSUGt5NGNMcUY3Z1hXWFBiZVhBRUo2Z3VGZkxtTUxNd3lXbENQSWcxZ3lTQlh1YUZSOGp2bEQ4cmhidlpjWkdLZXNj?oc=5"
-  },
-  {
-   "ts": "2026-12-18T08:06:55+00:00",
-   "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
-   "source": "RFA (EN)",
-   "markets": [],
-   "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
   }
  ]
 }
