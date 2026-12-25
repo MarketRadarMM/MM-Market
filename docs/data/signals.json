@@ -1,6 +1,82 @@
 {
- "generated_at": "2026-12-25T07:35:41+00:00",
+ "generated_at": "2026-12-25T15:09:41+00:00",
  "signals": [
+  {
+   "ts": "2026-12-25T15:09:41+00:00",
+   "title": "Anniversary of the founding of the Tatmadaw (Navy), together with the commissioning ceremony of naval vessels",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU1cxUVA1d0xqQkdLUERFLXBZek5YUFZHcTE0OEUxdmdINmk5YVJnUV9YbzFVdlc1aWZoZThTWHRMSVNtdDFzT0R4TkdvVE9xVjRGVzlzQkZSdFh5ZmxTS3pyR1ZCM2tMcWZCeXFRVENtSklXa2pGQVNja2hVREF5ZUlJeHBpZ2t1SzdfSjA0RnJUVTVFV1NLUVFCSjVNcExXODlVblZ3ZElsSmNma3RvelhWS3lKYnRYSVFjVGp6UmtjbElqWjVvag?oc=5"
+  },
+  {
+   "ts": "2026-12-25T15:09:41+00:00",
+   "title": "State presents honorary awards to athletes who won medals at the 20th Asian Games, the 5th Asian Para Games and International Sporting Competitions, attended by President of the Republic of the Union of Myanmar U Min Aung Hlaing presenting awards",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUIxR1QzN3JVekEtdVNwNWhuR1VaQW9IR2VJMzEyeTF0RXV2dU9qS2RNVm03Q2x0MTVlR2xlN1BHOUxlbWpDYUdjTzdudG1MSlo2TktVY0g2T0lXc1ZORmtqLTA3eDNYOS1ud2JXQWtCZ19IaE1CWWF4d0tUX3ZCT0JUTVowY1RnUXQ5ME9JWVk3OWgtZWN1VTFHLUFCQXhRT2tmamxvd1hJa1FpczFSbnBuOF84MmpBelR6QkhOTzBzN1F4Q0x4SFRuNTMxZw?oc=5"
+  },
+  {
+   "ts": "2026-12-25T15:09:40+00:00",
+   "title": "Write For Us",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tUHJFM0h0ejFQclVKa0pIeTQxTVU0bEtvQWdLWlBzbldiUmtSWDk4OG1qZmppUm1nZjhQeUxYdkNXOUdCUkFsMWRqQnc2QQ?oc=5"
+  },
+  {
+   "ts": "2026-12-25T15:09:40+00:00",
+   "title": "‘Watermelon suppression’: doxing campaign targets pro-democracy soldiers and police",
+   "source": "Frontier Myanmar",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmhiUVplV05rYi1BYW4zZkhHWmRKXzBsRU1OdWk1aXZ0T0VJRnJIQlVxd09oU21tdXY4djJhcjk4Z29VeVRNaUtCUVotclk2bjJRNWZwWXFlU0JuRGVuNFBOdVFZVHFubGh1WV9pQkUtZmJ2NGRaemh2SGM2Z2prU2tVczR5d3FxUHh4dVBRMGlOVkRIV0prQVgxNG9zSDBTM2JGNWVRd0RfVkJ5SjVnZnZIdjJFSjg?oc=5"
+  },
+  {
+   "ts": "2026-12-25T15:09:39+00:00",
+   "title": "Specials | 2026: A Year of Reckoning and Resilience for Myanmar",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmJlNllDYXE5VmJzOVZTQVFjZkN0MzhxVG9WUE1mV0NfUU1yZkVsV3VyZHZwSzhGSDhMaWtKUUg5OXlMZkZNZE9jQU1TTngzMUowaTduY3gwWnFUX0VyS3FyeGEtZ2pmSVhvNi1BSWU1X1UxYzRaRnhmZ1pzZV9fVWJ0ZWxTcm43aGh5dGdkQ2kzZXk3UEE?oc=5"
+  },
+  {
+   "ts": "2026-12-25T15:09:39+00:00",
+   "title": "မင်းတပ်ကျပြီးနောက်  ချင်းတောင်ပိုင်းတွင် မတူပီနှင့် ပလက်ဝ နောက်ဆုံးခံစစ်ဖြစ်လာ",
+   "source": "Myanmar Now (MM)",
+   "markets": [],
+   "url": "https://myanmar-now.org/mm/news/83364/"
+  },
+  {
+   "ts": "2026-12-25T15:09:35+00:00",
+   "title": "At least eight Myanmar military-owned businesses established since 2021",
+   "source": "Myanmar Now (EN)",
+   "markets": [
+    {
+     "market": "fx_kyat",
+     "direction": "bearish",
+     "confidence": 0.65,
+     "rationale": "New sanctions pressure the kyat"
+    },
+    {
+     "market": "gold",
+     "direction": "bullish",
+     "confidence": 0.65,
+     "rationale": "Kyat pressure drives savings into gold"
+    }
+   ],
+   "url": "https://myanmar-now.org/en/news/at-least-eight-myanmar-military-owned-businesses-established-since-2021/"
+  },
+  {
+   "ts": "2026-12-25T15:09:34+00:00",
+   "title": "ထင်ထားသလောက် မခိုင်မာ၊ ယိမ်းယိုင်လွယ်တဲ့ ကမ္ဘာ့အင်အားကြီးနိုင်ငံများ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cq788d3yjz87o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "ts": "2026-12-25T15:09:34+00:00",
+   "title": "သမ္မတအိမ်တော်ရောက် မိုးကျရွှေကိုယ်တွေ",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cxm2272q94n1o?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-25T07:35:40+00:00",
    "title": "Rehab and recovery efforts inspected in Falam",
@@ -2135,88 +2211,6 @@
    "source": "Irrawaddy",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2ZDakZ5SUJXMTJPWkdURlFDZ2lkTGdTZWlLUmdsY2otY0xzUFhkLWViaEF4bmszb3JTcU9iZTB3cEZMa3M1aU5ZYUN5cVlLY0lmamRXcEt1V2lUOGFkRUh2ZG5nSDhtZk81M3JFcXBsTURjbTM1RExtTTJadFlVeHBpNXNwZFNzMnJXeE5abjVWR1R2MnhyQzYtVXJrSlRvVGlLZGpnbUdZUF90QmNvQUloVXFpT28?oc=5"
-  },
-  {
-   "ts": "2026-12-18T14:57:32+00:00",
-   "title": "Business | All Show, No Goods: Chinese Consumer Expo Lets Myanmar Shoppers Down",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM1NkSXpZN3pQU20wYkJDTnI5N2MwaFplWFlKRXlYeVRWUjFfM1RwbEozZEJTSnU1aV9IamlJLUpTS2RJdFN2ejlyeHBCdjBZOGNDWWplRFV3dk5mVkRNbWRRaTJKSnRXZ3AtMENJZml3RjRZeDF0X2UwekFDaC1tTnJRekRMNjlwU3hEU081LXhHSlhYUkFFWTJJalluLTZXXzRwM2wtRmNqQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-18T14:57:32+00:00",
-   "title": "Intercommunal Reconciliation Archives",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxVDhGYmtpMFR4TG03WWEyNElZRWtWMmFUUGFwSm5KdU1teEg4V2xxR0JIQVRRVVZDRmlnMzQydExLVV8tNElUbmhmbGNSY3ZaR08zY0Yyb0c2Y2ZhbWtnZVBueHhEOHBBY2c?oc=5"
-  },
-  {
-   "ts": "2026-12-18T14:57:32+00:00",
-   "title": "UK Law Firms Accused of Helping Myanmar Cronies Silence Critics",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1Iyd2dFSm5EYVhpQ2JMMzhHRVdjbXFYd3M1Zld0dEZxQnlPdTRxa080enRmTGx2dzlGdVd4SkJCR0FvNU54MTZDcF9ZN1pUT3dYYVRELW1TRmQ4U2w5dTlYdFMweTJJalozeDZQQndJWi1aRWtkWHhlbmlRMHlSNVlWYWZrNkszUHdLVUNlSjJWUUtJRndibzd1YkhtcEJnd1FybS1ielQ?oc=5"
-  },
-  {
-   "ts": "2026-12-18T14:57:31+00:00",
-   "title": "ထားဝယ် အထူးစီးပွားရေးဇုန် ပါဝင်သည့် နယ်မြေအချို့တွင် KNU တပ်မဟာသစ် ဖွဲ့စည်း",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83160/"
-  },
-  {
-   "ts": "2026-12-18T14:57:31+00:00",
-   "title": "မြန်မာဘက်မှ မြစ်ရေညစ်ညမ်းမှုကို စစ်အုပ်စု ဝန်မခံသော်လည်း တရုတ်အကူအညီဖြင့် ဖြေရှင်းရန် ထိုင်းကြိုးပမ်း",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83168/"
-  },
-  {
-   "ts": "2026-12-18T14:57:31+00:00",
-   "title": "ချင်းပြည်တောင်ပိုင်း ကန်ပက်လက်ကို စစ်တပ်ဘယ်လိုသိမ်းပိုက်ခဲ့လဲ",
-   "source": "Myanmar Now (MM)",
-   "markets": [],
-   "url": "https://myanmar-now.org/mm/news/83180/"
-  },
-  {
-   "ts": "2026-12-18T14:57:31+00:00",
-   "title": "341 journalists imprisoned worldwide in 2026: press rights group",
-   "source": "Myanmar Now (EN)",
-   "markets": [],
-   "url": "https://myanmar-now.org/en/news/341-journalists-imprisoned-worldwide-in-2026-press-rights-group/"
-  },
-  {
-   "ts": "2026-12-18T14:57:29+00:00",
-   "title": "Behind military lines: A secret journey through Myanmar’s northern borderlands",
-   "source": "Myanmar Now (EN)",
-   "markets": [
-    {
-     "market": "pulses",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "China border trade affects bean flows"
-    },
-    {
-     "market": "rice",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "Border status affects rice exports"
-    },
-    {
-     "market": "fuel",
-     "direction": "neutral",
-     "confidence": 0.45,
-     "rationale": "Border routes also carry imported goods"
-    }
-   ],
-   "url": "https://myanmar-now.org/en/news/behind-military-lines-a-secret-journey-through-myanmars-northern-borderlands/"
-  },
-  {
-   "ts": "2026-12-18T14:57:28+00:00",
-   "title": "ဘိန်းစာရွက်ပြုတ်ရည်စွဲလမ်းမှု ပြဿနာ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/cqlyk1zm7pdro?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
