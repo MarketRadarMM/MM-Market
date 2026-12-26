@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-26T07:11:16+00:00",
+ "generated_at": "2026-12-26T14:25:13+00:00",
  "signals": [
+  {
+   "ts": "2026-12-26T14:25:12+00:00",
+   "title": "Beyond Chronological Time: The Many Dimensions of Age",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOC1yTjNwbzhiX0pwRWlIeFlLNTdJcUJ5VW85TmpsS1VZY2xfTFdmX2VHeW8zYTVFOW5UTmhvTzAwMDhDemUzNTN5S1laV1lFWFNPNUJnRGZwWHhta2tMUkdYWGRtdHhmWV9feUVuYXVyY0hqX29EVi1xRmhZQ25YeW1ENA?oc=5"
+  },
+  {
+   "ts": "2026-12-26T14:25:12+00:00",
+   "title": "Download",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lUHg2SzA0N2ZCLVBSa3NqaHZXRzhINDhtaEg1SmpKQ25udWxaUzd1U3AtZXZjNVJEck5wRkhZemZRdlI2c0xEMg?oc=5"
+  },
+  {
+   "ts": "2026-12-26T14:25:11+00:00",
+   "title": "Naw Kham Archives",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4bkFfcXFoeUw2TEJXakhBOVFhS3ZaelZFbDZ3WmxLTkdYVUltMjdxc0VwLTVpV0Yyd2Rna3lRLWVRT3Z4MEhicGtwU1dfTVE?oc=5"
+  },
+  {
+   "ts": "2026-12-26T14:25:08+00:00",
+   "title": "အမေရိကန် ကျူးဘားကို တိုက်နိုင်လား",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.com/burmese/articles/cqp883166x2jo?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-26T07:11:16+00:00",
    "title": "Families of Office of Commander-in-Chief (Army, Navy and Air) hold Maha Communal Kathina ceremony for 2025",
@@ -2183,34 +2211,6 @@
    "source": "Irrawaddy",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oT04wSFhSVWZWWXBhTmFNUmxfVGczSUVkZml2d3NFQ29mTHNPdl9nMG1LdGlRd0lRQkU3MnFYM0VkaGY2QUc2NXNVUTN3SHBpb2c?oc=5"
-  },
-  {
-   "ts": "2026-12-19T22:00:13+00:00",
-   "title": "World Archives",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PeU5PNjBpWVM0MUVYZ2FUWHhMelVTbDBvSGhKYUhyWGFyMS1sRlNjUzNISUtSWEpad0lUT194Ym9kTVZCdmVoVjRna3djd1JJ?oc=5"
-  },
-  {
-   "ts": "2026-12-19T18:46:40+00:00",
-   "title": "Myanmar-China Investment & Trade Expo Sales Top K37B in 2 Days",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQajVXRHJ4MEpHQlhUUzFSb0JSOGNpSDFwbzktTXpZa0FaWmtDenhuOFc3cUpfNC0zQ29tSzZiM2pqZFZVY0gyYTZHdDRVd0ZmQ2xUWEZHWUVkU2F2SDlzd3NuR2JzMnctOUZPNGExSmtuSjYzU0ROc29YNjR5T2lKWnZpN3dvdGJEeVRXRlNB?oc=5"
-  },
-  {
-   "ts": "2026-12-19T18:46:39+00:00",
-   "title": "Democracy For Sale Archives",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GMTZWTVZhazE0N2dWdFRWYlYtTS05VHZSUHpNMVRmRUs3ak5oZ0twQWRpMEplZERVRXlaY1F1VzY2NzNlNDJnMUZIc3hNaWF4cG04TXFBalFVRFdE?oc=5"
-  },
-  {
-   "ts": "2026-12-19T14:35:05+00:00",
-   "title": "ဂျပန်ကာကွယ်ရေးအသုံးစရိတ် စံချိန်တင်တိုးမြှင့်",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/c6ge3e5x1j0ro?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
