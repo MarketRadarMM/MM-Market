@@ -1,6 +1,103 @@
 {
- "generated_at": "2026-12-26T22:44:17+00:00",
+ "generated_at": "2026-12-27T02:27:37+00:00",
  "signals": [
+  {
+   "ts": "2026-12-27T02:27:36+00:00",
+   "title": "Desire Detox",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sZkt5YzFBaHFPLUZadE8xRXNDUk1CUGFBcEpRaERYQVZOaWdDQmNRVUc1cGhJbE1BRkVLZVl4TTRHTmtpaW9TM05uQWEtQQ?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:36+00:00",
+   "title": "Over 22,000 pilgrims visit Kyaiktiyo during Christmas holiday",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0FwQk9lV05pNkJvUTNMVnNZSHkwajhTRWlzUmJqaVZWeDJNOGNZbTlveXRncENRQWJkNDNmVGY5V1A1Zm5VVHdwd3JHeUktcHp2bkdvQV92WXhiU1dKeWI1RklLcUZla1c5SkZ4V2Mwa1U2aHYxeUpKX2otcS14QnR3eTltSUd0UjNKQlpn?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:36+00:00",
+   "title": "MoBA provides basic foodstuffs to IDPs",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eDZfLVRzLUtzUVZvb2FjWnNwZzZPVnp4RFZXSVpwbWNTdHlGLTdHbmMzSDdmRkJkNGc4Y3R1VFRVRHl3QURIVTk0T2dpclpoZ3F2dlBLQTA2R09xcG5acGEwR1pINm5jVFlfT0VDZTU?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:36+00:00",
+   "title": "MoL: small businesses invited for ASEAN workplace safety awards",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTk4QmZzZ2lOUUNxUVJtbU5ZeVc0TThnNE1kOWtQaHdaU29xeTdGbHRHdWFZblZRbVc4ZVJMaVdVM3BqV1lwTjZyZF80VGR5TXZzMk9LT3Rtd0VFcjkwZzFTeXZpSm9GVnp5RW8wS1FPYkdldVlfRzdZRGpwbEprSGNDTUNFNDBUWHY0bEZGNlo?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:34+00:00",
+   "title": "Taikkyi farmers receive fertilizer for summer paddy",
+   "source": "GNLM",
+   "markets": [
+    {
+     "market": "rice",
+     "direction": "neutral",
+     "confidence": 0.5,
+     "rationale": "Rice-market story — read for direction"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWVjZFV1RW5xY3BBcy03dlh4YWhxQXhvX3p3NER0RzBOY1FyZG13Y1hkVHpCQ2lHRld2M0VwQl9iR0ZyYzkzUWhDU0xWUUtacl9XdjRadGpoY3Fub3NmRV9kRG54SngyUUktUUM3WVo0VGlmNHlMVFRHMzlZVjNMaVFR?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:34+00:00",
+   "title": "Entertainment",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZdkp3R0VsTHEtc2xWQ1JsLTBjNkc2MWpHSnJYaW9Vb0ozWlR6TC1SZVJaR2l6QWpURVpLd3Vzb2RHR2thV2tFN3U1eG9ld3k0dWRr?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:34+00:00",
+   "title": "Tenders invited for heritage restoration projects",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSa1FhTE1weVVERU9hY1R2eTl5amNsdlc4bk1PR05iRnQ5QWJ2Q0U5SXV0OGpfN1FnRHBGU3hsREY0bG44SFFXSEM4bnd0S2JPQXBlVW1tYzFiWVR1WXpHc2doLURfaWtyX25GZFBWdGF6OUY5QkNYOVR5NEZaakk?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:34+00:00",
+   "title": "27 December 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3MEotc1BDQ21BT1dnV2hYcDNNb241WUFfNDBobHZCM3RTbkhFRENfNDJlMDBLTmt6YWpMT0ljZ0JzRzhqcWpldjZJM0E5RVZVaFFv?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:34+00:00",
+   "title": "President of the Republic of the Union of Myanmar HE U Min Aung Hlaing to pay working visit to the People’s Republic of China to attend 5th Mekong-Lancang Cooperation Leaders’ Meeting",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNOTY2ckVfemdqMlFkZUhmeE52aF9aTjFoYUZveGdfNFVxTmR0SkQ1SlFiWkpfY3F3VmIyS29HQVRQRlNRLTk1dTNKSk5JVU0wZmlqeDVoSnVoWVU2dDlxVk9IbHJ5QmpBSnBYQnVMVFk2R2MwNlptYnk0eEV6YVZ0TF9DMGVITzBURV8tX0FmVDQzZU00cW5vaGxFR1NxY0FYeFN2eFhYVXJGVEZNanJucnpFcVRhN1ZQZmRHMFVWb3RMRlN1NVZSbDR0MDNUVmlhZkM2bVlzYmUtR3lIN3BCVzBiemw1UDNpSWliSTNQbVpmcldIWmF2Q3lmd0dpYVFNbktETjVSb04ydmVtUEt2aHF6dG9TZ1dheGM4MTIxbUFGbkE2NzZLLWFFM1FoZw?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:34+00:00",
+   "title": "What’s at stake as the Kayin BGF seeks independence?",
+   "source": "Frontier Myanmar",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcTg2N015U3V0OWtJNEc3eU1ENjJXZlctbDRzek13YkltRExTQUhTeTd4QzV6Y3FwMjY3Qk55ZTlTM1prWkEyNVNEWWxqV2NCUzVRaVgtb1ZjYkdCMWxMLVdxT3V2VUQyZVM1c0lQOElBYWdaNXZYZTJteTE3RFVaWXhDdXdmSEpaU3FoVmVBYw?oc=5"
+  },
+  {
+   "ts": "2026-12-27T02:27:31+00:00",
+   "title": "US Drops Sanctions on Myanmar Junta Allies After Trump Praise",
+   "source": "Irrawaddy",
+   "markets": [
+    {
+     "market": "fx_kyat",
+     "direction": "bearish",
+     "confidence": 0.65,
+     "rationale": "New sanctions pressure the kyat"
+    },
+    {
+     "market": "gold",
+     "direction": "bullish",
+     "confidence": 0.65,
+     "rationale": "Kyat pressure drives savings into gold"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHo4U3JOZnJVRDRCZFFUcXNWb0xRdzl2VGluYnBwdzFIWlZ1Y1ZESFF6c2lBcWxOcFU1aGVWQVZYZWw4cXJnRDdReGhRV2hkdmRkTmctMGVyTHBYUEs2Y3JZQUZCaldPM05Wb29vZnpySTlMOV9XVnU4V1BNQTFmVFZWX1VQYUNxZmluWWZwUmZHV0l4SzF4ZTVfVk9xbXFrY2lUeEFB?oc=5"
+  },
   {
    "ts": "2026-12-26T22:44:17+00:00",
    "title": "Vice President U Nyo Saw addresses first meeting of National-level Coastal Resources Management Central Committee",
@@ -2127,90 +2224,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFYlAzTkg5YUJNbFlXTzRtRWR0NVNOa05JWk1Qc0VvQ3ZMb3hhdWMyb3FYcDY5OGdpaVJjampCajhsNWJlWGp3R1JlSGF2QXJQVDZOdDU2dG1RT0p6TjhqS3psUWlLemZUXzJIR2hUQUVOSlpONFBj?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:04+00:00",
-   "title": "17 individuals involved in online fraud and gambling arrested along with operational equipment near Narpong Village, Mongkung Township, Southern Shan State",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkE5S3JpdVZkM195TjM2YWZJYmppUDlWX0VaZEJvY2NDXzNMX0l4M05fbzZMLVI5WmU3cl9wNlFuYUNhekQ3NlFlc2liLTU0dDlTVHl0ZGRsV1hPUkV2elRXLURvQURMUmF2VkU3V1hrTnEzQjJUUDdJTFdkcmVKX2hJYnlKV1FweDA4eVB5Tzh5bWJFcmdYNTdKOVh0eHNtYmw0UDVOWElGMVlOekVqVGNGNjR5RDVFanNjMXZ6NA?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:04+00:00",
-   "title": "Commander-in-Chief of Defence Services General Ye Win Oo opens Tatmadaw Canning Factory (Yangon)",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGNNM1AwRXpoaGFIZGJjWjByeFlVQnNRSnJFY3hnak91UmRUZkNXcWtJa0VtU2xIQWk1WnZEcUwxNTB3ZDkwVTVRb1VlallFUGlPb0ZtMjJqUmx5WkZaNGRJXzdaVUFwMWZhNTZ0VFhaSllPZmhkNGRxRF9QU09qSlBLT1N5SlBwOVJTRmlYMDVwdEUyS2ZtWkpmbnB0NGY0LUhnVVlEeS05NWpscllseWpoUjlpaXFsUUxZUEd4eXBGWk0?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:04+00:00",
-   "title": "President U Min Aung Hlaing watches final of Inter-Teacher Education University and Education Degree College Men’s Football Tournament for 2025-2026 AY and presents prizes",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXd6YWF2OTdPWlJUcVFiZWV3Mm05cERxaTJpMU9PVXlkWXlBMVlTMk96clVoZXZoWFNFTEJ1U2dkZ0d5VWN2M01EYzhkSXlIM2dPbTExS2hINFdLOVBleVNGSnV5bWp5ejlNeHhOc3FfOTQyckFwSlJOQzVmNXY5LThhQlJ0N2VBa3hwY1ByVFdOTjRXNkNuN0xLdmw1RnVBNjJUdDNZd0IwZGx2RWZ6UllyeWN4TzhfcEZER0R4Q3lDN0l2MC1CTGE1LUlDOGM?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:04+00:00",
-   "title": "Seventh ceremony to pay respects to retired esteemed DSA teachers held",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLXJWYmotczdlRHJicnpQR29MUmFfN2NkdXRycHVNd0FjLVRVSTlBb2RUREhtMW9QbGRpMUxab2w1TTVNNUdtNUp4bXJSbFZPRTZkQVdqVFlnRW5FYkJZN2pTVGFRMGcxZzhKcV9pNGRBblI4Sm9GdE14cTJmNUZ2ZVhTNzJreURscnVnQXNiODQ?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:04+00:00",
-   "title": "- yktnews.com",
-   "source": "Khit Thit",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01c01aV3B0d1hibzZXazYwUnAwUnZkdjY0THJVNWltZDRMcmowYzhkZ0FadFkxMTloNzgtSkFZYTc3ODdpQWdHT0VnWQ?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:04+00:00",
-   "title": "NSPNC and NCA-S EAOs negotiation team continue second day of talks",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORG5Zb09FOU1Cczc4UnQ3VklmNEYtSktnZmE0MVZVYWxlLXp4T3RmT2ZlSV9FS19fTWZhYVQ3c2ZvdkliQjlwa29HYmVzUjVQOHcxTUwxRktpbklab0IzRFplV2xFemstVVRaQlpyUWNGRF80N0Y2Zk9yRzg0aEZlS19aWFNzd1ZCZzlhR1lNZEJvcFJ5NGc?oc=5"
-  },
-  {
-   "ts": "2026-12-20T12:48:01+00:00",
-   "title": "ကျူးဘားမှာ တစ်ခုခုဖြစ်လာနိုင်တယ်ဆိုတဲ့ထရမ့်အပြော ဘယ်လိုသဘောဆောင်လဲ",
-   "source": "BBC Burmese",
-   "markets": [],
-   "url": "https://www.bbc.com/burmese/articles/cq742ppkl4mjo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "ts": "2026-12-20T06:07:29+00:00",
-   "title": "President of the Republic of theUnion of Myanmar U Min Aung Hlaing inspects Diesel Locomotive Factory (Mahlwagon) of MR, Ministry of Transportation",
-   "source": "Myawady",
-   "markets": [
-    {
-     "market": "fuel",
-     "direction": "neutral",
-     "confidence": 0.5,
-     "rationale": "Fuel-market story — read for direction"
-    }
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2JPZkVWcWs5Y0JrZkZiSkI5RDQzMW1zRjNIY1JtVXlvZWEwQkRMQmpFSXIxSGtRQUx4TzhqdDJZcHN3N2xCR0lXYXVwSWRaQmYtdUM4Q0ZJYTJ4dm0wUHUzc2daYWpqYXlaZkl0RDY0SUlFQUxybzM5LWVNU2FUejY5aXF2QW0xYXVJbnlCNEd0Rkg1RENLYzNKUWZOUlVBbG13Y1F4RHYwSzVLRUFPRUYwclFvWVBhaWlxNnJ3?oc=5"
-  },
-  {
-   "ts": "2026-12-20T06:07:28+00:00",
-   "title": "5 military service completers sent to Thailand under zero-cost scheme",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS2g1X283andLa0pFNWswejAwdlVZMERBQlVBZ1lRNTNqOHVrNzFTeDRmd0ZnWlNrZktlOVJFYlJhc05TWEVTVmVid2hUY19IMUE2emZRdU5YbmJiSXJ0Um1DMnhIQzFkbXcxaVJBcVg3TFFMWE5OWkl5bHJ6emVOemo2Z195U3V0dDFWWVg3anhvb19tNmZnVzJR?oc=5"
-  },
-  {
-   "ts": "2026-12-20T06:07:28+00:00",
-   "title": "Completed laterite road inspected in Kawa",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbnZleWVTb0FPTEJpVDRFU2U2ejRyVGRQNnpYWG9NbjhrVTVuOVRsUldjU1N5dkRLSzlMQkFBSlVlWkZGb2JFNkh5VUlWTHF5aXFSa0NZeEw0QVJVZHVpQ0J6TzA0VXV1WWtlZ2M2QXhqZzJt?oc=5"
-  },
-  {
-   "ts": "2026-12-20T00:48:10+00:00",
-   "title": "President U Min Aung Hlaing Attends Final of 2026 Inter-Ministerial Football Tourney",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnIzdmdWSTBnWUFVVklaNWJRZlhQVGpxVS1rcjBvMWZxdjhjY3NqbmkxM0RhLVd3UFdHaVlvWC1HUjh2TFEtTVA4cUUzS2pkb2FKSWhrQ2szYklSVlhYZzRuSTlReTZGZkgzWFZyanZ4OTMwcEEwUWJwWVU0M3FNWHNvYWo3djVicG1GUFVjdEhXTmhTT3czY3QtbWlFZFJ3Y0pwNVF0RzZYRWtfa1E?oc=5"
   }
  ]
 }
