@@ -1,6 +1,27 @@
 {
- "generated_at": "2026-12-30T19:24:30+00:00",
+ "generated_at": "2026-12-31T00:37:50+00:00",
  "signals": [
+  {
+   "ts": "2026-12-31T00:37:49+00:00",
+   "title": "31 December 2026",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5heGhsNTQzVXlYN1pnN0VtSVl0TGw2VF9NZlBJRm5iWld1RTNhY2hzSWo4aGdrNEZlZWVsOHdkVlYzV1JxWjdvR09ybHIzelViUk9V?oc=5"
+  },
+  {
+   "ts": "2026-12-31T00:37:49+00:00",
+   "title": "The people’s grief and their right to closure",
+   "source": "Frontier Myanmar",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSUZOdm84Z3RWVlF5SnBwemlObDRGNHpyOERYWWlYdmlvd202MngxX2dLSUZXbEtvMElBYkpXYmJkSkI1QXFuRU4tbndjazc5TE13OTdwX0gxcnZwRkpick1fWjdQa0w0WUR4WHk3eHdTVHpUOTVqWEllbEJBdGF1dnU3UkdNZEE?oc=5"
+  },
+  {
+   "ts": "2026-12-31T00:37:48+00:00",
+   "title": "MAGAZINE",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsX2FXQzBXLXFLVF9mWkdKb3NBTUJKOGh3ZTBGVXZqZ1ZlcFprekFoOV9pWGNfSXVXZmcyemlrREswZ1dFZ2IyWEt5TkwxVFhWdy1nVjFSWjlwMkgt?oc=5"
+  },
   {
    "ts": "2026-12-30T19:24:30+00:00",
    "title": "President of the Republic of the Union of Myanmar U Min Aung Hlaing meets Chairman of China’s National People’s Congress in Beijing",
@@ -2146,27 +2167,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxU0c5TU9fM0dodDhZdjlDalFSMmZWd21vZzg1c3VuM3RfanNTelFhTzJUYkpMa2VUUFZVS1d0T0dicTZCRDRFdmlucFNFYTc1UGJBUS1XelhKVmtJb0FUZlVyZW83QWdTUHRv?oc=5"
-  },
-  {
-   "ts": "2026-12-24T20:35:00+00:00",
-   "title": "Advertise with us",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lNHI0ZTlEZGVOMzlEQzNSbGV0eno4cnRPcGttSWNuYnJ4SlgyMkh5a0NWa3c3SzVGUFVjLXZmYXozRkg2Qk1hNVZ0azd5eE1sWmtTLQ?oc=5"
-  },
-  {
-   "ts": "2026-12-24T20:34:59+00:00",
-   "title": "- The Irrawaddy",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0aVZkTXZKb25sUy1paVJ2V3o3WmxRVExCbWttV19ZR0J1SlVfVFlmcGlxbkJoUmxSOHhaZUdRZTN4QQ?oc=5"
-  },
-  {
-   "ts": "2026-12-24T20:34:59+00:00",
-   "title": "Shunda Park Archives",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04WWdEWEw0blNwUV9xTW5ERDNiaFJSQUFRSElZOFB6S1lZWjgzOXlaY19obDlaR1JyYks4RkU5ZVpxZEhQRkN5WmlhcElyUWk5cU1z?oc=5"
   }
  ]
 }
