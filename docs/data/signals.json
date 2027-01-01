@@ -1,6 +1,69 @@
 {
- "generated_at": "2026-12-31T22:07:59+00:00",
+ "generated_at": "2027-01-01T02:41:36+00:00",
  "signals": [
+  {
+   "ts": "2027-01-01T02:41:36+00:00",
+   "title": "17 individuals involved in online fraud and gambling arrested along with operational equipment near Narpong Village, Mongkung Township, Southern Shan State",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLVVMZzQ0enNjMGNFWmg2bHItUmFwQnlLUUx3VVF2bkhqbElibEFFNFFwZzhrSEY2ckEzYlNHN1VmQVZzMlIzQlN2TlpkenhoQkF5X041QkMtTERPYWtUaU9TVnBNRVNDa2RsZ3UwdXR1TTNVdzFLc3RyZFJVcF9Ba3EwMjRLQ0lvVFlkQ0tUMk1JQWxwbVhvQXpxM1k1WWNxX1VTXzBEZFE3WFdrX192SUdvbzZiRk4yRXpwcHBrMlVxOFVzT2JPNlNNMVBBOW1HOVE?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:36+00:00",
+   "title": "Vice President U Nyo Saw delivers speech at meeting 1/2026 of National Solidarity and Peacemaking Working Committee",
+   "source": "Myawady",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSC1jeWV4TmhKWW9lYkkydG1NdVBlUk1hbXZmaC01Sjh2X21xX3JaTzJ4ODlJaVpJSHRtb0F2TzlyQjVlRG55U29uUlk1bWhQY1BxQVdhSXNPd1RCN1NNZDl0V2JXajdPaDl5YURYYldkOVRveGR1aUpJa0pBa1ZqWmhtbk04NFMydzVZM0hhSHlvaGN0TjZzcUJTbThwbGR0ZXRjZnN2dW14WE1UYnRNSWQ2N0hjWThCVWIyTmtySnZvRjNFTE5rVm12UW5GYTY0?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:36+00:00",
+   "title": "Myanmar prepares to resume duty-free maize exports to Thailand in Feb",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDdQVENJV0dMSDQtRl9SNGNQTndYY1NZcExFOUNreVhueHJmZFkzb2RhbjRLbEd1bFRsS3JwdFZHbzF6QWdFcVVRSEt6N2ZyS0ZRY01EcnE0VndEaF9uLUFaRi13ZG9TVFJSZ3ZSTXM5M2tZX1hQTVBLNFBRbV9XUlRUYWRUUDdUWl8xRE5zX0hDMElLbUg3VVdn?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:36+00:00",
+   "title": "Eagles, Birds Take Flight at Gulf Wildlife Day in Kuwait",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2laUjRUakR4b01WdkpGbGVGMUJ5ZlpQRWlSMHFCSVU1MjlnTFRDNkM2QW1wVkVpUHhZQXVMZzdEWkZoU0RqTlREM2ZLUUEtWmQ0cE0zN0YybVg0c2QtdE14cWFKWExfbVNTSHBpTnhDNmg3NlNiS0FnV1NnUmhIYkdJckYyME0?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:34+00:00",
+   "title": "Rice export contracts worth over US$64 million signed at the Myanmar–China Expo 2026",
+   "source": "GNLM",
+   "markets": [
+    {
+     "market": "rice",
+     "direction": "neutral",
+     "confidence": 0.5,
+     "rationale": "Rice-market story — read for direction"
+    }
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1Frb1VqM09SclJCdGRsbGVkNDRsSlkyejlXUk5ZYTRESjhzWGd4SUF4ZURuQWtSelFKb3NVay1zTVVPRmI3eFlGdkJHSjdfT2d1dmVnUEZrRklhYzdjOExfbXk0RVplaEFrMXZDUzVmNTBkcGdWWlhsMG05ZzEwVWpMRGdLb3JyRG93Z0lXQ25SRWp5NlFTd1gwTm4zcDVYNi1FRzJUTEY5VzFD?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:34+00:00",
+   "title": "Myanmar Daily News, Myanmar Latest News, Myanmar News Today",
+   "source": "GNLM",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMnVrd3hhTGhBNUNqMHZRU2dyeXVkVklvME1GYW9lWHNpS0lkZTlTa25aX190MC1XOVRrT2tnOXhyMEFxaU01SGkxQm9yQkhuSUxMQnA5cGNCLUxZRTUtR2lfMHFuQlR3X1dNN2RIaWdlZmFFbVhFQWhPNDdNMXBDckVoeXVZZVZWWWR1NXhDeEw4MGktV00xamVlRjBnUVdfTWZjWlVvWnlZR0hiZ2phZDlfSVRhZmliMlR1LTk4OFlUSkJIRGM0THZoa1FYekFpRnpuR2dWekFsbE9oMEVPY2JEeU5IbUwzWnV0WnBXenh3dzB0Q2ZVSEpQampIS1hiZlBiYVhiS0szZngteXdEODFzSHc2U1J5U1Q4?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:33+00:00",
+   "title": "Commentary | Myanmar’s Lost Decade and My Hopes for 2027",
+   "source": "Irrawaddy",
+   "markets": [],
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQjVhVnd1RUhiTWNpQVBjbnM2OG5QSDJmOXNsWEhEekdMS0VGSGkwVnFCYmlUaDd6TXFKeXQ4eXYwNDJtME1QNy1fdG1RcmQwNmF5RTZqYi1BNjl2RjZaWXhraVBCWWU5MkZWVW9HVFVvX01WMXJwMWhxX3BpTlp5eXdVOGt2QmlDUmNnMng1WlhDLUE0aEow?oc=5"
+  },
+  {
+   "ts": "2027-01-01T02:41:30+00:00",
+   "title": "တရုတ်က ပြည်ပစစ်အခြေစိုက်စခန်းထားဖို့စဉ်းစားတဲ့ နိုင်ငံတွေထဲမြန်မာပါဝင်တယ်လို့ ပင်တဂွန်ထုတ်ပြန်",
+   "source": "BBC Burmese",
+   "markets": [],
+   "url": "https://www.bbc.co.uk/burmese/live/c6wyyqvdrj2jt?at_medium=RSS&at_campaign=rss"
+  },
   {
    "ts": "2026-12-31T22:07:24+00:00",
    "title": "တောင်ကိုရီးယားအဆိုတော် ရိန်းရဲ့ အငြင်းပွားဖွယ် မြန်မာ့နှစ်သစ်ကူးည",
@@ -2117,62 +2180,6 @@
    "source": "GNLM",
    "markets": [],
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdmE2bS1TUURXdFJDVTJDbnZTQVVVMTFCb0x0bUZIUksyX3lhd0xWS29aYjdkVzdiY2o5Z09Qa1pWU0Y1UTBZZUdKOGtsNGMzS2U0WFRTbHg2RHRXUHVaMzliejJFeGQwenRVUk4ySDQ3THM1MmRrZUVOVHFTUHlnaVNJeEk5aXo4bXBjZW80Yw?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:10+00:00",
-   "title": "Government of the Republic of the Union of Myanmar holds Kathina robe-offering ceremony for 2026",
-   "source": "Myawady",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNi02QWNWM1RYa2NGdzh1cThfNWxRQnJFRjZDRFlLRUthRDdZQjVpZnpnZkRMZko2M2JUWHNjbG9ybTNPV0pEYVpjYW1zNjlfMnZSaVAta3Foc0JEdk94VEJJblZVUXpGRFNkNFlMV1lGd2VDX1M0TkotdjdBMmllMzZVa0Rnb2xzcUIyVnM5MC1MWUVWdHVEckhzSHVJSWRjY2syWg?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "Myanmar’s Falcon Esports reaches No 1 in MLBB world rankings",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM05QejdKYTZBbjNUQzY1QWNaM2VyVmNDbE94NEVwbEFaeEI4MlBLOEMwMG1ZdFpFTXFtdEYyZDFnSWFySFFhRG1VLUhfVG5WeGltS2tibVBSMHRrX2JsWDdpZ0U5VElydElxcjZOci1kYUthanF3QkNZbS0zbzNhZEZBQ056WjRDYlk2bw?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "YESC advises slight voltage fluctuations during Yadana Pipeline repairs",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNW5FemFFMlZUOU5QdWJCVjNza1lLRG54WlZ5TjFSWTM0REhhb3B4RTdsci11aWwxRUpaRHZ4dEV0Y3hVRUtwWG5pZ01hWXRSQ3oxLVphUGFoV1Z5N0FyQ1VheEVlX2FUSFZTUE8xM01lRVExM2RSN1NxRXpsM08tQXZBMmJ0dWlQOUdqMVhvNjB3MTFEUTg3blhkZ24?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "More than 1 billion US$ sold in two months, CBM says",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmhCMlZreXZwaHVTV2x2SkVqbmJaYURWSHRmRlo5TkxpWlVIQzRETWtLQUlQVzZPa3JjbkE5SXpsejVUeEFtNFB1YU9QS0pTSHI5a3JKNUNvdkt1Zkt5d0VuaVcyXzhCbjFxRHFSTzU2TncydV9vUlZmOU8xMThzQQ?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "MR to provide special trains for New Year’s holiday",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3NxcEVsWm40TGhTNjg1UTZZR3BRdUJveUgyZlc1RTZTZW9LdlUtaTBMeU9LVFN3ZmFJb215cWNGNk1TbmlSU3pQeExET01tUFpmazdRMDdVbm1GS1hnczM3YTJvei1ldnpQNXY2Zk5aQWtNR0ozWXkwVlQwUWtKeA?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "Corporate Governance Seminar & Panel Discussion Talk 2026 held at UMFCCI",
-   "source": "GNLM",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXdxTWdXMEgydXFjUjF4OUZxcTZhNndtM1hmb1ZUcnI1UXAzS1U0QjdTNUlPZENicFRfbW5tS2hHRnZkUWZ4VnlDakFzYjNUWXNLbGZ6WVFaMkNuTUJfa05GaWxNQVN1REtzbzVicmFHczV5T2ViLVpPcnB0c0IwbUF1WVVIZTZKa21fTVpZa2ZNbDY1U2xkLWRkdw?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "Blocking the exits: Myanmar junta turns the screws on migrant workers",
-   "source": "Frontier Myanmar",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTll1emR1eE1CQkY0aHVKN3BtMmpQeE0yTFh1YTFOakliSWd0SURrMVpocGE1bjdoUGhrOEdrMUY5SEdCZXhINVJJU0E5WEg2RFh6djhQN3p6QjFpdzVxdFZUaTcyX3QtX0c1MVR4TndNRExFUVRnSEt6dWRXUG1JeXEtWHB6aFhKYkdnQXZlNDVONVpZN25MeXJRVFUzQV9HaVo0djU4TQ?oc=5"
-  },
-  {
-   "ts": "2026-12-25T20:49:09+00:00",
-   "title": "Regime Claims Recapture of Chin State’s Mindat After Seven-Month Grind",
-   "source": "Irrawaddy",
-   "markets": [],
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmcwbHBHTm95QjZkUEt3bDg4bVJ3ZXZicm5yVGFKZ0lnLU9xV1RqNEo4SUdyOXhFYTAycWVGYW5zeXk1ZmxnVmVNYl9ENXhuOXdIRHhGQ0Y5Ul9sSU8tQjhmUEVSbUFIbEdNc1VKMmlXTWFMaHl0T0FPZVY2Z1I5ODk4QWExNEZGbC1GSWxncjJXX1QwRXZjV21sMlI1MXVZYlVNcmlsbTlOakNQMDd3Zw?oc=5"
   }
  ]
 }
