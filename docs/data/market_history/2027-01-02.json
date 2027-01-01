@@ -1,0 +1,228 @@
+{
+  "fetched_at": "2027-01-01T21:29:43.398720+00:00",
+  "tiers": {
+    "official": {
+      "my": "တရားဝင် (ဗဟိုဘဏ်)",
+      "en": "Official (CBM)"
+    },
+    "exchange": {
+      "my": "စတော့အိတ်ချိန်း",
+      "en": "Exchange (YSX)"
+    },
+    "global": {
+      "my": "ကမ္ဘာ့ဈေးကွက်",
+      "en": "Global market"
+    },
+    "community": {
+      "my": "လူမှုကွန်ရက်",
+      "en": "Community-reported"
+    }
+  },
+  "tical_troy_oz": 0.5339,
+  "cbm": {
+    "tier": "official",
+    "status": "ok",
+    "note": null,
+    "rates": {
+      "USD": 2100.0,
+      "EUR": 2223.17,
+      "SGD": 1612.72,
+      "THB": 61.92,
+      "CNY": 314.97,
+      "JPY": 1292.79,
+      "MYR": 502.63,
+      "INR": 22.4,
+      "KRW": 158.06,
+      "AUD": 1363.43,
+      "GBP": 2665.95
+    },
+    "per_100": [
+      "IDR",
+      "JPY",
+      "KHR",
+      "KRW",
+      "LAK",
+      "VND"
+    ],
+    "as_of": "2026-12-31"
+  },
+  "world_gold": {
+    "tier": "global",
+    "status": "error",
+    "note": "HTTP 404",
+    "xau_usd": null,
+    "as_of": null
+  },
+  "ysx": {
+    "tier": "exchange",
+    "status": "ok",
+    "note": null,
+    "index": "MYANPIX",
+    "close": 887.84,
+    "change": 11.35,
+    "change_pct": 1.29,
+    "volume": 9246.0,
+    "value_mmk": 56078900.0,
+    "listed": 8,
+    "market_cap_mil_mmk": 1684118.0,
+    "as_of": "2026-12-31"
+  },
+  "stocks": {
+    "tier": "exchange",
+    "status": "ok",
+    "note": null,
+    "as_of": "2026-12-31",
+    "stocks": [
+      {
+        "code": "FMI",
+        "name": "First Myanmar Investment",
+        "number": "00001",
+        "close": 20000.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "open": 19500.0,
+        "high": 20000.0,
+        "low": 19500.0,
+        "volume": 104.0,
+        "value_mmk": 2053000.0,
+        "listed_shares": 33109694.0,
+        "market_cap_mil_mmk": 662194.0
+      },
+      {
+        "code": "MTSH",
+        "name": "Myanmar Thilawa SEZ Holdings",
+        "number": "00002",
+        "close": 8600.0,
+        "change": 100.0,
+        "change_pct": 1.18,
+        "open": 8500.0,
+        "high": 8600.0,
+        "low": 8500.0,
+        "volume": 2791.0,
+        "value_mmk": 23995000.0,
+        "listed_shares": 38929150.0,
+        "market_cap_mil_mmk": 334791.0
+      },
+      {
+        "code": "MCB",
+        "name": "Myanmar Citizens Bank",
+        "number": "00003",
+        "close": 18000.0,
+        "change": 1000.0,
+        "change_pct": 5.88,
+        "open": 17500.0,
+        "high": 18000.0,
+        "low": 17500.0,
+        "volume": 5.0,
+        "value_mmk": 89000.0,
+        "listed_shares": 10400986.0,
+        "market_cap_mil_mmk": 187218.0
+      },
+      {
+        "code": "FPB",
+        "name": "First Private Bank",
+        "number": "00004",
+        "close": 7300.0,
+        "change": 200.0,
+        "change_pct": 2.82,
+        "open": 7100.0,
+        "high": 7300.0,
+        "low": 7100.0,
+        "volume": 2605.0,
+        "value_mmk": 18566500.0,
+        "listed_shares": 31144738.0,
+        "market_cap_mil_mmk": 227357.0
+      },
+      {
+        "code": "TMH",
+        "name": "TMH Telecom",
+        "number": "00005",
+        "close": 3050.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "open": 3050.0,
+        "high": 3050.0,
+        "low": 3050.0,
+        "volume": 12.0,
+        "value_mmk": 36600.0,
+        "listed_shares": 12823224.0,
+        "market_cap_mil_mmk": 39111.0
+      },
+      {
+        "code": "EFR",
+        "name": "Ever Flow River Group",
+        "number": "00006",
+        "close": 1600.0,
+        "change": 50.0,
+        "change_pct": 3.23,
+        "open": 1500.0,
+        "high": 1600.0,
+        "low": 1500.0,
+        "volume": 2646.0,
+        "value_mmk": 4093500.0,
+        "listed_shares": 19977223.0,
+        "market_cap_mil_mmk": 31964.0
+      },
+      {
+        "code": "AMATA",
+        "name": "Amata Holding",
+        "number": "00007",
+        "close": 4000.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "open": 4000.0,
+        "high": 4000.0,
+        "low": 4000.0,
+        "volume": 4.0,
+        "value_mmk": 16000.0,
+        "listed_shares": 10497598.0,
+        "market_cap_mil_mmk": 41990.0
+      },
+      {
+        "code": "MAEX",
+        "name": "Myanmar Agro Exchange",
+        "number": "00008",
+        "close": 6700.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "open": 6700.0,
+        "high": 6700.0,
+        "low": 6700.0,
+        "volume": 1079.0,
+        "value_mmk": 7229300.0,
+        "listed_shares": 23804946.0,
+        "market_cap_mil_mmk": 159493.0
+      }
+    ]
+  },
+  "derived": {
+    "fx_premium": {
+      "USD": {
+        "official": 2100.0,
+        "street": 5650,
+        "premium_pct": 169.0
+      },
+      "THB": {
+        "official": 61.92,
+        "street": 166.68,
+        "premium_pct": 169.2
+      },
+      "CNY": {
+        "official": 314.97,
+        "street": 847,
+        "premium_pct": 168.9
+      },
+      "SGD": {
+        "official": 1612.72,
+        "street": 4352,
+        "premium_pct": 169.9
+      }
+    },
+    "fx_spread": {
+      "cbm_usd_mmk": 2100.0,
+      "street_usd_mmk": 5650,
+      "premium_pct": 169.0
+    },
+    "implied_xau_usd": 3560.4
+  }
+}
