@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T21:29:43.398720+00:00",
+  "fetched_at": "2027-01-02T19:41:58.494204+00:00",
   "tiers": {
     "official": {
       "my": "တရားဝင် (ဗဟိုဘဏ်)",
@@ -21,21 +21,9 @@
   "tical_troy_oz": 0.5339,
   "cbm": {
     "tier": "official",
-    "status": "ok",
-    "note": null,
-    "rates": {
-      "USD": 2100.0,
-      "EUR": 2223.17,
-      "SGD": 1612.72,
-      "THB": 61.92,
-      "CNY": 314.97,
-      "JPY": 1292.79,
-      "MYR": 502.63,
-      "INR": 22.4,
-      "KRW": 158.06,
-      "AUD": 1363.43,
-      "GBP": 2665.95
-    },
+    "status": "error",
+    "note": "HTTP 502",
+    "rates": {},
     "per_100": [
       "IDR",
       "JPY",
@@ -44,7 +32,7 @@
       "LAK",
       "VND"
     ],
-    "as_of": "2026-12-31"
+    "as_of": null
   },
   "world_gold": {
     "tier": "global",
@@ -196,33 +184,6 @@
     ]
   },
   "derived": {
-    "fx_premium": {
-      "USD": {
-        "official": 2100.0,
-        "street": 5650,
-        "premium_pct": 169.0
-      },
-      "THB": {
-        "official": 61.92,
-        "street": 166.68,
-        "premium_pct": 169.2
-      },
-      "CNY": {
-        "official": 314.97,
-        "street": 847,
-        "premium_pct": 168.9
-      },
-      "SGD": {
-        "official": 1612.72,
-        "street": 4352,
-        "premium_pct": 169.9
-      }
-    },
-    "fx_spread": {
-      "cbm_usd_mmk": 2100.0,
-      "street_usd_mmk": 5650,
-      "premium_pct": 169.0
-    },
     "implied_xau_usd": 3560.4
   }
 }
